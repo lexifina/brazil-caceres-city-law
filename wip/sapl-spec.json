@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-caceres-city-law",
+ "host": "sapl.caceres.mt.leg.br",
+ "city": "Cáceres",
+ "uf": "MT",
+ "code": "BR-MT-CACERES",
+ "slug": "brazil-caceres-city",
+ "tz": "America/Cuiaba",
+ "email_domain": "caceres.mt.leg.br",
+ "laws": true
+}

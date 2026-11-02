@@ -1,0 +1,1586 @@
+{
+ "country": {
+  "code": "BR-MT-CACERES",
+  "name": "Cáceres",
+  "slug": "brazil-caceres-city",
+  "lang": "pt",
+  "tz": "America/Cuiaba",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cáceres (SAPL)",
+   "email": "sapl@caceres.mt.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cáceres, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caceres.mt.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "25 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-03436": {
+   "label": "Lei nº 3.436, de 21 de setembro de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cidadania e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-09-21",
+   "published": "2026-09-22",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2457",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03435": {
+   "label": "Lei nº 3.435, de 16 de setembro de 2026",
+   "title": "\"Dispõe sobre o Programa \"Escola que Protege\", com o objetivo de ofertar treinamentos aos profissionais da Educação para identificação de sinais de abuso contra crianças e pré-adolescentes nas Escolas Municipais da Rede Pública de Ensino do município de Cáceres, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-09-16",
+   "published": "2026-09-17",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2456",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03430": {
+   "label": "Lei nº 3.430, de 19 de agosto de 2026",
+   "title": "\"Autoriza o Poder Executivo Municipal a contratar operação de crédito com a Caixa Econômica Federal, com garantia da União, no âmbito do Fundo de Investimento em Infraestrutura Social - FIIS, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-08-19",
+   "published": "2026-08-25",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2450",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03429": {
+   "label": "Lei nº 3.429, de 10 de agosto de 2026",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Suplementar em favor da Secretaria Municipal de Infraestrutura e Logística, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-08-10",
+   "published": "2026-08-12",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2419",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03428": {
+   "label": "Lei nº 3.428, de 6 de agosto de 2026",
+   "title": "\"Institui o Programa \"Cáceres Rosa Permanente\", voltado à prevenção, diagnóstico precoce e promoção da saúde da mulher, especialmente no combate ao câncer de mama e do colo do útero, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-08-06",
+   "published": "2026-08-11",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2411",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03427": {
+   "label": "Lei nº 3.427, de 4 de agosto de 2026",
+   "title": "\"Institui a Política Municipal de Atenção Integral à Pessoa com Feridas no âmbito do Sistema Único de Saúde (SUS) do Município de Cáceres - MT, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-08-04",
+   "published": "2026-08-05",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2406",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03425": {
+   "label": "Lei nº 3.425, de 4 de agosto de 2026",
+   "title": "\"Dispõe sobre a Valorização das Mulheres nas Artes Marciais e Promoção da Defesa Pessoal no âmbito do Município de Cáceres/MT e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-08-04",
+   "published": "2026-08-05",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2404",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03424": {
+   "label": "Lei nº 3.424, de 3 de agosto de 2026",
+   "title": "\"Revoga a Lei Municipal nº 3.335, de 30 de dezembro de 2024, que fixou os subsídios mensais dos Vereadores, Prefeito, Vice-prefeito e Secretários Municipais de Cáceres-MT, declara a irrepetibilidade dos valores recebidos até a data da decisão liminar que suspendeu o pagamento dos subsídios parlamentares correspondentes ao aumento concedido, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-08-03",
+   "published": "2026-08-04",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2393",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03423": {
+   "label": "Lei nº 3.423, de 31 de julho de 2026",
+   "title": "\"Autoriza o Poder Executivo Municipal a receber imóvel da União destinado à implantação de empreendimento habitacional de interesse social no âmbito do Programa Minha Casa, Minha Vida - FAR, autoriza a participação do Município no Programa e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-03",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2392",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00257": {
+   "label": "Lei Complementar nº 257, de 31 de julho de 2026",
+   "title": "Dispõe sobre a concessão de incentivos fiscais aos empreendimentos habitacionais de interesse social vinculados ao Programa Minha Casa, Minha Vida - PMCMV, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2403",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03422": {
+   "label": "Lei nº 3.422, de 20 de julho de 2026",
+   "title": "\"Dispõe sobre autorização para a transferência de recursos financeiros ao Conselho Comunitário de Segurança Pública de Cáceres-CONSEG, e dispõe também sobre a abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cidadania, e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2026-07-20",
+   "published": "2026-07-23",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2312",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03421": {
+   "label": "Lei nº 3.421, de 16 de julho de 2026",
+   "title": "\"Altera a Lei nº 3.417, de 30 de junho de 2026, para modificar as condições de parcelamento previstas no art. 12, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-07-16",
+   "published": "2026-07-17",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2244",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03414": {
+   "label": "Lei nº 3.414, de 16 de junho de 2026",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Esporte e Lazer e dá outras providências\"",
+   "kind": "law",
+   "enacted": "2026-06-16",
+   "published": "2026-06-22",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2228",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03413": {
+   "label": "Lei nº 3.413, de 10 de junho de 2026",
+   "title": "\"Revoga a Lei Municipal n° 3.412, de 27 de Maio de 2026, que institui o auxílio-alimentação aos Vereadores da Câmara Municipal de Cáceres-MT, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-06-10",
+   "published": "2026-06-12",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2227",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03411": {
+   "label": "Lei nº 3.411, de 27 de maio de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cidadania e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-27",
+   "published": "2026-05-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2224",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03410": {
+   "label": "Lei nº 3.410, de 27 de maio de 2026",
+   "title": "\"Dispõe sobre autorização para efetuar a transposição, o remanejamento e a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, na forma prevista no Inciso VI, do Art. 167, da Constituição Federal, e na Lei Municipal nº 3.392, de 31 de dezembro de 2025-LDO/2026, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-05-27",
+   "published": "2026-05-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2223",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03409": {
+   "label": "Lei nº 3.409, de 27 de maio de 2026",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cidadania e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-05-27",
+   "published": "2026-05-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2222",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03408": {
+   "label": "Lei nº 3.408, de 27 de maio de 2026",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Suplementar transferindo saldo orçamentário para a Câmara Municipal e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-05-27",
+   "published": "2026-05-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03407": {
+   "label": "Lei nº 3.407, de 30 de abril de 2026",
+   "title": "\"Dispõe sobre a instituição da Sexta-Feira da Paixão (Sexta-Feira Santa) como feriado religioso municipal, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-04-30",
+   "published": "2026-05-20",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2220",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03405": {
+   "label": "Lei nº 3.405, de 27 de abril de 2026",
+   "title": "\"Estabelece reajuste do auxílio-alimentação previsto na Lei Ordinária nº 3.005, de 25 de novembro de 2021.\"",
+   "kind": "law",
+   "enacted": "2026-04-27",
+   "published": "2026-04-28",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2215",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03404": {
+   "label": "Lei nº 3.404, de 17 de abril de 2026",
+   "title": "\"Denomina \"Avenida Ernani Martins\" a atual Avenida Brasil, via lateral à Prefeitura Municipal de Cáceres, atendendo à solicitação do Deputado Estadual Júlio Campos.\"",
+   "kind": "law",
+   "enacted": "2026-04-17",
+   "published": "2026-04-20",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2213",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03401": {
+   "label": "Lei nº 3.401, de 14 de abril de 2026",
+   "title": "\"Dispõe sobre diretrizes de proteção, orientação para uso responsável e critérios de aquisição, posse e porte de spray de pimenta por mulheres para fins de defesa pessoal no âmbito do Município de Cáceres/MT, observada a legislação federal aplicável, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-20",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2210",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03400": {
+   "label": "Lei nº 3.400, de 8 de abril de 2026",
+   "title": "\"Dispõe sobre o fornecimento de alimentação aos Professores e demais Profissionais da Rede Municipal de Educação, em efetivo exercício nas unidades do Município de Cáceres/MT, após servidos os alunos, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-09",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2206",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03397": {
+   "label": "Lei nº 3.397, de 17 de março de 2026",
+   "title": "\"Dispõe sobre diretrizes para a criação do 'Selo Empresa Amiga da Família Atípica' no Município de Cáceres/MT, visando o incentivo à inclusão profissional e ao suporte para cuidadores de pessoas com Transtorno do Espectro Autista (TEA), nos termos da Lei Federal nº 12.764/2012.\"",
+   "kind": "law",
+   "enacted": "2026-03-17",
+   "published": "2026-03-24",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2193",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-03395": {
+   "label": "Lei nº 3.395, de 27 de janeiro de 2026",
+   "title": "\"Promove a alteração da Lei 2.721 de 29 de junho de 2018, dando outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-01-27",
+   "published": "2026-01-28",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2189",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-03436",
+   "short": "Lei 3436/2026",
+   "title": "Lei nº 3.436, de 21 de setembro de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2457",
+   "first_law": "lei-2026-03436",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-22",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2457/lei_n_3.436_de_21_de_setembro_de_2026..pdf",
+     "sha256": "f94d5a20d3d105994efa5aed3de4e7d2888755c696f98c07c9d64738fdbb59bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.436 DE 21 DE SETEMBRO DE 2026.\nDispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cidadania e dá outras providências.\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 502.000,00 (quinhentos e dois mil reais), conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n11 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Unidade:\n02 - FUNDO MUNCIPAL DE ASSISTÊNCIA SOCIAL-FMAS Função:\n08 - Assistência Social Subfunção:\n244 - Assistência Comunitária Programa:\n1008 - ASSISTÊNCIA SOCIAL Proj/Atividade:\n2.097 - MAN DOS SERVIÇOS DE PROTEÇÃO SOCIAL ESPECIAL ALTA COMPLEXIDADE/FEAS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90 Aplicações Diretas (1.661) Transferência de Recursos dos Fundos Estaduais de Assistência Social 431.720,00 3.1.91 Aplicações Diretas (1.661) Transferência de Recursos dos Fundos Estaduais de Assistência Social 70.280,00\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2°",
+       "kind": "article",
+       "text": "Artigo 2° - Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o EXCESSO DE ARRECADAÇÃO, conforme disposto no inciso II, do § 1º do art. 43 da Lei Federal nº 4.320/1964.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º- O Crédito Adicional Especial passa a integrar a Lei nº 3.394, de 31 de dezembro de 2025-LOA/2026, Lei nº 3.392, de 31 de dezembro de 2025-LDO/2026 e Lei nº 3.393, de 31 de dezembro de 2025-PPA-Quadriênio 2026-2029, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura Municipal de Cáceres - MT, 21 de setembro de 2026.\nAntônia Eliene Liberato Dias Prefeita Municipal SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO DECRETO Nº. 588 DE 21 DE SETEMBRO DE 2026 A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o art. 74, inciso VIII, da Lei Orgânica Municipal, e:\nCONSIDERANDO o que consta no processo submetido ao Memo-rando Gdoc sob nº 17044, de 21 de setembro de 2026;\nRESOLVE:\nArt. 1º Nomear o senhor JULIO CEZAR PARREIRA DUARTE, Secretário Municipal de Finanças, para exercer cumulativamente, sem ônus, o cargo de Secretário Municipal de Esporte e Lazer, do Município de Cáceres, Estado de Mato Grosso, pelo período de 14 de setembro a 03 de outubro de 2026, em substituição ao titular senhor Cristiano Neves da Silva Ramos que se encontra em gozo de férias.\nArt. 2º Este Decreto entra em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 21 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.436, de 21 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03435",
+   "short": "Lei 3435/2026",
+   "title": "Lei nº 3.435, de 16 de setembro de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2456",
+   "first_law": "lei-2026-03435",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-17",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2456/lei_n_3.435_de_16_de_setembro_de_2026..pdf",
+     "sha256": "ada8faeebde7b6876626c1210baedbc23075bd1b3c161437e1a39f7e5ea66fbb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.435 DE 16 DE SETEMBRO DE 2026.\n\"DISPÕE SOBRE O PROGRAMA \"ESCOLA QUE PROTEGE\", COM O OBJETIVO DE OFERTAR TREINAMENTOS AOS PRO-FISSIONAIS DA EDUCAÇÃO PARA IDENTIFICAÇÃO DE SINAIS DE ABUSO CONTRA CRIANÇAS E PRÉ-ADOLESCENTES NAS ESCOLAS MUNICIPAIS DA REDE PÚBLICA DE ENSINO DO MUNICÍPIO DE CÁCERES, E DÁ OUTRAS PROVIDÊNCIAS.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Programa \"Escola que Protege\", com o objetivo de ofer-tar treinamentos aos profissionais da Educação para a identifica-ção de sinais de abuso contra crianças e pré-adolescentes nas Es-colas Públicas da Rede Municipal de Ensino de Cáceres MT.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º Será assegurado aos profissionais da educação treinamen-to que possibilite a identificação de sinais de abuso moral, físico, sexual e exploração sexual infantil, ocorridos de maneira presen-cial ou digital.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O treinamento de que trata esta Lei poderá ser promovido anualmente por meio de cursos, palestras, seminários e demais recursos que alcancem a finalidade proposta.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A capacitação priorizará os profissionais da educação que tenham contato direto com alunos nas dependências das escolas públicas de educação infantil até o ensino fundamental, caben-do ao Poder Executivo a definição da organização e do calendário das atividades.\n§ 1º Compreendem-se como profissionais da educação: professo-res, auxiliares, diretores, coordenadores, orientadores, secretári-os, professores de apoio, acompanhantes de pessoas com defici-ência, gestores e demais funcionários que atuem no ambiente es-colar.\n§ 2º A capacitação poderá ser estendida a estagiários do ensino médio e superior que estejam alocados em unidades escolares.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O treinamento buscará atender aos aspectos necessários à identificação dos sinais de abuso, abordagem e denúncia, ob-servadas as diretrizes pedagógicas e técnicas do órgão compe-tente.\nParágrafo único. O Poder Executivo poderá, para fins de execu-ção das capacitações, articular a atuação integrada de profissio-nais das áreas de saúde, assistência social, pedagogia e jurídica.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Público poderá firmar convênios com instituições privadas e órgãos públicos para a efetivação do programa.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, ficando a imple-mentação condicionada à existência de disponibilidade orçamen-tária e financeira, nos termos do art. 113 do ADCT da Constituição Federal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 16 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.435, de 16 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03430",
+   "short": "Lei 3430/2026",
+   "title": "Lei nº 3.430, de 19 de agosto de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2450",
+   "first_law": "lei-2026-03430",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-25",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2450/lei_no_3.430_de_19_de_agosto_de_2026..pdf",
+     "sha256": "b4b381c24218603f7043ce1036a871f872cfe865fbb65e98ecca3c88a0844533",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.430, DE 19 DE AGOSTO DE 2026.\n\"Autoriza o Poder Executivo Municipal a contratar operação de crédito com a Caixa Econômica Federal, com garantia da União, no âmbito do Fundo de Investimento em Infraestrutura Social - FI-IS, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres - MT, aprovou e eu sanciono a se-guinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto à Caixa Econômica Federal, com garantia da União, até o valor de R$ 26.049.000,00 (Vinte e seis milhões e quaren-ta e nove mil reais), no âmbito do Fundo de Investimento em In-fraestrutura Social - FIIS, observada a legislação vigente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos provenientes da operação de crédito de que trata esta Lei serão destinados à execução de investimentos na área da saúde, compreendendo:\nI - Construção de 04 (quatro) Unidades Básicas de Saúde - UBS;\nII - Construção de 01 (um) Centro de Atenção Psicossocial - CAPS;\nIII - Construção de 01 (um) Hospital Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo autorizado a vincular, como con-tragarantia à garantia da União, as receitas e transferências cons-titucionais admitidas pela Constituição Federal e pela legislação aplicável, especialmente aquelas previstas no art. 167, inciso IV, da Constituição Federal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para pagamento do principal, juros, tarifas bancárias e demais encargos financeiros decorrentes da operação de crédito autorizada por esta Lei, fica o Poder Executivo autorizado a abrir créditos adicionais e promover as adequações orçamentárias ne-cessárias, observada a legislação vigente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Na hipótese de contratação da operação de crédito com garantia da União, fica o Poder Executivo autorizado a concordar, de forma irrevogável e irretratável, com a retenção automática de receitas transferidas pela União, inclusive as quotas do Fundo de Participação dos Municípios - FPM, bem como à compensação de créditos, em montante necessário ao adimplemento das obri-gações inadimplidas, como forma de execução da contragarantia prestada.\nParágrafo único. A retenção de que trata o caput observará o limite do débito vencido e não pago, acrescido dos encargos con-tratuais, perdurando até a integral quitação da obrigação, nos ter-mos do contrato celebrado e da legislação aplicável.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCáceres - MT, 19 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.430, de 19 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03429",
+   "short": "Lei 3429/2026",
+   "title": "Lei nº 3.429, de 10 de agosto de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2419",
+   "first_law": "lei-2026-03429",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-12",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2419/lei_no_3.429_de_10_de_agosto_de_2026..pdf",
+     "sha256": "ebeb648fce432e7e63bca9febffa760a76c36ab97a5a504f6846e7b66019c23e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.429, DE 10 DE AGOSTO DE 2026.\n\"Dispõe sobre autorização para abertura de Crédito Adicional Suplementar em favor da Secretaria Municipal de Infraestrutura e Logís-tica, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art.\n74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres - MT, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica aberto, no Orçamento vigente, Crédito Adicional Suplementar no valor de R$ 800.000,00 (oitocentos mil reais), conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n07 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGÍSTICA Unidade:\n01 - SECRETARIA MUNICIPAL DE INFRAESTRUTURA E LOGÍSTICA Funcão:\n15 - Urbanismo Subfunção:\n452 - Serviços Urbanos Programa:\n1005 - INFRAESTRUTURA E MOBILIDADE URBANA E RURAL Proj/Atividade:\n2.067 - MAN E ENC C/OS SERVIÇOS E MELHORAMENTO DE INFRAESTRUTURAS URBANAS Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90. Aplicações Diretas (1.500) Recursos não Vinculados de Impostos 800.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos pelas anulações de dotações, conforme disposto no inciso III, § 1º do art. 43 da Lei Federal nº 4.320/1964.\nÓrgão:\n01 - CÂMARA MUNICIPAL Unidade:\n01 - CÂMARA MUNICIPAL Funcão:\n01 - Legislativa Subfunção:\n031 - Ação Legislativa Programa:\n1001 - Atuação Legislativa, Administrativa e Fiscalizadora Proj/Atividade:\n2.001 - MAN E ENC C/AS ATIVIDADES DA CÂMARA MUNICIPAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90. Aplicações Diretas (1.500) Recursos não Vinculados de Impostos 800.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Crédito Adicional Suplementar passa a integrar a Lei nº 3.394, de 31 de dezembro de 2025-LOA/2026, Lei nº 3.392, de 31 de dezembro de 2025-LDO/2026 e Lei nº 3.393, de 31 de dezembro de 2025-PPA-Quadriênio 2026-2029, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4°",
+       "kind": "article",
+       "text": "Artigo 4° - Esta Lei entra em vigor na data de sua publicação.\nCáceres - MT, 10 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.429, de 10 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03428",
+   "short": "Lei 3428/2026",
+   "title": "Lei nº 3.428, de 6 de agosto de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2411",
+   "first_law": "lei-2026-03428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-11",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2411/lei_no_3.428_de_06_de_agosto_de_2026..pdf",
+     "sha256": "d5136e6d5124bde06a98ac94c55d61295987b21ca60e317e1cb5534493879943",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.428, DE 06 DE AGOSTO DE 2026.\n\"Institui o Programa \"Cáceres Rosa Permanente\", voltado à pre-venção, diagnóstico precoce e promoção da saúde da mulher, es-pecialmente no combate ao câncer de mama e do colo do útero, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres - MT, aprovou e eu sanciono a se-guinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Cáceres, o Pro-grama \"Cáceres Rosa Permanente\", voltado à prevenção, diag-nóstico precoce e assistência integral ao câncer de mama e ao câncer de colo do útero, com especial atenção às comunidades em situação de vulnerabilidade social.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos do Programa:\nI - Ampliar o acesso das mulheres aos exames preventivos como mamografia, Papanicolau, ultrassonografia e consultas ginecoló-gicas, preferencialmente no SUS;\nII - Promover ações itinerantes por meio da implantação de uni-dades móveis de saúde da mulher ou carreta adaptada, priorizan-do bairros periféricos, comunidades rurais e populações em situ-ação de vulnerabilidade;\nIII - Estabelecer parcerias com universidades, faculdades, insti-tuições públicas e privadas e organizações da sociedade civil para ampliar o alcance das ações educativas, técnicas e assistenciais;\nIV - Realizar campanhas permanentes de conscientização, com atividades educativas, distribuição de material informativo e ro-das de conversa sobre prevenção, diagnóstico precoce, direitos da mulher e autocuidado;\nV - Criar e manter atualizado um sistema municipal de regulação e acompanhamento de exames preventivos, com atenção especi-al aos casos suspeitos ou com maior risco;\nVI - Integrar o Programa às atividades das Unidades Básicas de Saúde (UBS), Centros de Atenção Psicossocial (CAPS), escolas, igrejas, centros comunitários e demais espaços públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante o mês de outubro, a campanha do Programa de-verá ser intensificada com:\nI - Iluminação de prédios públicos com a cor rosa;\nII - Ampliação dos atendimentos em horário estendido ou aos fi-nais de semana nas UBS;\nIII - Realização de mutirões de exames preventivos gratuitos em parceria com a rede pública e privada;\nIV - Ações integradas com o Conselho Municipal dos Direitos da Mulher, se existente, e com a Secretaria Municipal de Saúde;\nV - Divulgação massiva nas mídias locais, redes sociais e meios de comunicação institucional da Prefeitura.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá firmar convênios, termos de co-operação técnica ou parcerias com instituições de ensino, hospi-tais, clínicas, laboratórios e ONGs para a execução das ações pre-vistas nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, podendo ser su-plementadas, conforme necessidade.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º SUPRIMIDO\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCáceres - MT, 06 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.428, de 6 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03427",
+   "short": "Lei 3427/2026",
+   "title": "Lei nº 3.427, de 4 de agosto de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2406",
+   "first_law": "lei-2026-03427",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2406/lei_no_3.427_de_04_de_agosto_de_2026..pdf",
+     "sha256": "114872380ba664d1e22822cf87d4628ee037d618dfce57a3f02bfe3dbb38ec18",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.427, DE 04 DE AGOSTO DE 2026.\n\"Institui a Política Municipal de Atenção Integral à Pessoa com Fe-ridas no âmbito do Sistema Único de Saúde (SUS) do Município de Cáceres - MT, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres - MT, aprovou e eu sanciono a se-guinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Sistema Único de Saúde (SUS) do Município de Cáceres, a Política Municipal de Atenção In-tegral à Pessoa com Feridas, com o objetivo de assegurar a pre-venção, diagnóstico precoce, tratamento adequado, reabilitação e acompanhamento multidisciplinar contínuo de pessoas com fe-ridas agudas ou crônicas, visando à melhoria da qualidade de vi-da e à redução de agravos decorrentes dessas condições.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Para os efeitos desta Lei, consideram-se:\nI - Ferida aguda: lesão tecidual de origem traumática, cirúrgica ou infecciosa, com tempo estimado de cicatrização inferior a seis semanas;\nII - Ferida crônica: lesão tecidual persistente com duração superi-or a seis semanas, de difícil cicatrização, geralmente associada a doenças de base, como diabetes mellitus, insuficiência venosa ou arterial, entre outras;\nIII - Pessoa com ferida: todo indivíduo acometido por lesões cu-tâneas que afetem sua integridade física, capacidade funcional, condição psicossocial ou qualidade de vida.\n"
+      },
+      "art-0003": {
+       "label": "Art 3º",
+       "kind": "article",
+       "text": "Art 3º A Política Municipal de Atenção Integral à Pessoa com Fe-ridas será regida pelas seguintes diretrizes:\nI - Atendimento humanizado, ético, resolutivo e individualizado;\nII - Acesso universal, equitativo e contínuo ao cuidado especiali-zado em feridas, em todos os níveis de atenção à saúde;\nIII - Promoção da educação em saúde voltada à prevenção de le-sões, ao autocuidado e ao empoderamento dos usuários e cuida-dores;\nIV - Capacitação inicial e continuada dos profissionais da rede municipal de saúde em boas práticas no tratamento de feridas;\nV - Garantia de fornecimento regular de insumos, curativos, me-dicamentos e tecnologias adequadas, conforme protocolos clíni-cos;\nVI - Implantação de linhas de cuidado, protocolos assistenciais e fluxos de referência e contrarreferência entre os níveis de aten-ção.\n"
+      },
+      "art-0004": {
+       "label": "Art 4°",
+       "kind": "article",
+       "text": "Art 4° São assegurados às pessoas com feridas, no âmbito da re-de pública municipal de saúde:\nI - Atendimento prioritário nas Unidades Básicas de Saúde, Uni-dades de Pronto Atendimento e demais pontos da rede SUS local, com triagem rápida e encaminhamento adequado;\nII - Atendimento domiciliar por equipe da Estratégia Saúde da Família ou equipe multiprofissional especializada, especialmente nos casos em que houver impedimento de locomoção ou risco de agravamento da condição clínica;\nIII - Encaminhamento e acesso facilitado ao Ambulatório Munici-pal de Feridas, que deverá ser implantado conforme previsto nes-ta Lei, e estruturado com equipe técnica especializada em trata-mento de feridas agudas e crônicas;\nIV - Garantia de atendimento ambulatorial sistemático e contí-nuo, com protocolos clínicos e acompanhamento individualizado, realizados por equipe composta por profissionais capacitados, in-cluindo enfermeiros especialistas, médicos, técnicos de enferma-gem e demais profissionais de apoio;\nV - Disponibilização de veículos e estrutura de apoio logístico adequados para o transporte de profissionais e insumos destina-dos ao atendimento domiciliar das pessoas com feridas, especial-mente aquelas em situação de vulnerabilidade ou com mobilida-de reduzida;\nVI - Acompanhamento psicológico e social, quando indicado pela equipe de saúde, como parte da abordagem integral e humaniza-da do cuidado.\nParágrafo único. O Ambulatório Municipal de Feridas atuará também como centro de referência para a capacitação de profis-sionais da rede, apoio técnico às unidades básicas de saúde e in-tegração com os demais níveis de atenção.\n"
+      },
+      "art-0005": {
+       "label": "Art 5°",
+       "kind": "article",
+       "text": "Art 5° O Poder Executivo Municipal poderá celebrar convênios, termos de cooperação e parcerias com instituições de ensino su-perior, hospitais de referência, organizações da sociedade civil, conselhos de saúde, entre outros, com vistas à:\nI - Qualificação dos profissionais e desenvolvimento de protocolos clínicos;\nII - Pesquisa e inovação em tecnologias de cuidado de feridas;\nIII - Ações educativas e campanhas de conscientização da popu-lação.\n"
+      },
+      "art-0006": {
+       "label": "Art 6°",
+       "kind": "article",
+       "text": "Art 6° A Secretaria Municipal de Saúde, sob a coordenação do Poder Executivo, em prazo razoável a partir da publicação desta Lei, deverá adotar providências administrativas necessárias para a efetiva implementação da Política Municipal de Atenção Integral à Pessoa com Feridas, observada competência privativa do Chefe do Poder Executivo para a criação de órgãos. definição de estru-tura e provimento de cargos, incluindo, no que couber:\nI - A proposição, ao Chefe do Poder Executivo, de medidas para a criação e estruturação do Ambulatório Municipal de Feridas, com vistas à disponibilização de espaço físico adequado, equipe mul-tiprofissional especializada, equipamentos e insumos específicos para o tratamento de feridas agudas e crônicas, em conformida-de com protocolos clínicos atualizados:\nII - A sugestão de composição de equipe técnica especializada, composta, preferencialmente, por enfermeiros estomaterapeutas ou com capacitação comprovada em tratamento de feridas, mé-dicos, técnicos de enfermagem e, sempre que possível, profissio-nais das áreas de fisioterapia, nutrição e serviço social, respeita-das as normas legais para provimento de cargos e funções públi-cas;\nIII - A proposição de medidas para a disponibilização de veículos e recursos logísticos adequados ao atendimento domiciliar, visan-do à assistência integral e ao acompanhamento de pessoas com restrição de mobilidade ou em situação de vulnerabilidade:\nIV - A elaboração de plano de ação contendo metas, cronograma de implantação, indicadores de avaliação e fluxo de atendimento, articulado com a rede municipal de atenção à saúde:\nV - A definição, em conjunto com o Chefe do Poder Executivo, de protocolo para referência e contrarreferência entre unidades bá-sicas de saúde, o ambulatório e serviços hospitalares, garantindo a continuidade e integralidade do cuidado.\nParágrafo único. O Ambulatório Municipal de Feridas, uma vez criado por ato do Chefe do Poder Executivo, poderá atuar como centro de referência técnica para apoio às unidades de saúde da rede municipal, capacitação de profissionais e desenvolvimento de ações educativas junto à comunidade.\n"
+      },
+      "art-0007": {
+       "label": "Art.7º",
+       "kind": "article",
+       "text": "Art.7º As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias, suplementadas se ne-cessário, desde que haja prévia autorização na lei orçamentária anual e observância aos limites estabelecidos na Lei de Respon-sabilidade Fiscal, vedada a criação de novas despesas obrigatóri-as sem a respectiva previsão orçamentária, nos termos dos arti-gos 129 e 130 da Lei Orgânica Municipal e da jurisprudência do Supremo Tribunal Federal.\n"
+      },
+      "art-0008": {
+       "label": "Art.8º",
+       "kind": "article",
+       "text": "Art.8º Esta Lei entra em vigor na data de sua publicação.\nCáceres - MT, 04 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.427, de 4 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03425",
+   "short": "Lei 3425/2026",
+   "title": "Lei nº 3.425, de 4 de agosto de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2404",
+   "first_law": "lei-2026-03425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2404/lei_no_3.425_de_04_de_agosto_de_2026..pdf",
+     "sha256": "47d227486a4f41c4d4183097d310d326471e3e91a8ccaa7325d1e9c4580927e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.425, DE 04 DE AGOSTO DE 2026.\n\"Dispõe sobre a Valorização das Mulheres nas Artes Marciais e Promoção da Defesa Pessoal no âmbito do Município de Cáceres/ MT e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres - MT, aprovou e eu sanciono a se-guinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituída, no âmbito do Município de Cáceres MT, a Ação Municipal de Valorização das Mulheres nas Artes Marciais e de Promoção da Defesa Pessoal, com a finalidade de incentivar a prática de artes marciais e a difusão de técnicas de defesa pesso-al entre mulheres.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Art. 2º A ação instituída por esta Lei tem como objetivos:\nI - Incentivar a participação feminina nas artes marciais e nos es-portes de combate;\nII - Promover a autonomia, a segurança e a autoestima das mu-lheres;\nIII - Difundir conhecimentos básicos de defesa pessoal como ins-trumento de prevenção à violência contra a mulher;\nIV - Valorizar atletas, instrutoras e profissionais mulheres que atuam nas artes marciais;\nV - Estimular projetos sociais que utilizem as artes marciais como instrumento de inclusão social e proteção às mulheres.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Para a consecução dos objetivos desta Lei, o Poder Exe-cutivo poderá:\nI - Promover cursos, oficinas e treinamentos de defesa pessoal destinados ao público feminino;\nII - Firmar parcerias e convênios com academias, associações es-portivas, instituições de ensino e organizações da sociedade civil;\nIII - Realizar eventos, seminários, campanhas educativas e com-petições esportivas;\nIV - Incentivar a participação de mulheres instrutoras, atletas e profissionais da área em atividades públicas;\nV - Apoiar iniciativas e projetos sociais voltados à capacitação fe-minina em artes marciais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As atividades decorrentes desta Lei poderão ser reali-zadas em equipamentos públicos municipais, centros esportivos, unidades escolares, espaços comunitários ou em locais convenia-dos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá regulamentar esta Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, consignadas no or-çamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCáceres - MT, 04 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.425, de 4 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03424",
+   "short": "Lei 3424/2026",
+   "title": "Lei nº 3.424, de 3 de agosto de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2393",
+   "first_law": "lei-2026-03424",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2393/lei_no_3.424_de_03_de_agosto_de_2026..pdf",
+     "sha256": "deaf13d56535d4fb79eeb3a24f8dfbb22090105ac97dd48f42ff748a63a58c5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.424, DE 03 DE AGOSTO DE 2026.\n\"Revoga a Lei Municipal nº 3.335, de 30 de dezembro de 2024, que fixou os subsídios mensais dos Vereadores, Prefeito, Vice-pre-feito e Secretários Municipais de Cáceres-MT, declara a irrepeti-bilidade dos valores recebidos até a data da decisão liminar que suspendeu o pagamento dos subsídios parlamentares correspon-dentes ao aumento concedido, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres - MT, aprovou e eu sanciono a se-guinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica revogada a Lei Municipal nº 3.335, de 30 de dezem-bro de 2024, que fixou o subsídio mensal dos agentes políticos Municipais de Cáceres-MT.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Com a revogação prevista no art. 1º desta Lei, os subsídi-os dos agentes políticos municipais retornam, a partir da data de publicação desta Lei, aos valores anteriormente vigentes, estabe-lecidos pela legislação que precedeu a Lei Municipal nº 3.335, de 30 de dezembro de 2024, cuja eficácia fica expressamente res-taurada para esse fim, observados os limites dos arts. 29, incisos VI e VII, e 29-A, § 1º, da Constituição Federal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. São declarados irrepetíveis os valores recebidos pelos agentes políticos municipais a título de subsídio no período com-preendido entre 1º de janeiro de 2025 e a data da decisão liminar proferida nos autos do Processo nº 1000431-45.2025.8.11.0006 (Ação Popular - 4ª Vara Cível de Cáceres, Fazenda Pública), con-firmada posteriormente pelo Tribunal de Justiça do Estado de Ma-to Grosso, que determinou a suspensão do pagamento dos sub-sídios parlamentares no valor fixado pela Lei Municipal nº 3.335/ 2024.\n§ 1º A irrepetibilidade de que trata o caput deste artigo funda-menta-se: I - na boa-fé objetiva dos agentes políticos que recebe-ram os valores com base em lei municipal vigente e regularmente promulgada e publicada no Diário Oficial dos Municípios; II - na Resolução de Consulta nº 18/2013 - TP, do Tribunal de Contas do Estado de Mato Grosso, que orientou que o subsídio dos verea-dores deve ser fixado pelas respectivas Câmaras Municipais em cada legislatura para a subsequente, resolução essa que foi es-tritamente observada pela Câmara Municipal de Cáceres quando da edição da Lei Municipal nº 3.335/2024, inclusive com consulta prévia e resposta confirmatória do TCE/MT sobre sua vigência;\n§ 2º A irrepetibilidade prevista neste artigo abrange exclusiva-mente os valores efetivamente pagos até a data da decisão limi-nar referida no caput, confirmada posteriormente pelo Tribunal de Justiça do Estado de Mato Grosso.\n§ 3º O disposto neste artigo não prejudica a apreciação da ma-téria pelo Poder Judiciário nos autos do Processo nº 1000431-45.2025.8.11.0006 e em outras ações em curso, nem o exercício das competências constitucionais de controle externo pelo Tribunal de Contas do Estado de Mato Grosso.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. A Câmara Municipal e o Poder Executivo Municipal deve-rão adotar as medidas necessárias para o ajuste dos subsídios na folha de pagamento, e nas Leis Orçamentárias (PPA, LDO e LOA), de modo a restabelecer os valores anteriores à vigência da Lei Municipal nº 3.335/2024, a partir da data de publicação desta Lei, caso ainda não tenha sido feito.\n§ 1º A diferença apurada entre a dotação orçamentária consigna-da para o pagamento dos subsídios nos valores fixados pela Lei Municipal nº 3.335, de 30 de dezembro de 2024, e a despesa efe-tivamente executada nos valores restabelecidos por esta Lei será objeto de anulação parcial de dotação, revertendo ao orçamento do respectivo Poder, nos termos do art. 38 da Lei federal nº 4.320, de 17 de março de 1964, podendo servir de recurso para a aber-tura de créditos suplementares no âmbito do próprio orçamento, na forma do art. 43, § 1º, inciso III, da mesma Lei.\n§ 2º Eventual saldo financeiro dos recursos recebidos a título de duodécimo e não utilizados pela Câmara Municipal até o encerra-mento do exercício será restituído ao caixa único do Tesouro Mu-nicipal ou deduzido das primeiras parcelas duodecimais do exer-cício seguinte, nos termos do art. 168, § 2º, da Constituição Fede-ral.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCáceres - MT, 03 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.424, de 3 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03423",
+   "short": "Lei 3423/2026",
+   "title": "Lei nº 3.423, de 31 de julho de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2392",
+   "first_law": "lei-2026-03423",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-03",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2392/lei_no_3.423_de_31_de_julho_de_2026.pdf",
+     "sha256": "616f8621d7f56b973ed772571d1f9d65800115dd6eafc5f6f619f0ff9ba990f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.423, DE 31 DE JULHO DE 2026 \"Autoriza o Poder Executivo Municipal a receber imóvel da União destinado à implantação de empreendimento habitacional de in-teresse social no âmbito do Programa Minha Casa, Minha Vida - FAR, autoriza a participação do Município no Programa e dá ou-tras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres - MT, aprovou e eu sanciono a se-guinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo autorizado a receber da União, mediante doação, cessão, CDRU ou outro instrumento jurídico ad-mitido na legislação federal, imóvel urbano destinado exclusiva-mente à implantação de empreendimento habitacional de inte-resse social integrante do Programa Minha Casa, Minha Vida - FAR.\nParágrafo único. O imóvel deverá permanecer vinculado à fina-lidade habitacional de interesse social prevista nesta Lei e na le-gislação federal aplicável.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Município fica autorizado a participar do Programa Mi-nha Casa, Minha Vida - FAR, na condição de ente público parceiro, observadas as normas expedidas pelo Ministério das Cidades, pe-la Caixa Econômica Federal e demais órgãos competentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Compete ao Município:\nI. disponibilizar os imóveis destinados aos empreendimentos;\nII. fornecer as informações urbanísticas necessárias;\nIII. emitir diretrizes, certidões, licenças e demais atos administra-tivos de sua competência;\nIV. promover a seleção e indicação dos beneficiários, observadas as normas federais;\nV. prestar apoio institucional durante todas as fases do empreen-dimento;\nI.acompanhar a execução do empreendimento, sem interferir na competência técnica da Caixa Econômica Federal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. A seleção da empresa responsável pela elaboração dos projetos, construção das unidades habitacionais e demais ativida-des necessárias será realizada por meio de Chamamento Público conduzido pelo Município observadas:\nI. a Lei Federal nº 14.620, de 13 de julho de 2023;\nII. a regulamentação do Fundo de Arrendamento Residencial - FAR;\nIII. as Portarias do Ministério das Cidades;\nIV. os normativos operacionais da Caixa Econômica Federal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. As obras de infraestrutura interna e demais investimen-tos necessários à implantação do empreendimento serão execu-tados pela empresa que vencer o Chamamento Público, conforme as regras do Programa Minha Casa, Minha Vida - FAR.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. O Município poderá celebrar:\nI. Acordo de Cooperação;\nII. Termo de Compromisso;\nIII. Convênio;\nIV. Protocolo de Intenções;\nV. demais instrumentos jurídicos necessários com:\na) União;\nb) Ministério das Cidades;\nc) Caixa Econômica Federal;\nd) Estado de Mato Grosso;\ne) empresas selecionadas mediante Chamamento Público cum-prindo critério da Caixa Econômica Federal e Ministério das Cida-des.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Poderá o Município conceder incentivos previstos na Lei Complementar Municipal que instituirá o Programa de Desonera-ção Fiscal da Habitação de Interesse Social destinados à viabiliza-ção do empreendimento habitacional de interesse social, especi-almente:\nI. isenção de IPTU incidente sobre a área durante a implantação;\nII. isenção das taxas de aprovação de projetos;\nIII. isenção das taxas de licenciamento;\nIV. isenção do IBS, quando autorizada pela legislação municipal.\nParágrafo único. Os incentivos previstos neste artigo observa-rão a legislação tributária municipal e a Lei de Responsabilidade Fiscal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. As unidades habitacionais produzidas destinar-se-ão ex-clusivamente às famílias enquadradas nos critérios do Programa Minha Casa, Minha Vida - FAR.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. As despesas decorrentes da execução desta Lei, se hou-ver, correrão por conta das dotações orçamentárias próprias.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Executivo poderá editar os atos regulamentares necessários à execução desta Lei.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. E Esta Lei entra em vigor na data de sua publicação, re-vogadas as disposições em contrário.\nCáceres - MT, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.423, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00257",
+   "short": "LC 257/2026",
+   "title": "Lei Complementar nº 257, de 31 de julho de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2403",
+   "first_law": "lc-2026-00257",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2403/lei_complementar_no_257_de_31_de_julho_de_2026.pdf",
+     "sha256": "8def1cfdce5dd18278e9d3cb670fe4d11aa518f57a6459ce92a637f779993ed4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 257 DE 31 DE JULHO DE 2026 \"DISPÕE SOBRE A CONCESSÃO DE INCENTIVOS FISCAIS AOS EMPREENDIMENTOS HABITACIONAIS DE INTERESSE SOCIAL VINCULADOS AO PROGRAMA MINHA CASA, MINHA VIDA - PMCMV, E DÁ OUTRAS PROVIDÊNCIAS.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres aprovou e eu sanciono a seguinte Lei Complementar\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º Fica instituído o Programa Municipal de Desoneração Fiscal da Habitação de Interesse Social, destinado aos empreendimen-tos vinculados ao Programa Minha Casa, Minha Vida - PMCMV, fi-nanciados com recursos:\nI. Fundo de Arrendamento Residencial - FAR;\nII. Fundo de Desenvolvimento Social - FDS;\nIII. Fundo Nacional de Habitação de Interesse Social - FNHIS;\nIV. Fundo de Garantia do Tempo de Serviço - FGTS;\nV. demais programas habitacionais de interesse social reconheci-dos pelo Governo Federal ou Estadual, para os beneficiários do Faixa 0 e Faixa 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei possui os seguintes objetivos:\nI. reduzir o déficit habitacional;\nII. estimular investimentos privados em habitação popular de in-teresse social;\nIII. reduzir o custo final e promover a melhor qualidade das unida-des habitacionais;\nIV. ampliar o acesso da população de baixa renda à moradia dig-na, sobretudo:\na) Famílias que a mulher como chefe da família;\nb) Idosos em situação de vulnerabilidade social;\nc) Mulheres vítimas de violência; e,\nd) Famílias com PNE dentre seus integrantes.\nV. promover desenvolvimento econômico, geração de empregos e aumento da arrecadação indireta do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS ISENÇÕES TRIBUTÁRIAS\n## SEÇÃO I DO IMPOSTO SOBRE SERVIÇOS DE QUALQUER NATUREZA - ISSQN\nArt. 3º Fica concedida isenção do IBS incidente sobre:\nI. construção civil;\nII. engenharia;\nIII. arquitetura;\nIV. terraplenagem;\nV. sondagens;\nVI. instalações elétricas;\nVII. instalações hidráulicas;\nVIII. demais serviços diretamente relacionados à implantação do empreendimento habitacional.\nParágrafo único: A isenção vigorará durante toda a execução da obra.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## SEÇÃO II DO IMPOSTO DE TRANSMISSÃO DE BENS IMÓVEIS\nArt. 4º. Fica concedida isenção do ITBI:\nI. na aquisição do imóvel pelo FAR, FDS, FNHIS ou outro fundo pú-blico destinado ao empreendimento;\nII. na transferência da unidade ao beneficiário final;\nIII. na primeira transmissão do imóvel ao mutuário beneficiário do PMCMV.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## SEÇÃO III DO IMPOSTO PREDIAL TERRITORIAL E URBANO\nArt. 5º. Ficam isentos do IPTU:\nI. o imóvel objeto do empreendimento durante sua implantação;\nII. as unidades habitacionais até sua entrega aos beneficiários;\nIII. os imóveis pertencentes ao FAR enquanto permanecerem re-gistrados em seu nome.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## SEÇÃO IV DAS TAXAS\nArt. 6º. Ficam isentos as taxas:\nI. de aprovação de projetos;\nII. de alvará de construção;\nIII. licença urbanística;\nIV. Habite-se;\nV. certidões relacionadas ao empreendimento;\nVI. aprovação de loteamentos vinculados ao programa;\nVII. demais taxas diretamente relacionadas ao empreendimento.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DOS BENEFICIÁRIOS\nArt. 7º. Poderão usufruir dos benefícios:\nI. construtoras habilitadas pela Caixa Econômica Federal;\nII. entidades organizadoras, gestoras do PMCMV;\nIII. cooperativas habitacionais;\nIV. associações;\nV. Fundo de Arrendamento Residencial - FAR;\nVI. Fundo de Desenvolvimento Social - FDS;\nVII. Fundo de Habitação de Interesse Social - FHIS;\nVIII. beneficiários finais.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS CONDIÇÕES\nArt. 8º. Os benefícios fiscais ficam condicionados:\nI. à contratação do empreendimento pela Caixa Econômica Fede-ral;\nII. à destinação exclusiva para Habitação de Interesse Social;\nIII. à observância das normas do Ministério das Cidades;\nIV. à manutenção da finalidade social.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO V DA PERDA DOS BENEFÍCIOS\nArt. 9º. A utilização do imóvel para finalidade diversa implicará:\nI. cancelamento dos benefícios;\nII. cobrança dos tributos dispensados;\nIII. atualização monetária;\nIV. juros e multa previstos na legislação tributária.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DAS DISPOSIÇÕES FINAIS\nArt. 10. O Poder Executivo poderá regulamentar esta Lei median-te Decreto.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. As despesas decorrentes desta Lei correrão à conta das dotações próprias.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 257, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03422",
+   "short": "Lei 3422/2026",
+   "title": "Lei nº 3.422, de 20 de julho de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2312",
+   "first_law": "lei-2026-03422",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-23",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2312/lei_no_3.422_de_20_de_julho_de_2026.pdf",
+     "sha256": "885f6cf2119a5f2768f0bb192bb3675948b06e9e3e9bdb7ef0558b9ea472e860",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.422, DE 20 DE JULHO DE 2026 \"Dispõe sobre autorização para a transferência de recursos financeiros ao Conselho Comunitário de Segurança Pública de Cáceres-CONSEG, e dispõe também sobre a abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cidadania, e dá outras providências\".\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art.\n74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres - MT, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a firmar Termo de Fomento com o Conselho Comunitário de Segurança Pública de Cáceres-CONSEG e a transferir recursos financeiros até a importância monetária de R$50.000,00 (cinquenta mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A transferência financeira autorizada por esta Lei, destina-se exclusivamente à execução das ações previstas no Plano de Trabalho, integrante do Termo de Fomento, visando o fortalecimento das políticas públicas de proteção e atendimento às mulheres em situação de violência, por meio da implementação, manutenção e aperfeiçoamento das atividades desenvolvidas pelo Conselho Comunitário de Segurança Pública de Cáceres-CONSEG, em articulação com a Rede de Enfrentamento à Violência Contra a Mulher.\nParágrafo Único. Os recursos de que trata o caput deste artigo deverão ser aplicados exclusivamente nas despesas necessárias ao cumprimento do objeto da parceria, vedada sua utilização para finalidade diversa da estabelecida no Plano de Trabalho e no Termo de Fomento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos financeiros de que trata esta Lei serão repassados em parcela única, mediante depósito em conta bancária espe-cífica da parceria, mantida em instituição financeira oficial, com aplicação financeira automática, destinada exclusivamente à movi-mentação dos recursos do Termo de Fomento.\n§ 1º Os recursos financeiros, enquanto não empregados na execução do objeto da parceria, permanecerão aplicados financeiramente, sendo vedada sua utilização para finalidade diversa da prevista no Plano de Trabalho.\n§ 2º Os rendimentos provenientes da aplicação financeira integrarão o valor da parceria e serão obrigatoriamente utilizados na exe-cução do objeto pactuado, sujeitando-se às mesmas condições de aplicação, controle, fiscalização e prestação de contas dos recursos originalmente transferidos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A prestação de contas da aplicação dos recursos financeiros será apresentada pelo Conselho Comunitário de Segurança Públi-ca de Cáceres - CONSEG ao Município de Cáceres, na forma e nos prazos estabelecidos no Termo de Fomento, observadas as disposi-ções da Lei Federal nº 13.019, de 31 de julho de 2014, e suas alterações, bem como os atos normativos municipais aplicáveis.\nParágrafo Único. A prestação de contas deverá demonstrar a execução integral do objeto da parceria, a regular aplicação dos recur-sos públicos e dos rendimentos financeiros, mediante apresentação dos documentos comprobatórios exigidos pela legislação vigente e pelo Termo de Fomento.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 50.000,00 (cinquenta mil reais), conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n11 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Unidade:\n04 - FUNDO MUNICIPAL DOS DIREITOS DA MULHER-FMDM Função:\n08 - Assistência Social Subfunção:\n244 - Assistência Comunitária Programa:\n1009 - POLÍTICAS PARA AS MULHERES E PROMOÇÃO DA IGUALDADE RACIAL Proj/Atividade:\n1.063 - TRANSF REC AO CONSELHO COMUNITÁRIO DE SEGURANÇA PÚBLICA DE CÁCERES-CONSEG, DESTINA-DOS AO FORTALECIMENTO ÀS AÇÕES DE PROTEÇÃO E ATENDIMENTO ÀS MULHERES Natureza da Despesa Fonte de Recursos Valor R$ 3.3.50. Transferências a Institui-ções Privadas Sem Fins Lucrativos (1.500) Recursos não Vinculados de Impostos 50.000,00\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6°",
+       "kind": "article",
+       "text": "Artigo 6° Os recursos necessários à abertura do crédito de que trata o art. 5o serão cobertos pela anulação parcial da dotação abaixo discriminada, conforme disposto no inciso III, § 1º do art. 43 da Lei Federal nº 4.320/1964.\nÓrgão:\n01 - CÂMARA MUNICIPAL Unidade:\n01 - CÂMARA MUNICIPAL Função:\n01 - Legislativa Subfunção:\n031 - Ação Legislativa Programa:\n1001 - ATUAÇÃO LEGISLATIVA, ADMINISTRATIVA E FISCALIZADORA Proj/Atividade:\n2.001 - MAN E ENC C/AS ATIVIDADES DA CÂMARA MUNICIPAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90. Aplicações Diretas (1.500) Recursos não Vinculados de Impostos 50.000,00\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º O Crédito Adicional Especial passa a integrar a Lei nº 3.394, de 31 de dezembro de 2025-LOA/2026, Lei nº 3.392, de 31 de dezembro de 2025-LDO/2026 e Lei nº 3.393, de 31 de dezembro de 2025-PPA-Quadriênio 2026-2029, e suas alterações.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8°",
+       "kind": "article",
+       "text": "Artigo 8° - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres - MT, 20 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.422, de 20 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03421",
+   "short": "Lei 3421/2026",
+   "title": "Lei nº 3.421, de 16 de julho de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2244",
+   "first_law": "lei-2026-03421",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-17",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2244/lei_no_3.421_de_16_de_julho_de_2026.pdf",
+     "sha256": "0d74aa9abdb4d2b1040dc4dca29ae0c8f0ca55601ad7ccc82e2898b4cf3eb13a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.421, DE 16 DE JULHO DE 2026 \"Altera a Lei nº 3.417, de 30 de junho de 2026, para modificar as condições de parcelamento previstas no art. 12, e dá outras pro-vidências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres - MT, aprovou e eu sanciono a se-guinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso V do art. 12 da Lei nº 3.417, de 30 de junho de 2026, passa a vigorar com a seguinte redação:\n\"Art. 12. (...)\nV - para pagamento parcelado de 25 (vinte e cinco) a 48 (quaren-ta e oito) meses: desconto de 20% (vinte por cento) sobre o valor dos juros de mora e sobre o valor da multa moratória.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica acrescido o inciso VI ao art. 12 da Lei nº 3.417, de 30 de junho de 2026, com a seguinte redação:\n\"Art. 12. (...)\nVI - para pagamento parcelado de 49 (quarenta e nove) a 60 (ses-senta) meses: desconto de 10% (dez por cento) sobre o valor dos juros de mora e sobre o valor da multa moratória.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCáceres - MT, 16 de julho de 2026.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres INSTITUTO MUNICIPAL DE PREVIDENCIA SOCIAL DOS SERVIDORES DE CÁCERES PORTARIA Nº 053/2026 \"DISPÕE SOBRE A EXONERAÇÃO DO SERVIDOR JULICLEI GOMES DE ALMEIDA DO CARGO DE GERENTE DE ADMINIS-TRAÇÃO DO PREVICÁCERES\".\nO Diretor Executivo do PREVICÁCERES, Instituto Municipal de Pre-vidência Social dos Servidores do Município de Cáceres, Estado de Mato Grosso, no uso de suas atribuições legais que lhe confere o\n"
+      },
+      "art-0119": {
+       "label": "Art. 119",
+       "kind": "article",
+       "text": "Art. 119, inciso V, da Lei Complementar nº 181, de 03 de maio de 2022, Considerando o Processo Administrativo sob Memorando G-DOC nº 7863/2026, Resolve:\nArt. 1º. Exonerar Juliclei Gomes de Almeida do cargo de Gerente de Administração do Instituto Municipal de Previdência Social dos Servidores de Cáceres - PREVICÁCERES, a partir de 20 de julho de 2026.\nArt. 2º. Esta portaria entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nRegistre-se, publique-se, cumpre-se.\nCÁCERES/MT, 16 DE JULHO DE 2026.\nVITOR MIGUEL DE OLIVEIRA Diretor Executivo SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO/COORDENAÇÃO ADMINISTRATIVA DECRETO Nº 412 DE 15 DE JULHO DE 2026 \"Dispõe sobre a nomeação de coordenadores pedagógicos escolares da rede municipal de ensino de Cáceres-MT e dá outras providên-cias\".\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o Artigo 74, Inciso VIII da Lei Orgânica Municipal, e:\nCONSIDERANDO O QUE CONSTA NO PROCESSO SUBMETIDO AO MEMORANDO GDOC SOB Nº 7568, DE 14 DE JULHO DE 2026;\nRESOLVE:\nArt. 1º Nomear a senhora abaixo relacionada, para exercer as funções de Coordenadora Pedagógico Escolar, a partir do dia 21 de julho de 2026.\nNOME UNIDADE ESCOLAR/NÚCLEO ESCOLAR Amanda da Silva Freitas EMEI Professora Léa Maria Lara Silva\nArt. 2º Este Decreto entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 15 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.421, de 16 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03414",
+   "short": "Lei 3414/2026",
+   "title": "Lei nº 3.414, de 16 de junho de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2228",
+   "first_law": "lei-2026-03414",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-22",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2228/lei_no_3.414_de_16_de_junho_de_2026.pdf",
+     "sha256": "12b7f53e97da7ed00aca24ffd388fd5e2177d193cf60f4f659dcfe8b0763bc7c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.414, DE 16 DE JUNHO DE 2026 \"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Esporte e Lazer e dá outras providências\" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pelo art.\n74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 129.955,18 (cento e vinte e nove mil, novecentos e cinquenta e cinco reais e dezoito centavos), conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n12 - SEC. MUNICIPAL DE ESPORTE E LAZER Unidade:\n02 - FUNDO MUNICIPAL DO ESPORTE E LAZER-FMEL Função:\n27 - Desporto e Lazer Subfunção:\n812 - Desporto Comunitário Programa:\n1010 - FOMENTO, PROMOÇÃO E DESENVOLVIMENTO DE AÇÕES ESPORTIVAS, EDUCACIONAIS, AMADORAS E DE ALTO RENDIMEN-TO Proj/Atividade:\n1.060 - AQUISIÇÃO DE IMOVEL DESTINADO À PRÁTICAS ESPORTIVAS Natureza da Despe-sa Fonte de Recursos Valor R$ 4.5.90 Aplicações Diretas (2.500) Recursos não Vinculados de Impostos 129.955,18\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos necessários à abertura do crédito de que trata o art. 1° o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior, conforme disposto no inciso I, do § 1º do art. 43 da Lei Federal nº 4.320/1964.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Crédito Adicional Especial passa a integrar a Lei nº 3.394, de 31 de dezembro de 2025-LOA/2026, Lei nº 3.392, de 31 de dezembro de 2025-LDO/2026 e Lei nº 3.393, de 31 de dezembro de 2025-PPA-Quadriênio 2026-2029, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura Municipal de Cáceres/MT, 16 de junho de 2026.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO/ COORDENAÇÃO ADMINISTRATIVA DECRETO Nº 348 DE 16 DE JUNHO DE 2026 A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o Artigo 74, In-ciso VIII da Lei Orgânica Municipal, e:\nCONSIDERANDO O QUE CONSTA NO PROCESSO SUB-METIDO AO MEMORANDO GDOC SOB Nº 2032, DE 16 DE JU-NHO DE 2026;\nRESOLVE:\nArt. 1º Exonerar a pedido a servidora NATACHA BARBARA DE SOUZA NETO, cargo Professora Licenciada em Pedagogia com Docência, (30hs/aula), matrícula 21124-2, lotada na Se-cretaria Municipal de Educação, do Município de Cáceres, Estado de Mato Grosso, a partir do dia 16 de junho de 2026.\nArt. 2º Este Decreto entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 16 de junho de 2026.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres FRANSÉRGIO ROJAS PIOVESAN Secretário Municipal de Educação SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO/ COORDENAÇÃO ADMINISTRATIVA DECRETO Nº 350 DE 17 DE JUNHO DE 2026 A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o Artigo 74, In-ciso VIII da Lei Orgânica Municipal, e:\nCONSIDERANDO O QUE CONSTA NO PROCESSO SUB-METIDO AO MEMORANDO GDOC SOB Nº 20010, DE 11 DE JUNHO DE 2026;\nRESOLVE:\nArt. 1º Exonerar a pedido a servidora BARBARA LARA FLORES, cargo Enfermeira (N/S) (40HS), matrícula 19168-2, lotada na Secretaria Municipal de Saúde, do Município de Cáceres, Estado de Mato Grosso, a partir do dia 23 de junho de 2026.\nArt. 2º Este Decreto entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 17 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.414, de 16 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03413",
+   "short": "Lei 3413/2026",
+   "title": "Lei nº 3.413, de 10 de junho de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2227",
+   "first_law": "lei-2026-03413",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-12",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2227/lei_no_3.413_de_10_de_junho_de_2026.pdf",
+     "sha256": "ee26d3b889e597010637fa52a30b0c8cd6367fee7663d6cb72e0742a86e82b1c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.413, DE 10 DE JUNHO DE 2026 \"Revoga a Lei Municipal n° 3.412, de 27 de Maio de 2026, que institui o auxílio-alimentação aos Vereadores da Câmara Munici-pal de Cáceres-MT, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câ-mara Municipal de Cáceres-MT aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º Fica revogada, em sua totalidade, a Lei Municipal n°3.412, de 27 de Maio de 2026, que \"Institui o auxílio-alimenta-ção, em pecúnia, aos Vereadores da Câmara Municipal de Cáce-res-MT e dá outras providências\".\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º As dotações orçamentárias anteriormente destinadas ao custeio de auxílio-alimentação revogado por esta Lei retorna-rão ao orçamento geral do Poder Legislativo, podendo ser rema-nejadas para outras finalidades de interesse público, respeitadas as disposições legais vigentes.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3°",
+       "kind": "article",
+       "text": "Artigo 3° - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º Revogam-se as disposições em contrário.\nPrefeitura Municipal de Cáceres/MT, 10 de Junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.413, de 10 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03411",
+   "short": "Lei 3411/2026",
+   "title": "Lei nº 3.411, de 27 de maio de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2224",
+   "first_law": "lei-2026-03411",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2224/lei_no_3.411_de_27_de_maio_de_202.pdf",
+     "sha256": "6b92426c3b60f3180a8727f05d7ea528c8fb0a3dd16dec0ee0f825d5e74f37b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.411, DE 27 DE MAIO DE 2026 \"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cida-dania e dá outras providências\" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pelo art.\n74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 400.000,00 (quatrocentos mil reais), conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n11 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Unidade:\n03 - FUNDO MUNICIPAL DOS DIREITOS DA CRIANÇA E DO ADOLE Função:\n08 - Assistência Social Subfunção:\n243 - Assistência à Criança e ao Adolescente Programa:\n1008 - ASSISTÊNCIA SOCIAL Proj/Atividade:\n1.061 - TRANSFERENCIA DE RECURSOS A INSTITUIÇÕES QUE DESENVOLVEM PROJETOS VOLTA-DOS A CRIANÇA E AO ADOLESCENTE Natureza da Despesa Fonte de Recursos Valor R$ 3.3.50. Transferências a instituições privadas sem fins lucrativos (2.662) Transferências de Recursos dos Fundos Municipais de Assistência Social 319.233,98 3.3.50. Transferências a instituições privadas sem fins lucrativos (2.669) Outros Recursos Vinculados à Assistência Social 80.766,02\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior, conforme disposto no inciso I, do § 1º do art. 43 da Lei Federal nº 4.320/1964.\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º O Crédito Adicional Especial passa a integrar a Lei nº 3.394, de 31 de dezembro de 2025-LOA/2026, Lei nº 3.392, de 31 de dezembro de 2025-LDO/2026 e Lei nº 3.393, de 31 de dezembro de 2025-PPA-Quadriênio 2026-2029, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura Municipal de Cáceres/MT, 27 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.411, de 27 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03410",
+   "short": "Lei 3410/2026",
+   "title": "Lei nº 3.410, de 27 de maio de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2223",
+   "first_law": "lei-2026-03410",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2223/lei_no_3.410_de_27_de_maio_de_2026.pdf",
+     "sha256": "afc6e4af8bf9b565b0f09a8381cfa2e3308b798903204b3a395edcf94e325357",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.410, DE 27 DE MAIO DE 2026 \"Dispõe sobre autorização para efetuar a transposição, o remane-jamento e a transferência de recursos de uma categoria de pro-gramação para outra ou de um órgão para outro, na forma pre-vista no Inciso VI, do Art. 167, da Constituição Federal, e na Lei Municipal nº 3.392, de 31 de dezembro de 2025-LDO/2026, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câ-mara Municipal de Cáceres-MT aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica a Chefe do Poder Executivo autorizada a proceder, no âmbito da Lei Orçamentária Anual para o Exercício Financeiro de 2026, a transposição, o remanejamento e a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, até o limite de 4,0% (quatro por cento) do total geral do orçamento aprovado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei, entende-se como:\nI - Transposição: são realocações de dotações orçamentárias no âmbito dos programas de trabalho dentro do mesmo órgão;\nII - Remanejamento: são realocações de dotações orçamentárias destinação de recursos de um órgão para outro;\nIII - Transferência: são as realocações de dotações orçamentárias entre as categorias econômicas de despesas, dentro do mesmo órgão e do mesmo programa de trabalho.\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º Esta Lei entrará em vigor na data de sua publicação, revo-gadas as disposições em contrário.\nPrefeitura Municipal de Cáceres/MT, 27 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.410, de 27 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03409",
+   "short": "Lei 3409/2026",
+   "title": "Lei nº 3.409, de 27 de maio de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2222",
+   "first_law": "lei-2026-03409",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2222/lei_no_3.409_de_27_de_maio_de_2026.pdf",
+     "sha256": "3669fb4160605ca0136c23d443628f8bcec88fd35e650fbc35520cf6aa7a3207",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.409, DE 27 DE MAIO DE 2026 \"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cida-dania e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pelo art.\n74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 80.000,00 (oitenta mil reais), conforme as funci-onais-programáticas a seguir discriminadas:\nÓrgão:\n11 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Unidade:\n08 - FUNDO MUNICIPAL DE DEFESA DOS DIREITOS DA PESSOA IDOSA Funcão:\n08 - Assistência Social Subfunção:\n241 - Assistência à Pessoa Idosa Programa:\n1008 - ASSISTÊNCIA SOCIAL Proj/Atividade:\n1.062 - TRANSFERENCIA DE RECURSOS A INSTITUIÇÕES QUE DESENVOLVEM PROJETOS VOL-TADOS A PESSOA IDOSA Natureza da Despesa Fonte de Recursos Valor R$ 3.3.50. Transferências a instituições privadas sem fins lucrativos (2.662) Transferências de Recursos dos Fundos Municipais de Assistência Social 80.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior, conforme disposto no inciso I, do § 1º do art. 43 da Lei Federal nº 4.320/1964.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Crédito Adicional Especial passa a integrar a Lei nº 3.394, de 31 de dezembro de 2025-LOA/2026, Lei nº 3.392, de 31 de dezembro de 2025-LDO/2026 e Lei nº 3.393, de 31 de dezembro de 2025-PPA-Quadriênio 2026-2029, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura Municipal de Cáceres/MT, 27 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.409, de 27 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03408",
+   "short": "Lei 3408/2026",
+   "title": "Lei nº 3.408, de 27 de maio de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2221",
+   "first_law": "lei-2026-03408",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2221/lei_no_3.408_de_27_de_maio_de_2026.pdf",
+     "sha256": "8788a3500d31b7a52c54855855a32a99fa6c9bcc6230388e24972df3be641eca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.408, DE 27 DE MAIO DE 2026 \"Dispõe sobre autorização para abertura de Crédito Adicional Suplementar transferindo saldo orçamentário para a Câmara Municipal e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pelo art.\n74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Suplementar no valor de R$ 2.360.809,39 (dois milhões trezentos e sessenta mil oitocentos e nove reais e trinta e nove centavos), conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n01 - CÂMARA MUNICIPAL Unidade:\n01 - CÂMARA MUNICIPAL Função:\n01 - Legislativa Subfunção:\n031 - Ação Legislativa Programa:\n1001 - Atuação Legislativa, Administrativa e Fiscalizadora Proj/Atividade:\n2.001 - MAN E ENC C/AS ATIVIDADES DA CÂMARA MUNICIPAL Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.\nAplicações Diretas (1.500) Recursos não Vinculados de Impostos 617.000,00 3.3.90.\nAplicações Diretas (1.500) Recursos não Vinculados de Impostos 1.662.176,27 Órgão:\n01 - CÂMARA MUNICIPAL Unidade:\n01 - CÂMARA MUNICIPAL Função:\n01 - Legislativa Subfunção:\n031 - Ação Legislativa Programa:\n1001 - Atuação Legislativa, Administrativa e Fiscalizadora Proj/Atividade:\n2.002 - CAPACITAÇÃO DE SERVIDORES DA CÂMARA MUNICIPAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.\nAplicações Diretas (1.500) Recursos não Vinculados de Impostos 80.000,00 Órgão:\n01 - CÂMARA MUNICIPAL Unidade:\n01 - CÂMARA MUNICIPAL Função:\n01 - Legislativa Subfunção:\n031 - Ação Legislativa Programa:\n1001 - Atuação Legislativa, Administrativa e Fiscalizadora Proj/Atividade:\n2.003 - MAN C/AS ATIV DE PUBLICIDADE Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.\nAplicações Diretas (1.500) Recursos não Vinculados de Impostos 1.633,12\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - Os recursos necessários à abertura do crédito de que trata o art. 1º serão cobertos por anulação parcial de dotação orçamen-tária, nos termos do art. 43, §1º, III, da Lei Federal nº 4.320/1964.\nÓrgão:\n04 - SEC. MUNICIPAL DE FINANÇAS Unidade:\n01 - SECRETARIA MUNICIPAL DE FINANÇAS Função:\n28 - Encargos Especiais Subfunção:\n846 - Outros Encargos Especiais Programa:\n1018 - OPERAÇÕES ESPECIAIS Proj/Atividade:\n0.002 - PAGAMENTO DE PRECATÓRIOS JUDICIAIS Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.\nAplicações Diretas (1.500) Recursos não Vinculados de Impostos 2.360.809,39\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- O Crédito Adicional Suplementar passa a integrar a Lei nº 3.394, de 31 de dezembro de 2025-LOA/2026, Lei nº 3.392, de 31 de dezembro de 2025-LDO/2026 e Lei nº 3.393, de 31 de dezembro de 2025-PPA-Quadriênio 2026-2029, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPrefeitura Municipal de Cáceres/MT, 27 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.408, de 27 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03407",
+   "short": "Lei 3407/2026",
+   "title": "Lei nº 3.407, de 30 de abril de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2220",
+   "first_law": "lei-2026-03407",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-20",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2220/lei_no_3.407_de_30_de_abril_de_2026.pdf",
+     "sha256": "37a7fcc75669bbcb908a5ba457cc9cebf3b4b9ba1a8f37835205648e1ade0304",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.407, DE 30 DE ABRIL DE 2026 \"Dispõe sobre a instituição da Sexta-Feira da Paixão (Sex-ta-Feira Santa) como feriado religioso municipal, e dá ou-tras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câ-mara Municipal de Cáceres-MT aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica considerado feriado religioso no Município de Cáce-res, a data de comemoração a seguir especificada:\nI - Sexta-feira da Paixão (Sexta-Feira Santa).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Revogam-se as disposições em contrário.\nCáceres-MT, em 30 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.407, de 30 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03405",
+   "short": "Lei 3405/2026",
+   "title": "Lei nº 3.405, de 27 de abril de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2215",
+   "first_law": "lei-2026-03405",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-28",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2215/lei_no_3.405_de_27_de_abril_de_2026.pdf",
+     "sha256": "81b48454ee1a679adae9b5b8382e35c35e1b90071c3eba1d5333ec1697fe58e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.405, DE 27 DE ABRIL DE 2026 \"Estabelece reajuste do auxílio-alimentação previsto na Lei Ordi-nária nº 3.005, de 25 de novembro de 2021.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT aprovou, e eu sanciono a se-guinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O auxílio-alimentação dos servidores públicos da Câmara Municipal de Cáceres, previsto na Lei Ordinária nº 3.005, de 25 de novembro de 2021, alterada pela Lei nº 3.338, de 21 de mar-ço de 2025, e suas demais emendas, fica reajustado com o acréscimo de R$ 400,00 (quatrocentos reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se as disposições em contrário.\nCáceres-MT, 27 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.405, de 27 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03404",
+   "short": "Lei 3404/2026",
+   "title": "Lei nº 3.404, de 17 de abril de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2213",
+   "first_law": "lei-2026-03404",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2213/lei_no_3.404_de_17_de_abril_de_2026.pdf",
+     "sha256": "757629ff8556441e9facbbadf76bb0b6b3123656b0ec3893d0f8c83fad2b91d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.404, DE 17 DE ABRIL DE 2026 \"Denomina \"Avenida Ernani Martins\" a atual Avenida Brasil, via la-teral à Prefeitura Municipal de Cáceres, atendendo à solicitação do Deputado Estadual Júlio Campos.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câ-mara Municipal de Cáceres-MT aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Passa a denominar-se \"Avenida Ernani Martins\" a atual Avenida Brasil, localizada lateralmente ao Paço Municipal (Prefei-tura de Cáceres), no Município de Cáceres-MT.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo Municipal providenciará a colocação de placas indicativas, bem como a comunicação da nova denomina-ção aos órgãos prestadores de serviços públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 17 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.404, de 17 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03401",
+   "short": "Lei 3401/2026",
+   "title": "Lei nº 3.401, de 14 de abril de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2210",
+   "first_law": "lei-2026-03401",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2210/lei_no_3.401_de_14_de_abril_de_2026.pdf",
+     "sha256": "751bb362102563e6fefecbb01befcae7385341b2e3583a824c4c486b12ab0ed7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.401, DE 14 DE ABRIL DE 2026 \"Dispõe sobre diretrizes de proteção, orientação para uso respon-sável e critérios de aquisição, posse e porte de spray de pimenta por mulheres para fins de defesa pessoal no âmbito do Município de Cáceres/MT, observada a legislação federal aplicável, e dá ou-tras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT aprovou e eu sanciono a seguin-te Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei estabelece, no âmbito do Município de Cáceres/ MT, diretrizes de proteção, uso responsável e critérios para a aquisição, a posse e o porte de spray de pimenta (oleoresina cap-sicum - OC) por mulheres, exclusivamente para fins de defesa pessoal, observada a legislação federal aplicável.\n§1º O disposto no caput aplica-se:\nI - às mulheres maiores de 18 (dezoito) anos;\n§2º. Para os fins desta Lei, considera-se spray de pimenta o dispo-sitivo portátil de natureza não letal, destinado à contenção tem-porária de agressor em situação de agressão injusta, atual ou imi-nente, à integridade física ou sexual da usuária.\n§ 3º. As especificações técnicas, os limites de capacidade, a con-centração da substância ativa e os padrões de segurança do spray de pimenta deverão observar a regulamentação federal pertinente e, no que couber, o regulamento do Poder Executivo Municipal quanto às ações de orientação, prevenção e fiscaliza-ção administrativa local.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A aquisição do spray de pimenta de que trata esta Lei se-rá condicionada:\nI - à comprovação de idade mínima de 18 (dezoito) anos;\nII - à apresentação de documento oficial de identificação com fo-to;\nIII - comprovante de residência;\nIV - inexistência de condenação criminal por crime doloso violen-to (autodeclaração);\nParágrafo único. O estabelecimento comercial deverá manter registro simplificado da venda, contendo a identificação da adqui-rente, pelo prazo de 5 (cinco) anos, observado o disposto na Lei nº 13.709, de 14 de agosto de 2018, Lei Geral de Proteção de Da-dos Pessoais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O spray de pimenta de que trata esta Lei:\nI - será de uso individual e intransferível;\nII - não poderá conter substâncias de efeito letal ou de toxicidade permanente;\nIII - deverá obedecer aos padrões técnicos e de segurança defini-dos na legislação aplicável.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O uso do spray de pimenta somente será considerado lí-cito quando:\nI - empregado para repelir agressão injusta, atual ou iminente, nos termos do art. 25 do Código Penal;\nII - utilizado de forma proporcional e moderada, cessando imedi-atamente após a neutralização da ameaça.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A comercialização, a autorização e a fiscalização do pro-duto observarão a legislação federal aplicável e a competência dos órgãos federais responsáveis.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O estabelecimento que comercializar spray de pimenta deverá:\nI - manter registro das vendas que permita a rastreabilidade do produto, na forma da legislação aplicável;\nII - fornecer orientações básicas sobre o uso correto, seguro e res-ponsável do dispositivo;\nIII - emitir documento fiscal nos termos da legislação vigente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O uso do spray de pimenta fora das hipóteses previstas nesta Lei sujeitará a usuária às penalidades administrativas cabí-veis, sem prejuízo das sanções penais e civis aplicáveis, observa-dos o contraditório e a ampla defesa.\n§ 1º Poderão ser aplicadas, conforme a gravidade da conduta e suas consequências:\nI - advertência formal, quando não houver lesão ou risco concreto à integridade da pessoa atingida;\nII - multa de 1 (um) a 10 (dez) salários mínimos;\nIII - em caso de reincidência, aplicação da multa em dobro;\nIV - apreensão do dispositivo e proibição de nova aquisição pelo prazo de até 5 (cinco) anos.\n§ 2º A utilização do spray de pimenta para a prática de crime ou contravenção penal não caracteriza legítima defesa, sem prejuízo da responsabilização cabível.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo poderá promover campanhas educati-vas e ações de orientação acerca do uso responsável do spray de pimenta, da prevenção à violência contra a mulher e dos meios de denúncia e proteção disponíveis no Município.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.401, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03400",
+   "short": "Lei 3400/2026",
+   "title": "Lei nº 3.400, de 8 de abril de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2206",
+   "first_law": "lei-2026-03400",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-09",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2206/lei_no_3.400_de_02_de_abril_de_2026.pdf",
+     "sha256": "8ffc606876ba3471999f2d9a188c811673940d9c904f8fbce30786a633fc72cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.400, DE 02 DE ABRIL DE 2026 \"Dispõe sobre o fornecimento de alimentação aos Profes-sores e demais Profissionais da Rede Municipal de Educa-ção, em efetivo exercício nas unidades do Município de Cá-ceres/MT, após servidos os alunos, e dá outras providênci-as.\"\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CÁCERES, ESTA-DO DE MATO GROSSO, no uso de suas atribuições legais, espe-cificamente prevista nos §§ 7º e 8º do artigo 53 da Lei Orgânica Municipal, e artigo 24, I, \"v\" c/c II, \"g\", do Regimento Interno da Câmara Municipal de Cáceres/MT, promulga a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurado aos professores e demais profissionais da educação, em efetivo exercício nas unidades da Rede Muni-cipal de Ensino de Cáceres/MT, o direito à alimentação oferecida aos alunos, durante o período letivo, no âmbito dos programas de alimentação escolar, observando-se que o fornecimento ocorrerá após a devida e integral alimentação dos alunos, respeitando-se a prioridade absoluta destes.\n§ 1º Para o cumprimento do disposto no caput deste artigo, o Mu-nicípio utilizará exclusivamente recursos de fonte própria, já pre-vistos no orçamento destinado à merenda escolar, não havendo aumento nos recursos já aplicados e nem a utilização de verbas provenientes do Fundo Nacional de Desenvolvimento da Educa-ção (FNDE).\n§ 2º O disposto nesta Lei não implicará qualquer acréscimo para os professores e demais profissionais da educação, nem decrésci-mo de quaisquer direitos remuneratórios ou indenizatórios, espe-cialmente quanto ao seu direito ao vale-alimentação ou equiva-lente, na forma da Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O alimento será consumido no mesmo local e com o mes-mo cardápio oferecido aos alunos, de forma a contemplar um es-paço de prática educativa e garantir o processo de integração da comunidade escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação, revo-gadas as disposições em contrário.\nCâmara Municipal de Cáceres/MT, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.400, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03397",
+   "short": "Lei 3397/2026",
+   "title": "Lei nº 3.397, de 17 de março de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2193",
+   "first_law": "lei-2026-03397",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-24",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2193/lei_no_3.397_de_17_de_marco_de_2026.pdf",
+     "sha256": "0889304100f04f34af1aded4e26a3bbb4e84cc43c12928c711822d24969a75cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.397, DE 17 DE MARÇO DE 2026 \"Dispõe sobre diretrizes para a criação do 'Selo Empresa Amiga da Família Atípica' no Município de Cáceres/MT, vi-sando o incentivo à inclusão profissional e ao suporte para cuidadores de pessoas com Transtorno do Espectro Autis-ta (TEA), nos termos da Lei Federal nº 12.764/2012.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cá-ceres-MT, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a instituir o \"Selo Empresa Amiga da Família Atípica\", destinado a reconhe-cer e incentivar estabelecimentos empresariais que adotem polí-ticas de responsabilidade social voltadas à inclusão e ao apoio de mães, pais e cuidadores de pessoas com Transtorno do Espectro Autista (TEA).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A concessão do selo fundamenta-se nas diretrizes da Po-lítica Nacional de Proteção dos Direitos da Pessoa com TEA (Lei Federal nº 12.764/2012), especialmente no que tange à partici-pação da comunidade na formulação de políticas públicas e ao incentivo à inserção da pessoa com TEA e seus responsáveis no mercado de trabalho.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos do Selo Empresa Amiga da Família Atípica:\nI - Valorizar empresas que ofereçam horários flexíveis e regimes de trabalho compatíveis com a rotina de terapias e cuidados de dependentes com TEA;\nII - Estimular a criação de postos de trabalho para cuidadores (pais e mães de autistas) que, por vezes, encontram-se em situa-ção de exaustão e exclusão laboral;\nIII - Promover a conscientização sobre o autismo no ambiente corporativo, combatendo o capacitismo e o preconceito.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para a obtenção do selo, as empresas interessadas pode-rão comprovar a adoção de medidas como:\nI - Flexibilização de jornada para acompanhamento em centros de reabilitação (CER) e atendimentos especializados;\nII - Implementação de programas de apoio psicológico e treina-mento para o \"treinamento parental\" contínuo;\nIII - Apoio logístico ou financeiro a entidades sem fins lucrativos que atuam na causa, como a Associação de Pais e Amigos de Au-tistas de Cáceres (APAC).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O uso do selo pelas empresas agraciadas terá caráter es-tritamente institucional e publicitário, visando o fortalecimento da marca como empresa socialmente responsável.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá regulamentar os critérios de avaliação, o órgão responsável pela emissão e o prazo de valida-de do selo, observando a disponibilidade orçamentária e a conve-niência administrativa.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, 17 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.397, de 17 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-03395",
+   "short": "Lei 3395/2026",
+   "title": "Lei nº 3.395, de 27 de janeiro de 2026",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2189",
+   "first_law": "lei-2026-03395",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-28",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2026/2189/lei_no_3.395_de_27_de_janeiro_de_2026.pdf",
+     "sha256": "4009c54402cdd0adfc9ef710404630bfae776bc64827fd7c2900685c48c4a5c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.395, DE 27 DE JANEIRO DE 2026 \"Promove a alteração da Lei 2.721 de 29 de junho de 2018, dando outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câ-mara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Municipal nº 2.721, de 29 de junho de 2018, passa a vigorar com as seguintes alterações:\n\"Art. 1º Os Órgãos da Administração Pública Municipal, compre-endendo o Poder Executivo e o Poder Legislativo, poderão aceitar, como estagiários, estudantes do ensino técnico profissionalizan-te, superior e pós-graduando, regularmente matriculados em Ins-tituições Públicas de Ensino e Instituições Particulares reconheci-das pelo MEC, bem como em órgãos públicos conveniados com o Município de Cáceres - MT, assim como programas de residência.\n§ 1º O estágio e os programas de residência serão desenvolvidos em órgãos da Administração Direta, Indireta, Autarquias, Funda-ções Públicas Municipais e demais órgãos integrantes da Adminis-tração Pública Municipal, sob a coordenação da unidade adminis-trativa vinculada ao estágio, observadas a Lei Federal nº 11.788, de 25 de setembro de 2008, e a Resolução CNJ nº 439/2022.\n§ 2º Os programas de residência constituem modalidade de es-tágio destinada a profissionais graduados em nível superior que estejam cursando especialização, mestrado, doutorado, pós-dou-torado ou, ainda, que tenham concluído a graduação há, no má-ximo, 3 (três) anos, em áreas do conhecimento de interesse da Administração Pública Municipal.\n§ 3º Os programas de residência consistem no treinamento em serviço, abrangendo ensino, pesquisa e extensão, bem como o auxílio prático nas atividades próprias das áreas do conhecimen-to.\n§ 4º O estagiário de programa de residência terá jornada máxima de 30 (trinta) horas semanais e duração de até 24 (vinte e quatro) meses, não gerando vínculo de qualquer natureza com a Adminis-tração Pública.\n§ 5º A realização dos estágios previstos nesta Lei aplica -se tam-bém aos estudantes estrangeiros regularmente matriculados em cursos superiores no País, autorizados ou reconhecidos, observa-do o prazo do visto temporário de estudante, na forma da legisla-ção aplicável.\n§ 6° O estágio de que trata esta Lei poderá ser obrigatório ou não obrigatório, conforme determinação das diretrizes curriculares da etapa, modalidade e área de ensino e do projeto pedagógico do curso.\n§ 7º Estágio obrigatório é aquele definido como tal no projeto do curso, cuja carga horária é requisito para aprovação e obtenção de diploma.\n§ 8º Estágio não-obrigatório é aquele desenvolvido como ativida-de opcional, acrescida à carga horária regular e obrigatória.\n§ 9º A concessão de bolsa-estágio e auxílio-transporte é com-pulsória na hipótese de estágio não obrigatório sendo facultativa a sua concessão nos casos de estágio obrigatório, sendo que, a eventual concessão de benefícios, não caracteriza vínculo empre-gatício.\n(...)\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º (...)\nI - R$ 1.800,00 (um mil e oitocentos reais) - para o estudante de pós-graduação e programa de residência;\nII - R$ 700,00 (setecentos reais) - para o estudante de ensino su-perior e técnico profissionalizante.\n§ 1º Não será permitida a acumulação de bolsas, dentro do Mu-nicípio ou com outras instituições, devendo o estagiário, na hipó-tese de possuir mais de uma bolsa, escolher qual delas manterá, sob pena de desligamento automático do estágio e da bolsa do Município.\n§ 2º No âmbito do Poder Legislativo Municipal, os valores da bolsa -estágio e auxílio transporte serão definidos por ato próprio da Mesa Diretora, observada a legislação vigente, o princípio da si-metria constitucional e os limites da Lei Complementar nº 101/ 2000 (Lei de Responsabilidade Fiscal).\"\nArt. 2º As despesas decorrentes da aplicação desta Lei correrão à conta dos recursos consignados no orçamento Municipal, junto à Unidade Orçamentária de cada Secretaria Municipal.\nParágrafo único. Os valores fixados a título de bolsa-estágio e auxílio transporte poderão ser modificados:\nI - por decreto do Poder Executivo Municipal, no âmbito do Execu-tivo;\nII - por ato da Mesa Diretora, no âmbito do Poder Legislativo.\nIII - Aplicam-se subsidiariamente aos casos omissos nesta Lei as disposições da Lei Federal n° 11.788, de 25 de setembro de 2008, e suas alterações posteriores.\nArt. 3º Esta Lei entrará em vigor na data de sua publicação.\nArt. 4º Revogam -se as disposições em contrário.\nCáceres/MT, 27 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.395, de 27 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

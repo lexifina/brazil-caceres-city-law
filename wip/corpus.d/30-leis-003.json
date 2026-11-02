@@ -1,0 +1,1408 @@
+{
+ "country": {
+  "code": "BR-MT-CACERES",
+  "name": "Cáceres",
+  "slug": "brazil-caceres-city",
+  "lang": "pt",
+  "tz": "America/Cuiaba",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cáceres (SAPL)",
+   "email": "sapl@caceres.mt.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cáceres, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caceres.mt.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "23 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-03353": {
+   "label": "Lei nº 3.353, de 24 de julho de 2025",
+   "title": "\"Autoriza o Poder Executivo a contratar operação de crédito com o BANCO DO BRASIL S.A., e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-07-24",
+   "published": "2025-07-25",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1853",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03352": {
+   "label": "Lei nº 3.352, de 24 de julho de 2025",
+   "title": "\"Declara de Utilidade Pública Municipal a \"ASSOCIAÇÃO DOS PRODUTORES DA PIRAPUTANGA - APROPIRA\", e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-07-24",
+   "published": "2025-07-25",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03349": {
+   "label": "Lei nº 3.349, de 24 de junho de 2025",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cidadania e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-06-24",
+   "published": "2025-07-03",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1841",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03348": {
+   "label": "Lei nº 3.348, de 18 de junho de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-06-18",
+   "published": "2025-07-01",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1840",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03347": {
+   "label": "Lei nº 3.347, de 18 de junho de 2025",
+   "title": "\"Dispõe sobre autorização para firmar Termo de Convênio com os Conselhos Deliberativos Escolares ''projeto horta na escola'' bem como abertura de crédito adicional especial em favor da Secretaria Municipal de Meio Ambiente e Desenvolvimento Econômico, através do Fundo Municipal de Defesa do Meio Ambiente-FUMDEMA, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-06-18",
+   "published": "2025-07-01",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1836",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03346": {
+   "label": "Lei nº 3.346, de 17 de junho de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cidadania, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-06-17",
+   "published": "2025-06-20",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1827",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03341": {
+   "label": "Lei nº 3.341, de 16 de abril de 2025",
+   "title": "\"Denomina várias \"RUAS DO BAIRRO OLHOS D'ÁGUA, NO MUNICÍPIO DE CÁCERES/MT\" e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-04-16",
+   "published": "2025-04-24",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1748",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00240": {
+   "label": "Lei Complementar nº 240, de 14 de abril de 2025",
+   "title": "\"Dispõe sobre a revogação do Anexo V e revogação dos artigos 24, §2º, 48, 121, §3º, 124, inciso IV, 129, 137, 139 todos da Lei n° 3.301 de 08 de agosto de 2024.\"",
+   "kind": "law",
+   "enacted": "2025-04-14",
+   "published": "2025-04-14",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1718",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00239": {
+   "label": "Lei Complementar nº 239, de 9 de abril de 2025",
+   "title": "\"Altera dispositivos da Lei Complementar nº 106 de 07 de outubro de 2015, que dispõe sobre a Organização Administrativa do Serviço de Saneamento Ambiental Águas do Pantanal, com a estrutura e competência dos órgãos que a integram e da outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-04-09",
+   "published": "2025-04-11",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1717",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03340": {
+   "label": "Lei nº 3.340, de 3 de abril de 2025",
+   "title": "\"Dispõe sobre a autorização do Poder Executivo para pagar ajuda de custo mensal aos profissionais do Programa Mais Médicos e Médicos Pelo Brasil e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-04-03",
+   "published": "2025-04-07",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1747",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03331": {
+   "label": "Lei nº 3.331, de 23 de dezembro de 2024",
+   "title": "\"Estabelece diretrizes, metas e as prioridades da Administração Pública Municipal, orientando a elaboração da Lei Orçamentária Anual 2025 e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-12-23",
+   "published": "2024-12-24",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1570",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03328": {
+   "label": "Lei nº 3.328, de 19 de dezembro de 2024",
+   "title": "\"Dispõe sobre alteração de dispositivo da Lei nº 3.255/2023 que estima a receita e fixa a despesa do município de Cáceres para o exercício financeiro de 2024 e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-12-19",
+   "published": "2024-12-19",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1567",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03327": {
+   "label": "Lei nº 3.327, de 17 de dezembro de 2024",
+   "title": "\"Declara de Utilidade Pública Municipal a 'ASSOCIAÇÃO DE CATADORES DE MATERIAIS RECICLÁVEIS DE CÁCERES - ASCARC', e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-12-17",
+   "published": "2024-12-19",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1566",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03326": {
+   "label": "Lei nº 3.326, de 17 de dezembro de 2024",
+   "title": "\"Denomina várias \"RUAS DO BAIRRO OLHOS D'ÁGUA, NO MUNICÍPIO DE CÁCERES/MT.\"",
+   "kind": "law",
+   "enacted": "2024-12-17",
+   "published": "2024-12-19",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1561",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03325": {
+   "label": "Lei nº 3.325, de 17 de dezembro de 2024",
+   "title": "\"Dispõe sobre a inclusão do dia 18 de outubro no calendário municipal de Cáceres como dia do levante feminista contra o feminicídio no município de Cáceres.\"",
+   "kind": "law",
+   "enacted": "2024-12-17",
+   "published": "2024-12-19",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1544",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03322": {
+   "label": "Lei nº 3.322, de 9 de dezembro de 2024",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Suplementar em favor da Autarquia Municipal Serviço de Saneamento Ambiental Águas do Pantanal.\"",
+   "kind": "law",
+   "enacted": "2024-12-09",
+   "published": "2025-01-09",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1541",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03321": {
+   "label": "Lei nº 3.321, de 3 de dezembro de 2024",
+   "title": "\"Autoriza o Poder Executivo Municipal a receber lote urbano, a título de doação, para finalidade que se especifica, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-12-03",
+   "published": "2024-12-03",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1476",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03320": {
+   "label": "Lei nº 3.320, de 2 de dezembro de 2024",
+   "title": "\"Denomina como 'Rua IGOR CÁCERES DAN' a Rua sem nome, localizada no Bairro Distrito Industrial e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-12-02",
+   "published": "2024-12-04",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1479",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03318": {
+   "label": "Lei nº 3.318, de 25 de novembro de 2024",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-11-25",
+   "published": "2024-12-02",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1477",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03317": {
+   "label": "Lei nº 3.317, de 25 de novembro de 2024",
+   "title": "\"Dispõe sobre autorização para transferência de recursos para o Conselho Deliberativo Escolar da Escola Municipal Doutor José Rodrigues Fontes bem como para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-11-25",
+   "published": "2024-11-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1474",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03316": {
+   "label": "Lei nº 3.316, de 13 de novembro de 2024",
+   "title": "\"Autoriza o Poder Executivo Municipal a receber lote urbano, a título de doação, para finalidade que se especifica, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-11-13",
+   "published": "2024-11-14",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1465",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03315": {
+   "label": "Lei nº 3.315, de 13 de novembro de 2024",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Esporte e Lazer e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-11-13",
+   "published": "2024-11-14",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1464",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-03313": {
+   "label": "Lei nº 3.313, de 21 de outubro de 2024",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-10-21",
+   "published": "2024-10-23",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1440",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-03353",
+   "short": "Lei 3353/2025",
+   "title": "Lei nº 3.353, de 24 de julho de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1853",
+   "first_law": "lei-2025-03353",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-25",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1853/lei_n_3.353_de_25_de_julho_de_2025..pdf",
+     "sha256": "aaee1c86d0038bec5a6256f9956a9fa7aa832740b39069b2c67fa527328150da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.353, DE 25 DE JULHO DE 2025.\nLEI N° 3.353, DE 25 DE JULHO DE 2025.\n\"Autoriza o Poder Executivo a contratar operação de cré-dito com o BANCO DO BRASIL S.A., e dá outras providênci-as.\"\nO PREFEITO MUNICIPAL DE CÁCERES EM EXERCÍCIO, ESTA-DO DE MATO GROSSO, no uso das prerrogativas que lhe são es-tabelecidas pelo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu san-ciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto ao BANCO DO BRASIL S.A., até o valor de R$ 24.967.924,23 (vinte e quatro milhões e novecentos e sessenta e sete mil e novecentos e vinte e quatro reais e vinte e três cen-tavos), nos termos da Resolução CMN nº 4.995, de 24.03.2022, e suas alterações, destinados a criação de sistema de usina fotovol-taica, aquisição de veículos e equipamentos diversos, observada a legislação vigente, em especial as disposições da Lei Comple-mentar n° 101, de 04 de maio de 2000.\nParágrafo único. Os recursos provenientes da operação de cré-dito autorizada serão obrigatoriamente aplicados na execução dos empreendimentos previstos no caput deste artigo, sendo ve-dada a aplicação de tais recursos em despesas correntes, em con-sonância com o § 1º do art. 35 da Lei Complementar Federal nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no Orça-mento ou em créditos adicionais, nos termos do inc. II, § 1º, art.\n32, da Lei Complementar 101/2000 e arts. 42 e 43, inc. IV, da Lei nº 4.320/1964.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os orçamentos ou os créditos adicionais deverão con-signar, anualmente, as dotações necessárias às amortizações e aos pagamentos dos encargos, relativos aos contratos de financi-amento a que se refere o artigo primeiro.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica a Chefe do Poder Executivo autorizada a abrir crédi-tos adicionais destinados a fazer face aos pagamentos de obriga-ções decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para pagamento do principal, juros, tarifas bancárias e demais encargos financeiros e despesas da operação de crédito, fica o Banco do Brasil autorizado a debitar a conta-corrente de ti-tularidade do município, a ser indicada no contrato, em que são efetuados os créditos dos recursos do município, ou qualquer(is-quer) outra(s) conta(s), salvo a(s) de destinação específica, man-tida em sua agência, os montantes necessários às amortizações e pagamento final da dívida, nos prazos contratualmente estipu-lados.\nParágrafo único. Fica dispensada a emissão da nota de empe-nho para a realização das despesas a que se refere este artigo, nos termos do §1º, do art. 60, da Lei 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Esta Lei entra em vigor na data de sua publicação, revo-gadas as disposições em contrário.\nPaço da Prefeitura Municipal de Cáceres - MT, 25 de julho de 2025.\nLUIZ LAUDO PAZ LANDIM Prefeito Municipal de Cáceres em exercício SECRETARIA MUNICIPAL DE FINANÇAS DECRETO Nº 516 DECRETO Nº 516 DE 25 DE JULHO DE 2025 O PREFEITO MUNICIPAL DE CÁCERES EM EXERCÍCIO, ESTA-DO DE MATO GROSSO, no uso das atribuições que lhe confere o Artigo 74, Inciso VIII da Lei Orgânica Municipal, e:\nCONSIDERANDO a Lei Complementar nº 227, de 03 de abril de 2024, que dispõe sobre a Lei Orgânica da Procuradoria Geral do Município de Cáceres;\nCONSIDERANDO o que consta submetido ao Memorando sob nº 24.754/2025 de 25 de julho de 2025;\nRESOLVE:\nArt. 1º Nomear a senhora MARIA DAYANA SILVA LINS, para exercer as funções do cargo em Comissão de Coordenadora Con-tábil, da Procuradoria Geral do Município de Cáceres, Estado de Mato Grosso, a partir do dia 01 de julho de 2025.\nArt. 2º Este Decreto entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 25 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.353, de 24 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03352",
+   "short": "Lei 3352/2025",
+   "title": "Lei nº 3.352, de 24 de julho de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1852",
+   "first_law": "lei-2025-03352",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-25",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1852/lei_n_3.352_de_24_de_julho_de_2025..pdf",
+     "sha256": "6dc881f9c4a72c123a3ee9cebbdfecee5b9a5daf756d05fd16427fe01381abd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.352, DE 24 DE JULHO DE 2025.\nLEI N° 3.352, DE 24 DE JULHO DE 2025.\n\"Declara de Utilidade Pública Municipal a \"ASSOCIAÇÃO DOS PRODUTORES DA PIRAPUTANGA - APROPIRA\", e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES EM EXERCÍCIO, ESTA-DO DE MATO GROSSO, no uso das prerrogativas que lhe são es-tabelecidas pelo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu san-ciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de Utilidade Pública Municipal a \"ASSOCIA-ÇÃO DOS PRODUTORES DA PIRAPUTANGA - APROPIRA\", instituição civil de direito privado, de caráter social, sem fins lucrativos, com sede e foro neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Cessarão os efeitos da declaração de utilidade pública ca-so a entidade deixe de:\nI- Cumprir as finalidades para as quais foi constituída;\nII- Preencher qualquer dos requisitos constantes do artigo 1º da Lei Municipal nº 1.137, de 1º de outubro de 1.991.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.\nPaço da Prefeitura Municipal de Cáceres - MT, 24 de julho de 2025.\nLUIZ LAUDO PAZ LANDIM Prefeito Municipal de Cáceres em exercício SECRETARIA MUNICIPAL DE FINANÇAS LEI N° 3.353, DE 25 DE JULHO DE 2025.\nLEI N° 3.353, DE 25 DE JULHO DE 2025.\n\"Autoriza o Poder Executivo a contratar operação de cré-dito com o BANCO DO BRASIL S.A., e dá outras providênci-as.\"\nO PREFEITO MUNICIPAL DE CÁCERES EM EXERCÍCIO, ESTA-DO DE MATO GROSSO, no uso das prerrogativas que lhe são es-tabelecidas pelo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu san-ciono a presente Lei:\nArt. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto ao BANCO DO BRASIL S.A., até o valor de R$ 24.967.924,23 (vinte e quatro milhões e novecentos e sessenta e sete mil e novecentos e vinte e quatro reais e vinte e três cen-tavos), nos termos da Resolução CMN nº 4.995, de 24.03.2022, e suas alterações, destinados a criação de sistema de usina fotovol-taica, aquisição de veículos e equipamentos diversos, observada a legislação vigente, em especial as disposições da Lei Comple-mentar n° 101, de 04 de maio de 2000.\nParágrafo único. Os recursos provenientes da operação de cré-dito autorizada serão obrigatoriamente aplicados na execução dos empreendimentos previstos no caput deste artigo, sendo ve-dada a aplicação de tais recursos em despesas correntes, em con-sonância com o § 1º do art. 35 da Lei Complementar Federal nº 101, de 04 de maio de 2000.\nArt. 2º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no Orça-mento ou em créditos adicionais, nos termos do inc. II, § 1º, art.\n32, da Lei Complementar 101/2000 e arts. 42 e 43, inc. IV, da Lei nº 4.320/1964.\nArt. 3º Os orçamentos ou os créditos adicionais deverão con-signar, anualmente, as dotações necessárias às amortizações e aos pagamentos dos encargos, relativos aos contratos de financi-amento a que se refere o artigo primeiro.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica a Chefe do Poder Executivo autorizada a abrir crédi-tos adicionais destinados a fazer face aos pagamentos de obriga-ções decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para pagamento do principal, juros, tarifas bancárias e demais encargos financeiros e despesas da operação de crédito, fica o Banco do Brasil autorizado a debitar a conta-corrente de ti-tularidade do município, a ser indicada no contrato, em que são efetuados os créditos dos recursos do município, ou qualquer(is-quer) outra(s) conta(s), salvo a(s) de destinação específica, man-tida em sua agência, os montantes necessários às amortizações e pagamento final da dívida, nos prazos contratualmente estipu-lados.\nParágrafo único. Fica dispensada a emissão da nota de empe-nho para a realização das despesas a que se refere este artigo, nos termos do §1º, do art. 60, da Lei 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Esta Lei entra em vigor na data de sua publicação, revo-gadas as disposições em contrário.\nPaço da Prefeitura Municipal de Cáceres - MT, 25 de julho de 2025.\nLUIZ LAUDO PAZ LANDIM Prefeito Municipal de Cáceres em exercício SECRETARIA MUNICIPAL DE FINANÇAS DECRETO Nº 516 DECRETO Nº 516 DE 25 DE JULHO DE 2025 O PREFEITO MUNICIPAL DE CÁCERES EM EXERCÍCIO, ESTA-DO DE MATO GROSSO, no uso das atribuições que lhe confere o Artigo 74, Inciso VIII da Lei Orgânica Municipal, e:\nCONSIDERANDO a Lei Complementar nº 227, de 03 de abril de 2024, que dispõe sobre a Lei Orgânica da Procuradoria Geral do Município de Cáceres;\nCONSIDERANDO o que consta submetido ao Memorando sob nº 24.754/2025 de 25 de julho de 2025;\nRESOLVE:\nArt. 1º Nomear a senhora MARIA DAYANA SILVA LINS, para exercer as funções do cargo em Comissão de Coordenadora Con-tábil, da Procuradoria Geral do Município de Cáceres, Estado de Mato Grosso, a partir do dia 01 de julho de 2025.\nArt. 2º Este Decreto entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 25 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.352, de 24 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03349",
+   "short": "Lei 3349/2025",
+   "title": "Lei nº 3.349, de 24 de junho de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1841",
+   "first_law": "lei-2025-03349",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-03",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1841/lei_no_3.349_de_24_de_junho_de_2025..pdf",
+     "sha256": "729f1f6d1fa01c52598276440ae6b4763cd0c22cf3c0d6b0e9565a938d2ba3fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.349, DE 24 DE JUNHO DE 2025.\n\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cidadania e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, NO USO DAS PRERROGATIVAS QUE LHE SÃO ESTABELE-CIDAS PELO ART. 74, INCISO VII, DA LEI ORGÂNICA MUNICIPAL, FAZ SABER QUE A CÂMARA MUNICIPAL DE CÁCERES-MT, APROVOU E EU SANCIONO A PRESENTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 80.000,00 (oitenta mil reais), conforme as fun-cionais-programáticas a seguir discriminadas:\nÓrgão:\n11 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Unidade:\n08 - FUNDO MUNICIPAL DE DEFESA DOS DIREITOS DA PESSOA IDOSA Funcão:\n08 - Assistência Social Subfunção:\n241 - Assistência ao Idoso Programa:\n1008 - ASSISTÊNCIA SOCIAL E DESENVOLVIMENTO HUMANO Proj/Atividae:\n1.091 - TRANSF. REC. À DIVERSAS INSTITUIÇÕES DESTINADOS AO DESENVOLVIMENTO DE PROJETOS VOLTADOS A PESSOA IDOSA Natureza da Despesa Fonte de Recursos Valor R$ 3.3.50 Transferências a Instituições Privadas sem Fins Lucrativos (2.662) Transferências de Recursos dos Fundos Municipais de Assistência Social 80.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos necessários à abertura do crédito de que trata o art. 1 o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior, conforme disposto no inciso I, do § 1º do art. 43 da Lei Federal nº 4.320/1964.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Crédito Adicional Especial passa a integrar a Lei nº 3.332, de 23 de dezembro de 2024- LOA/2025, Lei nº 3.331, de 23 de dezembro de 2024-LDO/2025 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, em 24 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.349, de 24 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03348",
+   "short": "Lei 3348/2025",
+   "title": "Lei nº 3.348, de 18 de junho de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1840",
+   "first_law": "lei-2025-03348",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-01",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1840/lei_no_3.348_de_18_de_junho_de_2025..pdf",
+     "sha256": "4b0b836e1009d9cbbe2c3761acbfa1ff443905ae42bfb6e7009420a1e5f74bd3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.348, DE 18 DE JUNHO DE 2025.\n\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, NO USO DAS PRERROGATIVAS QUE LHE SÃO ESTABELE-CIDAS PELO ART. 74, INCISO VII, DA LEI ORGÂNICA MUNICIPAL, FAZ SABER QUE A CÂMARA MUNICIPAL DE CÁCERES-MT, APROVOU E EU SANCIONO A PRESENTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 50.000,00 (cinquenta mil reais), conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n11 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Unidade:\n01 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Funcão:\n08 - Assistência Social Subfunção:\n122 - Administração Geral Programa:\n1008 - ASSISTÊNCIA SOCIAL E DESENVOLVIMENTO HUMANO Proj/Atividade:\n2.131 - CONTRIBUIÇÃO AO CONSELHO DA COMUNIDADE DA COMARCA DE CÁCERES - PROJETO FAZER Natureza da Despesa Fonte de Recursos Valor R$ 3.3.50 Transferências a Instituições Privadas sem Fins Lucrativos (1.500) Recursos não Vinculados de Impostos 50.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos pelas anulações de dotações, conforme disposto no inciso III, § 1º do art. 43 da Lei Federal nº 4.320/1964.\nÓrgão:\n11 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Unidade:\n02 - FUNDO MUNCIPAL DE ASSISTÊNCIA SOCIAL-FMAS Funcão:\n08 - Assistência Social Subfunção:\n245 - Serviços Socioassistenciais Programa:\n1008 - ASSISTÊNCIA SOCIAL E DESENVOLVIMENTO HUMANO Proj/Atividade:\n2.081 - MAN E ENC C/OS SERVIÇOS DE PROTEÇÃO SOCIAL BÁSICA-PAIF/SCFV Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90. Aplicações Diretas (1.500) Recursos não Vinculados de Impostos 50.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Crédito Adicional Especial passa a integrar a Lei nº 3.332, de 23 de dezembro de 2024-LOA/2025, Lei nº 3.331, de 23 de dezembro de 2024-LDO/2025 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, em 18 de junho de 2025.\nANTÔNIA ELIENE LIBERATO DIAS PREFEITA MUNICIPAL LEI N° 3.348, DE 18 DE JUNHO DE 2025.\n\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, NO USO DAS PRERROGATIVAS QUE LHE SÃO ESTABELE-CIDAS PELO ART. 74, INCISO VII, DA LEI ORGÂNICA MUNICIPAL, FAZ SABER QUE A CÂMARA MUNICIPAL DE CÁCERES-MT, APROVOU E EU SANCIONO A PRESENTE LEI:\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 50.000,00 (cinquenta mil reais), conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n11 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Unidade:\n01 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Funcão:\n08 - Assistência Social Subfunção:\n122 - Administração Geral Programa:\n1008 - ASSISTÊNCIA SOCIAL E DESENVOLVIMENTO HUMANO Proj/Atividade:\n2.131 - CONTRIBUIÇÃO AO CONSELHO DA COMUNIDADE DA COMARCA DE CÁCERES - PROJETO FAZER Natureza da Despesa Fonte de Recursos Valor R$ 3.3.50 Transferências a Instituições Privadas sem Fins Lucrativos (1.500) Recursos não Vinculados de Impostos 50.000,00\nArt. 2º Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos pelas anulações de dotações, conforme disposto no inciso III, § 1º do art. 43 da Lei Federal nº 4.320/1964.\nÓrgão:\n11 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Unidade:\n02 - FUNDO MUNCIPAL DE ASSISTÊNCIA SOCIAL-FMAS Funcão:\n08 - Assistência Social Subfunção:\n245 - Serviços Socioassistenciais Programa:\n1008 - ASSISTÊNCIA SOCIAL E DESENVOLVIMENTO HUMANO Proj/Atividade:\n2.081 - MAN E ENC C/OS SERVIÇOS DE PROTEÇÃO SOCIAL BÁSICA-PAIF/SCFV Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90. Aplicações Diretas (1.500) Recursos não Vinculados de Impostos 50.000,00\nArt. 3º O Crédito Adicional Especial passa a integrar a Lei nº 3.332, de 23 de dezembro de 2024-LOA/2025, Lei nº 3.331, de 23 de dezembro de 2024-LDO/2025 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025, e suas alterações.\nArt. 4º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, em 18 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.348, de 18 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03347",
+   "short": "Lei 3347/2025",
+   "title": "Lei nº 3.347, de 18 de junho de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1836",
+   "first_law": "lei-2025-03347",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-01",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1836/lei_no_3.347_de_18_de_junho_de_2025..pdf",
+     "sha256": "7f7138fd8ec61250cbb5c4690c4bff6ecbed7c9e894a0960d3cabdb5683abfa9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.347, DE 18 DE JUNHO DE 2025.\n\"Dispõe sobre autorização para firmar Termo de Convênio com os Conselhos Deliberativos Escolares ''projeto horta na escola'' bem como abertura de crédito adicional especial em favor da Secretaria Municipal de Meio Ambiente e Desen-volvimento Econômico, através do Fundo Municipal de Defesa do Meio Ambiente-FUMDEMA, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, NO USO DAS PRERROGATIVAS QUE LHE SÃO ESTABELE-CIDAS PELO ART. 74, INCISO VII, DA LEI ORGÂNICA MUNICIPAL, FAZ SABER QUE A CÂMARA MUNICIPAL DE CÁCERES-MT, APROVOU E EU SANCIONO A PRESENTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Município de Cáceres autorizado a firmar Termo de Convênio com os Conselhos Deliberativos Escolares e a transferir recursos financeiros no valor deR$ 48.000,00 (quarenta e oito mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos repassados aos Conselhos Deliberativos Escolares serão aplicados conforme projeto \"horta na escola\" apresen-tado pela entidade ao COMDEMA - Conselho Municipal de Defesa do Meio Ambiente no ato de sua formalização.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A entidade deverá prestar contas dos recursos recebidos, para o Município de Cáceres, na forma da lei e conforme disposto no projeto acima mencionado e no Termo de Convênio.\nParágrafo único. O Conselho Municipal de Defesa do Meio Ambiente - COMDEMA fiscalizará e acompanhará a execução do Termo de Convênio.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 48.000,00 (quarenta e oito mil reais).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O crédito preconizado no art. 4º desta Lei, destinar-se-á especificamente a possibilitar o repasse do valor pela Secretaria Municipal de Meio Ambiente e Desenvolvimento Econômico, através do Fundo Municipal de Defesa do Meio Ambiente-FUMDEMA, aos Conselhos Deliberativos Escolares e terá as seguintes características financeiras e funcionais-programáticas:\nÓrgão:\n14 - SECRETARIA MUNICIPAL DE MEIO AMBIENTE E DESENVOLVIMENTO ECONÔMICO Unidade:\n02 - FUNDO MUNICIPAL DE DEFESA DO MEIO AMBIENTE - FUMDEMA Função:\n18 - Gestão Ambiental Subfunção:\n541 - Preservação e Conservação Ambiental Programa:\n1010 - Uso Sustentável da Biodiversidade e dos Recursos Naturais Proj/Ativid ade:\n1.087 - TRANSF. AOS CONSELHOS DELIBERATIVOS ESCOLARES Natureza da Despesa Fonte de Recursos Valor R$ 3.3.50. Transferências a Instituições Privadas sem Fins Lucrativos (9.2.899) Outros Rec. Vinculados a a Fundos 48.000,00\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Os recursos necessários à abertura do crédito de que trata o art. 4º serão cobertos pelo SUPERÁVIT FINANCEIRO, nos termos Inciso I, Parágrafo 1º do Artigo 43 da Lei Federal nº 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Crédito Adicional Especial passa a integrar a Lei nº 3.332, de 23 de dezembro de 2024- LOA/2025, Lei nº 3.331, de 23 de dezembro de 2024-LDO/2025 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025, e suas alterações.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, em 18 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.347, de 18 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03346",
+   "short": "Lei 3346/2025",
+   "title": "Lei nº 3.346, de 17 de junho de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1827",
+   "first_law": "lei-2025-03346",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-20",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1827/lei_no_3.346_de_17_de_junho_de_2025.pdf",
+     "sha256": "abc0cd2efdb768871ff5a734131d87801cd35638ffaea7d4bb262c7161c23c0d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.346, DE 17 DE JUNHO DE 2025 \"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e Cidadania, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovará e eu sancionarei o seguinte Projeto de Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 166 .412,20 (cento e sessenta e seis mil quatro-centos e doze reais e vinte centavos), conforme as funcionais programáticas a seguir discriminadas:\nÓrgão:\n11 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Unidade:\n01 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA Funcão:\n08 - Assistência Social Subfunção:\n122 - Administração Geral Programa:\n1008 - ASSISTÊNCIA SOCIAL E DESENVOLVIMENTO HUMANO Proj/Atividade:\n1.089 - AÇÕES DE CIDADANIA COM BOAS PRÁTICAS DE BEMESTAR ANIMAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90. Aplicações Diretas (4.1.665) Transferências de Convênios e Instrumentos Congêneres vinculados à Assistência Social 150.000,00 3.3.90. Aplicações Diretas (1.1.500) Recursos não Vinculados de 16.412,20 Impostos\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos necessários à abertura do crédito de que trata o art. 1 o serão cobertos pela anulação de dotação, conforme disposto no inciso III, e pelo EXCESSO DE ARRECADAÇÃO, conforme disposto no inciso II, ambos do § 1º do art. 43 da Lei Federal nº 4.320/1964.\nÓrgão:\n14 - SECRETARIA MUN DE MEIO AMBIENTE E DESENVOLVIMENTO ECONOMICO Unidade:\n01 - SECRETARIA MUN DE MEIO AMBIENTE E DESENVOLVIMENTO ECONOMICO Funcão:\n18 - Gestão Ambiental Subfunção:\n122 - Administração Geral Programa:\n1010 - USO SUSTENTÁVEL DA BIODIVERSIDADE E DOS RECURSOS NATURAIS Proj/Atividade:\n2.111 - MAN E ENC C/AS ATIV DA SECRETARIA DE MEIO AMBIENTE E DES. ECONÔMICO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90. Aplicações Diretas (1.1.500) Recursos não Vinculados de Impostos 16.412,20\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Crédito Adicional Especial passa a integrar a Lei nº 3.332, de 23 de dezembro de 2024- LOA/2025, Lei nº 3.331, de 23 de dezembro de 2024-LDO/2025 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT,em 17 de junho de 2025.\nANTÔNIA ELIENE LIBERATO DIAS PrefeitaMunicipal SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO DECRETO Nº. 396 DE 13 DE JUNHO DE 2025.\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o Art. 74, Inciso VIII, da Lei Orgânica Municipal, e:\nCONSIDERANDO o que consta submetido ao Memorando sob nº 17.489, de 27 de maio de 2025;\nRESOLVE:\nArt. 1º Nomear a servidora ADALBIANA AUXILIADORA DE JE-SUS OLIVEIRA RANGEL SOARES, para exercer as funções do cargo em Comissão da Gerência de Cadastro e Controle Funci-onal, com ônus, em substituição a titular Roseane Nunes de Souza, que se encontra em gozo de férias pelo período de 02 de junho de 2025 a 01 de julho de 2025.\nArt. 2º Este Decreto entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 13 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.346, de 17 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03341",
+   "short": "Lei 3341/2025",
+   "title": "Lei nº 3.341, de 16 de abril de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1748",
+   "first_law": "lei-2025-03341",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-24",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1748/lei_n_3.341_de_16_de_abril_de_2025..pdf",
+     "sha256": "2f1eefa4a54f15865cfa57b7c45e90994c0be2cedd302d8492fce8a43cfdce28",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.341, DE 16 DE ABRIL DE 2025.\n\"Denomina várias \"RUAS DO BAIRRO OLHOS D'ÁGUA, NO MUNICÍ-PIO DE CÁCERES/MT\" e dá outras providências.\"\nA PREFEITA M U N I C I PA L DE CÁ CE R E S, ESTA DO DE M A T O G R OSSO, no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada como RUA SUDESTE o Logradouro denominado como Rua A, localizado entre as Quadras \"01\" e \"02\", no Bairro OLHOS D'ÁGUA, neste Município de Cáceres/MT; de RUA NOROESTE, o Lo-gradouro denominado como Rua B, localizado entre as Quadras \"0 2\", e \"03\", no Bairro OLHOS D'ÁGUA, neste Município de Cáceres/MT; de RUA SUDOESTE, o Logradouro denominado como Rua C, localizado en-tre as Quadras \"01\", \"02\", \"03\", e \"04\", no Bairro OLHOS D'ÁGUA, neste Município de Cáceres/MT, conforme mapa e memorial descrito ane-xos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, em 16 de abril de 2025.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO DECRETO Nº. 276 DE 08 DE ABRIL DE 2025.\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o Art. 74, Inciso VIII, da Lei Orgâni-ca Municipal, e:\nCONSIDERANDO a Lei nº 6.999 de 07 de junho de 1982 que dispõe sobre requisição de Servidores Públicos pela Justiça Eleitoral;\nCONSIDERANDO o que consta no Processo submetido ao Protocolo sob nº 8.281, de 19 de março de 2025;\nR E S O L V E:\nArt. 1º Prorrogar a cedência da servidora SIMONE APARECIDA GARCIA PAESANO- Assistente Administrativo, lotada na Secretaria Municipal de Finanças da Prefeitura Municipal de Cáceres, ao Cartório da 6ª Zona Elei-toral de Mato grosso, pelo período de 01(um) ano, a partir de 15 de maio de 2025, com ônus para esta Administração Pública Municipal.\nArt. 2º Durante o período em que a servidora estiver à disposição, o tempo de serviço será contado para todos os efeitos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Este Decreto entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 08 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.341, de 16 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00240",
+   "short": "LC 240/2025",
+   "title": "Lei Complementar nº 240, de 14 de abril de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1718",
+   "first_law": "lc-2025-00240",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-14",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1718/lei_complementar_no_240_de_14_de_abril_de_2025.pdf",
+     "sha256": "ee222975dc0d37619b8a2033351b104e9ee21094ae37cbeb701ab67729674af7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 240, DE 14 DE ABRIL DE 2025 LEI COMPLEMENTAR Nº 240, DE 14 DE ABRIL DE 2025 \"Dispõe sobre a revogação do Anexo V e revogação dos artigos 24,\n§2º, 48, 121, §3º, 124, inciso IV, 129, 137, 139 todos da Lei n° 3.301 de 08 de agosto de 2024.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica expressamente revogado o Anexo V da Lei nº 3.301, de 08 de agosto de 2024.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Revogam-se expressamente os artigos 24, §2º, artigo 48, artigo 121, §3º, artigo 124, inciso IV, artigo 129, artigo 137 e artigo 139 todos da Lei n° 3.301 de 08 de agosto de 2024.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Aplica-se no que couber a Lei nº 3.202, de 11 de setembro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, em 14 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 240, de 14 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00239",
+   "short": "LC 239/2025",
+   "title": "Lei Complementar nº 239, de 9 de abril de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1717",
+   "first_law": "lc-2025-00239",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-11",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1717/lei_complementar_no_239_de_09_de_abril_de_2025_2.pdf",
+     "sha256": "2fefe7f5e009644ef6012cbc6eec0a7d3d9c2205dad3e034f40514631de53f67",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 239, DE 09 DE ABRIL DE 2025 LEI COMPLEMENTAR Nº 239, DE 09 DE ABRIL DE 2025 \"Altera dispositivos da Lei Complementar nº 106 de 07 de outubro de 2015, que dispõe sobre a Organização Administrativa do Serviço de Saneamento Ambiental Águas do Pantanal, com a estrutura e compe-tência dos órgãos que a integram e da outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Amplia-se para 13 (treze) o número de vagas para o cargo de As-sistente Administrativo, na forma do Anexo I da presente Lei Complemen-tar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica expressamente alterado o Anexo I da Lei Complementar nº 106, de 07 de outubro de 2015, alterado pela Lei Complementar nº 112, de 15 de março de 2017, Lei Complementar nº 136, 21 de fevereiro de 2019 e Lei Complementar nº 185, de 30 de agosto de 2022.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nCáceres/MT, em 09 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 239, de 9 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03340",
+   "short": "Lei 3340/2025",
+   "title": "Lei nº 3.340, de 3 de abril de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1747",
+   "first_law": "lei-2025-03340",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-07",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1747/lei_no_3.340_de_03_de_abril_de_2025.pdf",
+     "sha256": "b1540dcb26e9f62bb4bc67fb631b755a2894cd1975ea039a4d662596b2a0fb38",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.340, DE 03 DE ABRIL DE 2025 \"Dispõe sobre a autorização do Poder Executivo para pagar ajuda de custo mensal aos profissionais do Programa Mais Médicos e Médicos Pelo Bra-sil e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a pagar ajuda de custo mensal, aos profissionais do Programa Mais Médicos, instituído pela Lei Federal nº 12871, de 22 de outubro de 2013 e do Programa Médicos Pelo Brasil, ins-tituído pela Lei Federal nº 13.958 de 18 de dezembro de 2019.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica fixada a ajuda de custo, no valor mensal de R$ 3.500,00 (três mil e quinhentos reais), a ser pago para cada um dos profissionais de Me-dicina vinculados ao Programa Mais Médicos e Médicos Pelo Brasil, na forma desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A ajuda de custo de que trata o artigo 2º desta Lei, deverá ser pago até o 5º dia útil do mês subsequente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A ajuda de custo de que trata o artigo 2º desta Lei, somente serão concedidos durante a vigência do Programa Mais Médicos e Médicos Pelo Brasil no Município de Cáceres-MT, e enquanto se verificarem as necessi-dades dos mesmos.\nParágrafo único. O Poder Executivo Municipal adotará as medidas ne-cessárias à manutenção das disponibilidades orçamentárias e financeiras com vistas a acobertar as despesas decorrentes da execução desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Fica determinado que cada profissional de Medicina vinculado ao Programa Mais Médicos e Médicos Pelo Brasil é responsável pelo seu deslocamento para as unidades de atuação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Revogam-se as disposições em contrário, em especial a Lei nº 2.\n396, de 29 de novembro de 2013.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 03 de abril de 2025.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO PORTARIA Nº 236 DE 04 DE ABRIL DE 2025 A SECRETÁRIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E CIDADANIA, no uso das atribuições que lhe confere a Lei nº. 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o De-creto nº. 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013, e:\nCONSIDERANDO o § 3º Artigo 101 da Lei Complementar nº. 025 de 27 de novembro de 1997 e o Artigo 40, Inciso I, da Lei Complementar nº. 48, de 05 de setembro de 2003;\nCONSIDERANDO o que consta no Processo submetido ao Memorando nº 11.213 de 04 de abril de 2025;\nRESOLVE:\nArt.1º Conceder a servidora, abaixo relacionada, lotada na Secretaria Mu-nicipal de Assistência Social e Cidadania, Licença-Prêmio, conforme cro-nograma.\nNome Período de Gozo Período Aquisitivo Quantidade de Dias GEORGINA FERREIRA DA SILVA 20/01/2025 A 19/ 02/2025 2009/2014 30 DIAS\nArt.2º Esta Portaria entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 04 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.340, de 3 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03331",
+   "short": "Lei 3331/2024",
+   "title": "Lei nº 3.331, de 23 de dezembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1570",
+   "first_law": "lei-2024-03331",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-24",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1570/lei_no_3.331_de_23_dezembro_de_2024.pdf",
+     "sha256": "400824df1cf5779dbfd714b213b0522620d05e3d18cbf7b20ac1f0695d210649",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.331, DE 23 DEZEMBRO DE 2024 \"Estabelece diretrizes, metas e as prioridades da Administração Pú-blica Municipal, orientando a elaboração da Lei Orçamentária Anual 2025 e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º São estabelecidas, em cumprimento ao disposto no art. 165, § 2º, da Constituição Federal, na Lei Orgânica e na Lei Complementar 101/ 2000, as diretrizes orçamentárias do Município de Cáceres para o exercí-cio financeiro de 2025, compreendendo:\nI - as metas e prioridades da administração pública municipal;\nII - a estrutura e organização do orçamento;\nIII - as diretrizes gerais para a elaboração e execução orçamentária;\nIV - as disposições relativas à Dívida e ao Endividamento Público Mu-nicipal;\nV - adefinição de montante e forma de utilização da reserva de con-tingencia;\nVI- as disposições sobre a política de pessoal e serviços extraordi-nários;\nVII - as disposições sobre asalterações na legislação tributária;\nVIII - os aspectos relativos ao equilíbrio entre as receitas e as despe-sas;\nIX- os critérios e as formas de limitação de empenho;\nX - as normas relativas ao controle de custos e avaliação dos resul-tados dos programas financiados com recursos dos orçamentos;\nXI - as condições e exigências para transferências de recursos a en-tidades públicas e privadas.\nXII - os parâmetros para elaboração da programação financeira e do cronograma mensal de desembolso;\nXIII - a definição de critérios para início de novos projetos;\nXIV - a definição das despesas consideradas irrelevantes;\nXV - as diretrizes específicas para o Poder Legislativo;\nXVI - as diretrizes específicas para as Administrações Indiretas;\nXVII - as disposições gerais;\n§ 1º As alterações e/ou inclusões de metas da LDO constituem avaliação automática das metas ajustadas no Plano Plurianual 2022-2025.\n§ 2º Em atendimento ao disposto no art. 4º, § § 1º, 2º e 3º da Lei Comple-mentar nº 101/2000, integram a presente Lei os seguintes anexos:\na) II- Anexo de Metas Fiscais;\nb) III- Anexo de Riscos Fiscais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS METAS E PRIORIDADES DA ADMINISTRAÇÃO PÚBLICA MUNI-CIPAL\nArt. 2º As metas e prioridades para o exercício financeiro de 2025 estão especificadas no Anexo I - Metas e Prioridades, parte integrante desta Lei e do Plano Plurianual relativo ao quadriênio 2022-2025.\n§ 1º Os recursos estimados na Lei Orçamentária para o exercício finan-ceiro de 2025 serão destinados, preferencialmente para as metas e priori-dades definidas no Anexo I - Metas e Prioridades não se constituindo, to-davia, em limites para a programação das despesas, devendo priorizar as ações voltadas ao crescimento econômico e social promovendo o desen-volvimento sustentável com estabilidade e responsabilidade, bem como ao equilíbrio na gestão dos recursos públicos.\n§ 2º Na elaboração da proposta orçamentária para 2025, o Poder Execu-tivo poderá aumentar ou diminuir as metas físicas-financeiras, estabeleci-das nesta Lei e identificadas nos anexos a fim de compatibilizar a despesa orçada à receita estimada, de forma a preservar o equilíbrio das contas públicas.\n§ 3º Fica compatibilizado conforme o Anexo I - Metas e Prioridades desta Lei, as metas físicas/financeiras para 2025 do Plano Plurianual 2022/2025.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA ESTRUTURA E ORGANIZAÇÃO DO ORÇAMENTO\nArt. 3º A Lei Orçamentária para o exercício financeiro de 2025 abrangerá o Orçamento Fiscal e da Seguridade Social, compreendendo a programa-ção da administração direta, indireta, seus fundos, fundações, autarquias e empresas públicas e será elaborada levando-se em conta a estrutura or-ganizacional atual do município e suas possíveis alterações.\nParágrafo único. Os Orçamentos dos fundos serão elaborados em unidades orçamentárias específicas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Proposta Orçamentária evidenciará as Receitas por rubricas, identificando as fontes de recursos correspondentes e suas respectivas Despesas, por órgão, unidade orçamentária, função, subfunção, progra-ma, projeto, atividade, operação especial, grupo de natureza de despesa e modalidade de aplicação, identificador de uso e a fonte de recursos, con-forme Portarias SOF/STN nº 42, de 14 de abril de 1999 e de nº 163, de 4 de maio de 2001, e suas alterações posteriores, e obedecerá ao esta-belecido no art. 22 da Lei 4.320/64 e no que couber, ao artigo 5º da Lei Complementar nº 101/2000.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para efeito desta Lei, entende-se por:\nI - Programa: instrumento de organização da ação governamental visan-do à concretização dos objetivos pretendidos, sendo mensurados por indi-cadores estabelecidos no Plano Plurianual;\nII - Atividade: instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, das quais resulta um produto necessário à manutenção da ação do governo;\nIII - Projeto: instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações, limitadas no tempo, das quais resulta um produto que concorre para a expansão ou aperfeiçoa-mento da ação de governo.\nIV - Operação Especial: as despesas que não contribuem para a manu-tenção, expansão ou aperfeiçoamento das ações de governo, das quais não resulta um produto e não geram contraprestação direta sob a forma de bens ou serviços.\nV - Órgão Orçamentário: constitui a categoria mais elevada da classifica-ção institucional, ao qual são vinculadas as unidades orçamentárias res-ponsáveis por desenvolverem um programa de trabalho definido;\nVI - Unidade Orçamentária: constitui-se em um desdobramento de um ór-gão orçamentário, em cujo nome a lei orçamentária anual consigna, ex-pressamente, dotações com vistas à realização de um determinado pro-grama de trabalho;\nVII - Categoria de Despesa: representa o efeito econômico da realização das despesas;\nVIII - Grupo de Despesa: representa um agregador de elementos de des-pesa com as mesmas características quanto ao objeto de gasto;\nIX - Modalidade de Aplicação - representa a forma como os recursos se-rão aplicadas, podendo ser diretamente ou sob a forma de transferências a outras entidades públicas ou privadas que se encarregarão da execução das ações;\n§ 1º Cada programa identificará as ações necessárias para atingir os seus objetivos, sob a forma de atividades, projetos e operações especiais, es-pecificando os respectivos valores e metas, bem como as unidades orça-mentárias responsáveis pela realização da ação.\n§ 2º Cada atividade, projeto e operação especial identificarão a natureza de despesa, o programa de governo, a função, a subfunção, a unidade e o órgão orçamentário as quais se vinculam.\n§ 3º Os grupos de natureza de despesa constituem agregação de elemen-tos de despesa de mesma característica quanto ao objeto de gasto, con-forme a seguir descriminado:\na) 1 - pessoal e encargos sociais;\nb) 2 - juros e encargos da dívida;\nc) 3 - outras despesas correntes;\nd) 4 - investimentos;\ne) 5 - inversões financeiras;\nf) 6 - amortização da dívida.\n§ 4º A especificação da despesa será apresentada por unidade orçamen-taria até o nível de modalidade de aplicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS DIRETRIZES GERAIS PARA A ELABORAÇÃO E EXECUÇÃO OR-ÇAMENTÁRIA\nArt. 6º O Projeto de Lei Orçamentária Anual deverá ser elaborado de for-ma compatível com o Plano Plurianual -PPA-Quadriênio 2022-2025, com esta Lei e com as normas estabelecidas pela Lei de Responsabilidade Fiscal-LRF.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A Lei Orçamentária Anual atenderá às diretrizes gerais e aos prin-cípios da unidade, universalidade, anualidade e exclusividade, devendo o montante das despesas fixadas não exceder à previsão das receitas para o exercício financeiro de 2025.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Na estimativa das receitas e fixação das despesas considerar-se-ão os seguintes fatores:\nI - atualizações dos elementos físicos das unidades imobiliárias e mobiliárias;\nII - as taxas pelo exercício do poder de polícia e pela prestação de serviços deverão remunerar a atividade municipal de maneira a equi-librar as respectivas despesas;\nIII - maior eficiência e agilidade na cobrança dos débitos inscritos na Dívida Ativa;\nIV - comportamento da arrecadação nos três últimos exercícios e a tendência para o exercício em curso, considerando as arrecadações até o mês de julho de 2024;\nV - variação do índice de participação na distribuição do ICMS e FPM, fixado para 2024;\nVI - alterações na legislação tributária a serem efetuadas até 31/12/ 2024;\nVII - expansão ou diminuição dos serviços públicos realizados pela municipalidade;\nVIII - índices inflacionários correntes e os previstos para 2025, com análise da conjuntura econômica e política do país;\nIX - ação fiscal a ser desenvolvida durante o exercício de 2025, con-forme programação estabelecida;\nX - outros fatores que possam influir significativamente no compor-tamento da arrecadação, desde que devidamente embasados.\nParágrafo único. Caso os parâmetros utilizados na estimativa das re-ceitas sofram alterações significativas que impliquem na margem de expansão da despesa, o Anexo de Metas Fiscais será automatica-mente atualizado por ocasião da elaboração da proposta orçamentá-ria, devendo ser garantidas, no mínimo, as metas de resultado primá-rio e nominal.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A renúncia de receita estimada para o exercício financeiro de 2025, constante do Anexo de Metas Fiscais, será considerada para o efeito de cálculo na previsão da receita.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Na elaboração da proposta orçamentária serão atendidos, prefe-rencialmente, os projetos e atividades integrantes do Plano Plurianual re-lativos ao exercício de 2024, podendo ser elencados novos programas, na medida das necessidades, desde que contemplados no Plano Plurianual-Quadriênio 2022-2025.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Durante a execução orçamentária de 2025, o Poder Executivo au-torizado por Lei poderá incluir novos projetos, atividades e operações es-peciais na LOA, na LDO e no Plano Plurianual na forma de Créditos Adici-onais Especiais, desde que se enquadrem nas prioridades para o exercí-cio de 2024.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Ao Projeto de Lei Orçamentária Anual poderão ser apontadas emendas, desde que:\nI - sejam compatíveis com o Plano Plurianual e com a Lei de Diretri-zes Orçamentárias;\nII - não alterem dotações referentes a despesas de pessoal e encar-gos, bem como de serviços da dívida e os destinados ao pagamento dos precatórios;\nIII - não utilizem recursos provenientes de fontes de recursos com destinação vinculadas, convênios e operações de créditos vincula-dos.\nParágrafo único. Os recursos que, em decorrência de Veto, Emenda ou rejeição do Projeto de Lei Orçamentária Anual, ficarem sem des-pesas correspondentes poderão ser utilizados, conforme o caso, me-diante créditos adicionais especiais ou suplementares, com prévia e específica autorização legislativa.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O Município aplicará, no mínimo, os percentuais constitucionais, na manutenção e desenvolvimento do ensino, bem como nas ações e ser-viços da saúde, nos termos do § 2º do art. 198 e art. 212 da Constituição Federal.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Nenhum compromisso será assumido sem que haja dotação or-çamentária e recursos financeiros na programação de desembolso, desta forma atendendo ao que dispõe a Lei Complementar 101/ 2000 - equilíbrio entre receitas e despesas.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. A criação, a expansão ou o aperfeiçoamento de ação governa-mental que acarrete aumento da despesa relevante será acompanhado de estimativa do impacto orçamentário financeiro, instruída pelas premissas e metodologia de cálculo utilizadas no exercício em que deva entrar em vigor bem como nos 02 (dois) exercícios subsequentes. Deverá constar também a declaração do ordenador da despesa de que o aumento tem adequação orçamentária e financeira com a Lei Orçamentária Anual e compatibilidade com o Plano Plurianual e com a Lei de Diretrizes Orçamentárias, conforme\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 da Lei 101 de 04/05/2000.\nArt. 16. A despesa objeto de dotação específica e suficiente, ou que esteja abrangida por crédito genérico, apresentará adequação orçamentária e fi-nanceira com a Lei Orçamentária Anual, se somadas todas as despesas da mesma espécie realizada e a realizar, previstas no programa de traba-lho, e que não sejam ultrapassados os limites estabelecidos para o exercí-cio.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. A despesa apresentará compatibilidade com o Plano Plurianual, se estiverem em conformidade com as suas diretrizes, os seus objetivos e as suas metas e apresentará compatibilidade com a Lei de Diretrizes Or-çamentárias.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Do orçamento do Município para 2025, obrigatoriamente, consta-rão:\nI - recursos destinados ao pagamento dos serviços da Dívida Pública Municipal;\nII - recursos destinados ao pagamento de precatórios inscritos em dívida e apresentados até 1º/07/2023.\nIII - recursos destinados ao pagamento de PASEP-Programa de For-mação do Patrimônio do Servidor Público.\nParágrafo único. Para fins de cálculo do PASEP, será considerado o percentual de 1% (um por cento) do total das receitas deduzidas as contas redutoras da receita, considerando ainda os dispostos nas Leis Federais de nº(s). 9.715/1998 e 12.810/2013.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. As Unidades Orçamentárias, quando da elaboração de suas pro-postas parciais, deverão atender à estrutura vigente e considerar o aumen-to ou diminuição dos seus serviços.\nParágrafo único. As propostas de ações para inclusão no projeto de Lei Orçamentária para 2025 poderão ser atualizadas segundo os pre-ços vigentes no mês de julho de 2024.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. A Proposta Orçamentária para o exercício de 2025, não conterá dispositivo estranho à previsão da receita e à fixação da despesa, face à Constituição Federal, atendendo a um processo de planejamento perma-nente, sem prejuízo das normas financeiras estabelecidas pela Legislação Federal.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Fica o Poder Executivo Municipal autorizado a abrir créditos adi-cionais suplementares em obediência ao que dispõe os Incisos V e VI do\n"
+      },
+      "art-0167": {
+       "label": "Art. 167",
+       "kind": "article",
+       "text": "Art. 167 da Constituição Federal/1.988, combinado com o disposto nos In-cisos I, II, III e IV, do § 1º do Art. 43 da Lei Federal nº 4.320, de 17 de março de 1.964, observados as seguintes condições:\nI - até o limite de 10% (dez por cento) da despesa fixada;\nII - até o limite do total apurado no Balanço Patrimonial do Exercício Finan-ceiro de 2024, para abertura de créditos adicionais suplementares à conta de recursos provenientes do superávit financeiro;\nIII - os créditos adicionais suplementares autorizados no caput anterior en-globam a inclusão de fontes de recursos, modalidades de aplicação e gru-pos de natureza de despesa.\nArt. 22. Ficam os Poderes Executivo e Legislativo autorizados a proceder alteração na programação orçamentária, até o limite de 15% (quinze por cento), da despesa fixada, utilizando-se das técnicas de planejamento da transposição, remanejamento, e transferência de recursos de uma catego-ria de programação para outra ou de um órgão para outro, para fins de atendimento ao que dispõe o inciso VI do Art. 167 da Constituição Federal/ 1988.\nParágrafo único. Para fins desta Lei, entende-se como:\nI - Transposição: são realocações de dotações orçamentárias no âmbito dos programas de trabalho dentro do mesmo órgão;\nII - Remanejamento: são realocações de dotações orçamentárias destina-ção de recursos de um órgão para outro;\nIII - Transferência: são as realocações de dotações orçamentárias entre as categorias econômicas de despesas, dentro do mesmo órgão e do mesmo programa de trabalho.\nArt. 23. Durante a execução orçamentária do exercício de 2025 não po-derão ser canceladas ou anuladas as dotações previstas para pessoal e encargos sociais, visando atender créditos adicionais com outras finalida-des.\n§ 1º Ficam excluídas dessa proibição as alterações ocorridas no último quadrimestre do exercício para atender outros grupos de despesas, desde que as Secretarias Municipais comprovem perante a Secretaria Municipal de Planejamento a existência de recursos suficientes para cobrir as des-pesas previstas com pessoal e encargos sociais até o final do exercício em curso.\n§ 2º Em casos excepcionais ficam excluídas dessa proibição as alterações ocorridas antes do último quadrimestre do exercício para atender outros grupos de natureza de despesas, desde que as Secretarias Municipais comprovem a diminuição de despesas com pessoal das respectivas uni-dades orçamentárias.\nArt. 24. Os saldos das dotações provenientes de Créditos Adicionais Es-peciais abertos nos quatro últimos meses do exercício de 2024 poderão ser reabertos por Decreto do Executivo Municipal no próximo exercício.\nArt. 25. Os procedimentos orçamentários anuais decorrentes de créditos adicionais suplementares e especiais constituirão reavaliação automática das metas ajustadas no Plano Plurianual Quadriênio 2022-2025, acompa-nhadas das respectivas justificativas.\nCAPÍTULO IV DAS DISPOSIÇÕES RELATIVAS A DIVIDA E AO ENDIVIDAMENTO PÚ-BLICO MUNICIPAL\nArt. 26. A administração da dívida pública municipal interna e/ou ex-terna tem por objetivo principal minimizar custos, reduzir o montante da dívida pública e viabilizar fontes alternativas de recursos para o Tesouro Municipal.\n§ 1º Deverão ser garantidos, na lei orçamentária, os recursos neces-sários para pagamento da dívida e seus encargos, nos termos dos contratos firmados.\n§ 2º O Município, por meio de seus órgãos, subordinar-se-á às nor-mas estabelecidas na Resolução nº 40/2001 do Senado Federal, que dispõe sobre os limites globais para o montante da dívida pública consolidada e da dívida pública mobiliária, em atendimento ao dis-posto no art. 52, incisos VI e IX, da Constituição Federal.\nArt. 27. Na lei orçamentária para o exercício de 2025, as despesas com amortização, juros e demais encargos serão fixadas com base nas operações contratadas.\nArt. 28. A lei orçamentária poderá conter autorização para contrata-ção de operações de crédito, com destinação específica, mediante estudo de viabilidade econômica e capacidade de endividamento, a qual ficará condicionada ao atendimento das normas estabelecidas na Lei Complementar nº101/2000 e na Resolução nº 43/2001 do Sena-do Federal.\nParágrafo único. O Projeto de Lei para contratar operações de créditos deverá ser encaminhado à Câmara Municipal, até o prazo de envio do Pro-jeto de Lei Orçamentária para o exercício financeiro de 2025, desde que o estudo econômico-financeiro esteja concluído, caso contrário, será enca-minhado no exercício financeiro vindouro, através dos instrumentos legais.\nArt. 29. A lei orçamentária poderá conter autorização para a realiza-ção de operações de crédito por antecipação de receita orçamentá-ria, desde que observado o disposto no art. 38 da Lei Complementar nº 101/2000 e atendidas às exigências estabelecidas na Resolução nº 43/2001 do Senado Federal.\nSeção I Dos débitos judiciais\nArt. 30. A Lei Orçamentária de 2025 somente incluirá dotações para o pa-gamento de precatórios cujos processos contenham certidão de trânsito em julgado da decisão exequenda e pelo menos um dos seguintes docu-mentos:\nI - certidão de trânsito em julgado dos embargos à execução; e\nII - certidão de que não tenham sido opostos embargos ou qualquer im-pugnação aos cálculos.\nArt. 31. A Procuradoria Geral do Município encaminhará à Secretaria Mu-nicipal de Planejamento, a relação dos débitos constantes de precatórios judiciários a serem incluídos no Projeto de Lei Orçamentária de 2025, con-forme determinado pelo § 5º do art. 100 da Constituição, discriminada por órgão da administração pública direta e indireta, autarquia, especificando:\nI - número da ação originária;\nII - data do ajuizamento da ação originária;\nIII - número do precatório;\nIV - tipo de causa julgada, com especificação precisa do objeto da conde-nação transitada em julgado;\nV - data da autuação do precatório;\nVI - nome do beneficiário e número de sua inscrição no Cadastro de Pes-soas Físicas - CPF ou Cadastro Nacional de Pessoas Jurídicas - CNPJ;\nVII - valor individualizado por beneficiário e valor total do precatório a ser pago;\nVIII - data do trânsito em julgado;\nIX - identificação da Vara ou da Comarca de origem; e\nX - natureza do valor do precatório, se referente ao objeto da causa julga-da, aos honorários sucumbenciais fixados pelo Juiz da Execução ou aos honorários contratuais.\nArt. 32. As dotações orçamentárias destinadas ao pagamento de débitos relativos a precatórios e requisições de pequeno valor, aprovadas na Lei Orçamentária de 2025 e em créditos adicionais, deverão ser integralmente descentralizadas pela Secretaria Municipal de Finanças.\n§ 1º A descentralização de que trata o caputdeverá ser feita de forma au-tomática pela Secretaria Municipal de Finanças, imediatamente após a pu-blicação da Lei Orçamentária de 2025 e dos créditos adicionais.\n§ 2º Caso o valor descentralizado seja insuficiente para o pagamento inte-gral do débito, A Secretaria competente, deverá providenciar, junto à Se-cretaria Municipal de Planejamento, a complementação da dotação des-centralizada.\n§ 3º O pagamento da Contribuição para o Regime Próprio de Previdência do Servidor Público, decorrente de precatórios e requisições de pequeno valor devidos pelo Município, ou por suas autarquias, será efetuado por meio de programação específica no âmbito de Encargos Financeiros do Município.\nCAPÍTULO V DA DEFINIÇÃO DE MONTANTE E FORMA DE UTILIZAÇÃO DA RE-SERVA DE CONTINGÊNCIA\nArt. 33. A lei orçamentária conterá, no âmbito do orçamento fiscal, dotação consignada à Reserva de Contingência, constituída entre va-lor equivalente a no mínimo 0,01 (zero virgula, zero um porcento) e no máximo 1,0% (um por cento) da receita corrente líquida e se destinará ao atendimento de:\nI - passivos contingentes;\nII - riscos e eventos fiscais previstos no Anexo II desta Lei, dentre ou-tros riscos e eventos fiscais imprevistos e imprevisíveis;\nIII - despesas de caráter extraordinário, emergenciais e de calamida-de pública;\nIV - frustração na arrecadação devido a fatos não previstos á época da elaboração da peça orçamentária;\nV - restituição de tributos;\nVI - discrepância entre as projeções de nível da atividade econômica e taxa de inflação quando da elaboração do orçamento e os valores efetivamente observados durante a execução orçamentaria, afetando o montante dos recursos arrecadados;\nVII - discrepância entre as projeções, quando da elaboração do orça-mento, de taxas de juros incidentes sobre a dívida e os valores efe-tivamente observados durante a execução orçamentária, resultando em aumento do serviço da dívida pública;\nVIII - ocorrência de epidemias e outras situações de calamidade pú-blica que não possam ser planejadas e que demandem do Município ações emergenciais, com consequente aumento de despesas.\n§ 1º Para efeito desta Lei entendem-se como eventos e riscos fiscais im-previstos e imprevisíveis, entre outros, as despesas necessárias ao funci-onamento e manutenção dos serviços públicos e da estrutura da Adminis-tração Municipal, não orçadas ou insuficientemente orçadas; as despesas decorrentes de criação, expansão ou aperfeiçoamento de ações governa-mentais necessários ao Poder Público, inclusive as intempéries.\n§ 2º As condições de uso da Reserva de Contingência para o inciso II so-mente poderão se concretizar caso as condições contidas no Inciso I não exigirem recursos financeiros até a data de 1º de Agosto de 2025.\n§ 3º A utilização dos recursos da Reserva de Contingência está contem-plada no limite autorizado na Lei Orçamentária, em obediência ao disposto no art. 167 da Constituição Federal.\nArt. 34. A Lei Orçamentária anual conterá reserva para o RPPS, cor-respondente ao superávit gerado pela diferença entre as receitas pre-videnciárias e as despesas previdenciárias, na forma estabelecida, e servirá para atender as normas gerais da legislação atuária, de modo a garantir o equilíbrio financeiro da autarquia, Instituto Municipal de Previdência Social dos Servidores de Cáceres, e será utilizada para pagamentos dos benefícios previdenciários futuros.\nCAPÍTULO VI DAS DISPOSIÇÕES SOBRE POLÍTICA DE PESSOAL E SERVIÇOS EX-TRAORDINÁRIOS\nArt. 35. Para fins de atendimento ao disposto no art. 169, § 1º, inciso II, da Constituição Federal, observado o inciso I do mesmo parágrafo, ficam autorizadas as concessões de quaisquer vantagens, aumentos de remuneração, criação de cargos, empregos e funções, alterações de estrutura de carreiras, bem como admissões ou contratações de pessoal a qualquer título, desde que observado o disposto nos arti-gos 15, 16 e 17 da Lei Complementar nº 101/2000 e ainda:\nI - apresente informações detalhadas das contratações ou admis-sões do aumento de remuneração ou concessão de vantagens, cri-ações ou alterações de cargos e funções pleiteadas, inclusive com memória de cálculo;\nII - apresente medidas de compensação, devendo ser apresentado no caso de anulações de créditos orçamentários para a cobertura de no-vas despesas;\nIII -haja prévia dotação orçamentária suficiente para atender às projeções de despesas de pessoal e aos acréscimos dela decorrentes;\nIV -autorização do ordenador de despesa;\nParágrafo único. A concessão de qualquer vantagem ou aumento de re-muneração aos servidores observará legislação própria, respeitados, en-tretanto, os limites impostos pela legislação Federal.\nArt. 36. As despesas com pessoal dos Poderes Executivo e Legislati-vo atenderão as disposições contidas nos artigos 18, 19 e 20 da Lei Complementar nº 101/2000.\nArt. 37. A despesa com pessoal ativo, inativo e encargos terá prioridade sobre as ações de expansão.\nArt. 38. As despesas totais com pessoal da Administração Direta e Indireta ficam limitadas em 60% (sessenta por cento) das Receitas Correntes Lí-quidas, atendendo ao disposto no Art. 19 da Lei Complementar nº. 101/ 2000.\nParágrafo único. Entende-se como Receita Corrente Líquida, para efeito de limite do presente artigo, a receita corrente total do Município, excluídas as contribuições ao regime próprio de previdência e assistência social, além das compensações relativas à Lei 9.796/99, consideradas ainda as demais deduções previstas em Lei.\nArt. 39. Se a despesa total de pessoal exceder 95% (noventa e cinco por cento) do limite estabelecido, são vedados ao poder ou ao órgão que hou-ver incorrido no excesso:\nI - concessão de vantagem, aumento, reajuste ou adequação de re-muneração a qualquer título, salvo os derivados de sentença judicial, de determinação legal ou contratual ou de revisão geral anual;\nII - criação de cargo, emprego ou função;\nIII - alteração de estrutura de carreira que implique aumento de des-pesa;\nIV - provimento de Cargo Público, admissão ou contratação de pes-soal a qualquer título, ressalvada a reposição decorrente de aposen-tadoria ou falecimento de servidores das áreas de educação e saúde;\nV - a realização de horas extras com exceção dos devidamente justi-ficados e expressamente autorizados pela Prefeita Municipal.\nArt. 40. Se a despesa total com pessoal exceder o limite estabelecido, o percentual excedente terá de ser eliminado nos dois quadrimestres se-guintes, sendo pelo menos um terço dessas no primeiro quadrimestre, adotando-se entre outras, as seguintes providências:\nI - redução em pelo menos 20% (vinte por cento) das despesas com cargos em comissão e funções de confiança - extinção de cargos e funções ou redução dos valores a eles atribuídos;\nII - exoneração dos servidores não estáveis;\nIII - exoneração dos servidores estáveis, desde que ato normativo motivado de cada um dos poderes especifique a atividade funcional, o órgão ou unidade administrativa objeto da redução de pessoal.\nArt. 41. O Poder Executivo, mediante necessidades dos setores, e através de autorização da Prefeita e Secretários poderão efetuar despesas com pagamentos de horas-extras mensalmente para os servidores municipais, desde que o valor total não ultrapasse o percentual correspondente a 2% (dois por cento) do total da respectiva folha de pagamento.\nCAPÍTULO VII DAS DISPOSIÇÕES SOBRE AS ALTERAÇÕES NA LEGISLAÇÃO TRI-BUTÁRIA\nArt. 42. Ocorrendo alterações na legislação tributária, fica o Poder Execu-tivo autorizado a proceder os devidos ajustes orçamentários.\n§ 1º Os recursos eventualmente decorrentes das alterações previstas nes-te artigo serão incorporados aos orçamentos do Município, mediante aber-tura de créditos adicionais no decorrer do exercício, observada a legisla-ção vigente;\n§ 2º Ficam mantidos até a vigência das respectivas leis, os benefícios constantes do Artigo 46 da Lei Complementar nº. 148/2019-CTM, Lei Mu-nicipal 1.462 de 16/06/98, Decreto nº. 322 de 20/09/99, e art. 38 a 40 da Lei Complementar n.º 081 de 13 de outubro de 2009.\n§ 3º O Município poderá conceder ou ampliar incentivos ou benefícios de natureza tributária desde que haja lei específica e seja cumprido o dispos-to no Art. 14, da Lei Complementar nº 101, de 4 de maio de 2000.\nCAPÍTULO VIII ASPECTOS RELATIVOS AO EQUILIBRIO ENTRE RECEITAS E DES-PESAS\nArt. 43. A elaboração do projeto, a aprovação e a execução da lei orça-mentária serão orientadas no sentido de alcançar o superávit primário ne-cessário a garantir uma trajetória de solidez financeira da administração municipal, conforme discriminado no Anexo de Metas Fiscais, constantes desta lei.\nArt. 44. Os projetos de lei que impliquem diminuição de receita ou aumen-to de despesa do Município no exercício de 2025, deverão estar acompa-nhados de demonstrativos que discriminem o montante estimado da dimi-nuição da receita ou aumento da despesa, para cada um dos exercícios subsequentes ao exercício da Lei Orçamentária Anual, demonstrando a memória de cálculo respectiva.\nParágrafo único. Não será aprovado projeto de lei que implique aumento de despesa sem que esteja acompanhado das medidas definidas nos arti-gos 16 e 17 da Lei Complementar nº 101/2000.\nArt. 45. As estratégias para busca ou manutenção do equilíbrio entre re-ceitas e despesas poderão levar em conta as seguintes medidas:\nI- Para elevação das receitas:\na) ações de fiscalização efetiva;\nb) atualização do cadastro imobiliário;\nc) chamamento geral dos contribuintes inscritos em Dívida Ativa.\nII- Para redução das despesas:\na) implantação de rigorosa pesquisa de preços, de forma a baratear toda e qualquer compra e evitar a cartelização dos fornecedores;\nb) revisão geral das gratificações concedidas aos servidores;\nc) extinguir, fundir ou suspender temporariamente secretarias, coordena-dorias, assessorias e outros cargos comissionados;\nd) reduzir subsídios percebidos por secretários, coordenadores, assesso-rias e outros cargos comissionados.\nCAPÍTULO IX DOS CRITÉRIOS E FORMAS DE LIMITAÇÃO DE EMPENHO\nArt. 46. Se verificado no final do bimestre que o Município não atingira as metas do equilíbrio financeiro, que visa obtenção de resultado primário, conforme determinação da Lei Complementar 101/00, será efetuada a li-mitação de empenho e movimentação financeira com base nos seguintes critérios e ordem de preferência:\nI - limitação de empenho relativo a investimentos onde seriam utili-zados recursos próprios do orçamento;\nII - limitação de empenho de despesas relativas a viagens e congêne-res;\nIII - limitação de empenho de despesas relativas à veiculação institu-cionais pela mídia, excetuando-se as decorrentes da disponibilização de informações de interesse da coletividade previstas na Lei Comple-mentar 101/2000;\nIV - limitação de empenho de despesas com combustíveis e deriva-dos, exceto para a frota que atende os serviços essenciais, de saúde, educação e assistência social.\nParágrafo único. Não serão consideradas objetos de limitação de empe-nho as despesas que constituam obrigações constitucionais e legais do Município, inclusive aquelas destinadas ao pagamento do serviço da dívi-da.\nCAPÍTULO X NORMAS RELATIVAS AO CONTROLE DE CUSTOS E AVALIAÇÃO DOS RESULTADOS DOS PROGRAMAS FINANCIADOS COM RECUR-SOS DOS ORÇAMENTOS\nArt. 47. O Sistema de Controle Interno dos Poderes Executivo e Le-gislativo, compreendendo o conjunto de atividades relacionadas com o acompanhamento mensal das ações de governo, da gestão do pa-trimônio municipal e dos recursos públicos, através do controle de custos e da avaliação dos resultados dos programas instituídos será realizado conforme regulamento municipal bem como o que determi-na na Lei Complementar nº 101/2000.\nParágrafo único. O serviço de contabilidade do município organizará um sistema de custos que permita:\nI - mensurar o custo dos produtos das ações governamentais;\nII - identificar o custo por atividade governamental e órgãos.\nCAPÍTULO XI CONDIÇÕES E EXIGÊNCIAS PARA TRANSFERÊNCIAS DE RECUR-SOS A ENTIDADES PÚBLICAS E PRIVADAS\nSeção I Das Transferências de Recursos a Entidades Públicas e Privadas\nArt. 48. É vedada a inclusão na Lei Orçamentária Anual e em seus crédi-tos adicionais quaisquer recursos do Município de dotação a título de sub-venções sociais, ressalvadas àquelas destinadas às entidades privadas sem fins lucrativos, de atividades de natureza continuada de atendimento direto ao público nas áreas de saúde, educação e assistência social, ob-servadas ainda as exigências da legislação em vigor e condicionada:\nI - ao reconhecimento como de Utilidade Pública, através de Lei Municipal;\nII - a comprovação de regularidade das prestações de contas referentes aos recursos de que trata este artigo, recebidos anteriormente.\nArt. 49. Fica autorizada a inclusão de dotações na Lei Orçamentária e em seus créditos adicionais, a título de auxílios/contribuições, para entidades privadas sem fins lucrativos desde que sejam:\nI- de atendimento direto e gratuito ao público, voltadas para ações relativas ao ensino, saúde, cultura e assistência social;\nII- associações ou consórcios intermunicipais, constituídos exclusivamente por entes públicos, legalmente instituídos e signatários de contrato de ges-tão com a administração pública municipal, e que participem da execução de programas municipais;\nIV - comprovem a regularidade das prestações de contas referentes aos recursos de que trata este artigo, recebidos anteriormente;\nV - autorizadas por Lei específica.\nParágrafo único. O descumprimento de qualquer uma das exigências im-plicará em imediata suspensão do repasse, bem como na devolução dos recursos já repassados.\nArt. 50. As entidades beneficiadas com os recursos públicos previs-tos nesta Seção, a qualquer título, submeter-se-ão à fiscalização do Poder Executivo com a finalidade de verificar o cumprimento dos ob-jetivos para os quais receberam os recursos.\n§ 1º Compete ao órgão concedente o acompanhamento da realização do plano de trabalho executado com recursos transferidos pelo Município.\n§ 2º É vedada a celebração de convênio com entidade em situação irregu-lar com o Município, em decorrência de transferência feita anteriormente.\nSeção II Da Autorização para o Município Auxiliar o Custeio de Despesas de Competência de Outros Entes da Federação\nArt. 51. É vedada a inclusão, na lei orçamentária e em seus créditos adicionais, de dotações para que o Município contribua para o cus-teio de despesas de competência de outro ente da federação, ressal-vadas as autorizadas mediante lei específica e que sejam destinadas ao atendimento das situações que envolvam claramente o interesse local e se houver:\nI - disponibilidade orçamentária e financeira;\nII - contrapartida do ente da Federação que estiver sendo beneficia-do.\nParágrafo único. A realização da despesa definida no caput deste ar-tigo deverá ser precedida da aprovação de plano de trabalho e da ce-lebração de convênio e instrumentos congêneres.\nCAPÍTULO XII DOS PARÂMETROS PARA ELABORAÇÃO DA PROGRAMAÇÃO FI-NANCEIRA E DO CRONOGRAMA MENSAL DE DESEMBOLSO\nArt. 52. Até 30 dias após a publicação da Lei Orçamentária de 2025, o Po-der Executivo estabelecerá a programação financeira e o cronograma de execução mensal de desembolso, observando, em relação às despesas constantes desse cronograma, a abrangência necessária à obtenção das metas fiscais.\n§ 1º O Poder Executivo publicará, até 30 dias após o encerramento do bi-mestre, os Anexos I e II, do Relatório Resumido da Execução Orçamentá-ria, e os demais anexos nos prazos estabelecidos pelo Tribunal de Contas.\n§ 2º O Relatório da Gestão Fiscal será emitido pelo Chefe do Poder Execu-tivo e pelo Presidente da Câmara Municipal, e será publicado até 30 dias após o encerramento de cada quadrimestre, com amplo acesso ao públi-co, inclusive por meio eletrônico.\n§ 3º Até o final dos meses de maio e setembro de 2025, e de fevereiro de 2026, o Poder Executivo demonstrará e avaliará o cumprimento das metas fiscais de cada quadrimestre, em audiência pública na Câmara Municipal, ou forma equivalente de ampla divulgação, inclusive em meios eletrônicos de acesso público, assegurando ampla transparência aos atos da Admi-nistração Pública Municipal, em atendimento à Lei de Responsabilidade Fiscal - LC 101, de 04/05/2000, Art. 9º, § 4º, Art. 48, § 1º, inciso I.\nCAPÍTULO XIII DA DEFINIÇÃO DE CRITÉRIOS PARA INÍCIO DE NOVOS PROJETOS\nArt. 53. Além da observância das prioridades dispostas nesta Lei, a Pro-posta Orçamentária para o exercício de 2025 poderá contemplar novos projetos, atividades e operações especiais referentes às despesas obriga-tórias de duração continuada se:\nI - tiverem sido adequadamente atendidas todos os projetos, atividades e operações especiais que estejam em andamento;\nII - tiverem sido contempladas as despesas de conservação do patrimônio da Administração Pública Municipal;\nIII - tiverem sido adequadamente apropriadas suas fontes de recursos;\nIV - salvo projetos programados com recursos de transferências voluntári-as e operações de créditos.\nCAPÍTULO XIV DA DEFINIÇÃO DAS DESPESAS CONSIDERADAS IRRELEVANTES\nArt. 54. Para fins do disposto no § 3º do Art. 16 da Lei Complementar nº 101/2000, são consideradas despesas irrelevantes àqueles cujos valores não ultrapassem os limites previstos nos Incisos I e II do Art. 75 da Lei Federal nº 14.133/2021, nos casos, respectivamente, de obras e serviços de engenharia e de outros serviços e compras, e relevantes àquelas cujos valor não ultrapasse o limite máximo de dispensa de licitação, na forma estabelecida pela Lei Federal nº 14.133/2021.\nParágrafo único. Ocorrendo a criação, a expansão ou o aperfeiçoamento de ação governamental que acarrete aumento da despesa irrelevante, não será necessário apresentar a estimativa do impacto orçamentário financei-ro, instruída pelas premissas e metodologia de cálculo utilizado e a decla-ração do ordenador da despesa.\nCAPÍTULO XV DAS DIRETRIZES ESPECÍFICAS PARA O PODER LEGISLATIVO\nArt. 55. O Poder Legislativo do Município terá como limite de despesas para o exercício financeiro de 2025, para efeito de elaboração de sua res-pectiva proposta orçamentária, a aplicação do percentual de até 7% (sete por cento) sobre as receitas tributárias e de transferências legais e consti-tucionais auferidas em 2023, nos termos do art. 29-A da Constituição Fe-deral, estabelecido pela Emenda Constitucional nº 25, de 14 de fevereiro de 2000, e pela Emenda Constitucional nº 058/2009, de 23 de setembro de 2009, observados o teor da Emenda Constitucional 109, de 15 de mar-ço de 2021.\nArt. 56. A Proposta Orçamentária do Poder Legislativo deverá ser elabo-rada pela Câmara Municipal e encaminhada ao Poder Executivo até 30 de julho de 2024.\nCAPÍTULO XVI DAS DIRETRIZES ESPECÍFICAS PARA A ADMINISTRAÇÃO INDIRETA\nArt. 57. Os Orçamentos da Administração Indireta compreendem as re-ceitas próprias, as receitas de transferências do município, as receitas de transferências de convênios e/ou congêneres, alienações de bens, opera-ções de créditos e suas aplicações.\nArt. 58. A Proposta Orçamentária do Regime Próprio de Previdência So-cial, deverá ser elaborada pelo Instituto Municipal de Previdência Social-Previ Cáceres (conforme legislação aplicável vigente) e encaminhada ao Poder Executivo até 30 de julho de 20244 em atendimento ao Art. 49 da LC nº 26 de 27/11/1997.\nArt. 59. A Proposta Orçamentária do Serviço de Saneamento Ambiental Águas do Pantanal, deverá ser elaborada pela Autarquia Serviço de Sa-neamento Ambiental Águas do Pantanal (conforme legislação aplicável vi-gente) e encaminhada ao Poder Executivo até 30 de julho de 2024.\nCAPÍTULO XVII DAS DISPOSIÇÕES GERAIS\nArt. 60. O Executivo Municipal enviará a Proposta de Lei Orçamentária Anual até o dia 30 de setembro de 2024, à Câmara Municipal, que a apreciará e devolverá até o encerramento da última Sessão Legislativa do exercício de 2024.\nArt. 61. Se o Projeto de Lei Orçamentária não for sancionado pela Prefeita Municipal até 31 de dezembro de 2024, a programação dele constante po-derá ser executada, mensalmente, no montante de 1/12 (um doze avos) das dotações consignadas no Projeto de Lei Orçamentária para o atendi-mento das seguintes despesas:\nI - pessoal e encargos sociais;\nII - pagamento de benefícios previdenciários;\nIII - pagamento da dívida fundada;\nIV - despesas obrigatórias de duração continuada.\nArt. 62. São vedados quaisquer procedimentos pelos ordenadores que vi-abilizem a execução de despesas sem comprovada a suficiente disponibi-lidade de dotação orçamentária e financeira.\nArt. 63. Verificando-se, até a data de envio da Lei Orçamentária para o exercício financeiro de 2025, qualquer alteração no comportamento das receitas que compõem o Orçamento Municipal, poderá o município proce-der as devidas modificações de valores das ações previstas.\nArt. 64. O Poder Executivo adotará durante o exercício de 2025 as medi-das que se fizerem necessárias, observados os dispositivos legais, para dinamizar, operacionalizar e equilibrar a execução da Lei Orçamentária.\nArt. 65. Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 23 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.331, de 23 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03328",
+   "short": "Lei 3328/2024",
+   "title": "Lei nº 3.328, de 19 de dezembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1567",
+   "first_law": "lei-2024-03328",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-19",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1567/lei_no_3.328_de_19_dezembro_de_2024.pdf",
+     "sha256": "08ed3bfcd21e3b51e61880336b48ffe49ec07fd0bbc692dd6a25bd05c3fb3506",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.328, DE 19 DEZEMBRO DE 2024 LEI Nº 3.328, DE 19 DEZEMBRO DE 2024 \"Dispõe sobre alteração de dispositivo da Lei nº 3.255/2023 que esti-ma a receita e fixa a despesa do município de Cáceres para o exercí-cio financeiro de 2024 e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso I do art. 9º da Lei nº 3.255, de 21 de dezembro de 2023, Lei Orçamentária Anual, passa a vigorar com a seguinte redação:\n\"Art. 9º .........................................................................................................\n..........................\nI - até o limite de 12% (doze por cento) das despesas fixadas, conforme incisos I e II do § 1º do art. 43 da Lei Federal nº 4.320/64, combinado com o inciso I do art. 21 da Lei de Diretrizes Orçamentárias, mediante a utiliza-ção de recursos disponíveis provenientes do:\n(...)\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres-MT, 19 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.328, de 19 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03327",
+   "short": "Lei 3327/2024",
+   "title": "Lei nº 3.327, de 17 de dezembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1566",
+   "first_law": "lei-2024-03327",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-19",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1566/lei_no_3.327_de_17_de_dezembro_de_2024.pdf",
+     "sha256": "6a56dd00bdb6da065086eaea4b6573d4f070b19fcdd30c4748cfbdce7918a531",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.327, DE 17 DE DEZEMBRO DE 2024 \"Declara de Utilidade Pública Municipal a 'ASSOCIAÇÃO DE CATA-DORES DE MATERIAIS RECICLÁVEIS DE CÁCERES - ASCARC', e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presen-te Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de Utilidade Pública Municipal a \"ASSOCIAÇÃO DE CATADORES DE MATERIAIS RECICLÁVEIS DE CÁCERES - ASCARC\", instituição civil de direito privado, de caráter social, sem fins lucrativos, com sede e foro neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Cessarão os efeitos da declaração de utilidade pública caso a enti-dade deixe de:\nI - Cumprir as finalidades para as quais foi constituída;\nII - Preencher qualquer dos requisitos constantes do art. 1º da Lei Munici-pal nº 1.137, de 1º de outubro de 1.991.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 17 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.327, de 17 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03326",
+   "short": "Lei 3326/2024",
+   "title": "Lei nº 3.326, de 17 de dezembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1561",
+   "first_law": "lei-2024-03326",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-19",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1561/lei_no_3.326_de_17_de_dezembro_de_2024.pdf",
+     "sha256": "f258497b6f77c97c6bf1fcac6e7cd5eee459e164235dd1016b7027c779d53747",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.326, DE 17 DE DEZEMBRO DE 2024 \"Denomina várias \"RUAS DO BAIRRO OLHOS D'ÁGUA, NO MUNICÍ-PIO DE CÁCERES/MT.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presen-te Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada como RUA DAS GRATIDÕES o Logradouro sem denominação, inicia-se no ponto P1, conforme coordenadas descritas no memorial descritivo anexo, localizada no eixo da Via dos Arco Iris, com ex-tensão de 517,18 metros e finaliza no ponto P2, no eixo da Rua das Aven-ças; Fica denominada como RUA DAS PLENITUDES o Logradouro sem denominação, inicia-se no ponto P1, conforme coordenadas descritas no memorial descritivo anexo, localizada no eixo da Rua das Gratidões, com extensão de 139,79 metros e finaliza no ponto P2; Fica denominada co-mo RUA DAS GENTILEZAS o Logradouro sem denominação, inicia-se no ponto P1, conforme coordenadas descritas no memorial descritivo anexo, localizada no eixo da Rua das Gratidões, com extensão de 138,40 metros e finaliza no ponto P2, no eixo da Rua das Reciprocidades; Fica denomina-da como RUA DAS RECIPROCIDADES o Logradouro sem denominação, inicia-se no ponto P1, conforme coordenadas descritas no memorial des-critivo anexo, localizada no eixo da Rua das Gratidões, com extensão de 121,07 metros e finaliza no ponto P2; Fica denominada como RUA DOS AMORES o Logradouro sem denominação, inicia-se no ponto P1, confor-me coordenadas descritas no memorial descritivo anexo, localizada no ei-xo da Rua das Gratidões, com extensão de 108,80 metros e finaliza no ponto P2; Fica denominada como RUA DAS ESPERANÇAS o Logradouro sem denominação, inicia-se no ponto P1, conforme coordenadas descritas no memorial descritivo anexo, localizada no eixo da Rua das Reciprocida-des, com extensão de 100,19 metros e finaliza no ponto P2, no eixo da Rua das Avenças.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres-MT, 17 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.326, de 17 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03325",
+   "short": "Lei 3325/2024",
+   "title": "Lei nº 3.325, de 17 de dezembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1544",
+   "first_law": "lei-2024-03325",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-19",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1544/lei_no_3.325_de_17_de_dezembro_de_2024.pdf",
+     "sha256": "1f810c866a6c32c4163bbb68d7088d33be83f17915cad6e5162a25046d138815",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.325, DE 17 DE DEZEMBRO DE 2024 \"Dispõe sobre a inclusão do dia 18 de outubro no calendário munici-pal de Cáceres como dia do levante feminista contra o feminicídio no município de Cáceres.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presen-te Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Cáceres/MT, a inclusão do dia 18 de outubro no calendário municipal de Cáceres como dia do Le-vante Feminista Contra o Feminicídio no Município de Cáceres nos termos desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A comemoração ora instituída passa a integrar o Calendário Oficial de Eventos do Município de Cáceres.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O legislativo Municipal realizará sessão solene nesse dia para ho-menagear Vítimas e reconhecer os movimentos sociais em defesa da vida e contra a violência de gênero e contra o Feminicídio.\nParágrafo único. Cada vereador poderá indicar uma personalidade ou en-tidade a ser homenageada, informando obrigatoriamente:\nI - o nome da pessoa ou entidade;\nII - a área de atuação e breve histórico do trabalhado realizado;\nIII - fatores motivadores da indicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 17 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.325, de 17 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03322",
+   "short": "Lei 3322/2024",
+   "title": "Lei nº 3.322, de 9 de dezembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1541",
+   "first_law": "lei-2024-03322",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-09",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1541/lei_no_3.322_de_09_de_dezembro_de_2024.pdf",
+     "sha256": "8f6465d1d73d0c4cd4b7b003ffa92f73aa999b9037dc37acd821e5b5397b9b66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.322, DE 09 DE DEZEMBRO DE 2024 \"Dispõe sobre autorização para abertura de Crédito Adicional Suple-mentar em favor da Autarquia Municipal Serviço de Saneamento Am-biental Águas do Pantanal.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a abertura, no orçamento vigente, de Crédito Adi-cional Suplementar no valor de R$ 228.329,52 (duzentos e vinte e oito mil trezentos e vinte e nove reais e cinquenta e dois centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas pela inclusão de Programa, categoria econômica, grupo de natureza de despe-sa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programática:\nÓrgão 04 - SERVIÇO DE SANEAMENTO AMBIENTAL ÁGUAS DO PANTANAL Unidade:\n0101 - SERVIÇO DE SANEAMENTO AMBIEN-TAL ÁGUAS DO PANTANAL Função:\n17 -SANEAMENTO Subfunção:\n512 - SANEAMENTO BÁSICO URBANO Programa:\n1013 - ÁGUA TRATADA E SANEAMENTO BÁ-SICO Proj/Atividade 2125 - MAN C/AS ATIVIDADES OPERACIONAIS Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90 - Outras Despe-sas Correntes (2.500) Outros Recursos não Vincula-dos 104.\n666,08 3.3.90 - Outras Despe-sas Correntes (1.501) Outros Recursos não Vincula-dos 123.\n663,44\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 2º serão cobertos nos termos dos incisos I e III do § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, decorrem superávit financeiro gerado pela anulação de restos a pagar, bem como da anulação parcial das seguintes dotações orçamentárias:\nÓrgão 04 - SERVIÇO DE SANEAMENTO AMBIENTAL ÁGUAS DO PANTANAL Unidade:\n0101 - SERVIÇO DE SANEAMENTO AMBIENTAL ÁGUAS DO PANTANAL Função:\n17 -SANEAMENTO Subfunção:\n122 - ADMINISTRAÇÃO GERAL Programa:\n1012 - ORGANIZAÇÃO E MODERNIZAÇÃO ADMINIS-TRATIVA Proj/Atividade 1039 - CONST, AMPL, REF E ADEQUAÇÕES DA SEDE AD-MINISTRATIVA Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90 - Investi-mentos (1.501) Outros Recursos não Vinculados 19.259,30 Órgão 04 - SERVIÇO DE SANEAMENTO AMBIENTAL ÁGUAS DO PANTANAL Unidade:\n0101 - SERVIÇO DE SANEAMENTO AMBIENTAL ÁGUAS DO PANTANAL Função:\n17 -SANEAMENTO Subfunção:\n512 - SANEAMENTO BÁSICO URBANO Programa:\n1013 - ÁGUA TRATADA E SANEAMENTO BÁSI-CO Proj/Atividade 1043 - CONST, AMPL, REF E ADEQUAÇÕES DA ESTA-ÇÃO DE TRATAMENTO DE ESGOTO-ETE Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90 - Outras Des-pesas Correntes (1.501) Outros Recursos não Vinculados 70.500,91 Órgão 04 - SERVIÇO DE SANEAMENTO AMBIENTAL ÁGUAS DO PANTANAL Unidade:\n0101 - SERVIÇO DE SANEAMENTO AMBIEN-TAL ÁGUAS DO PANTANAL Função:\n17 -SANEAMENTO Subfunção:\n512 - SANEAMENTO BÁSICO URBANO Programa:\n1013 - ÁGUA TRATADA E SANEAMENTO BÁ-SICO Proj/Atividade 2130 - RESSOCIALIZAÇÃO DE PESSOAS PRIVA-DAS DE LIBERDADE Natureza da Despesa Fonte de Recursos Valor R$ 3.3.50 - Outras Despe-sas Correntes (1.501) Outros Recursos não Vincula-dos 33.\n903,23\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 09 de dezembro de 2024.\nANTÔNIA ELIENE LIBERADO DIAS Prefeita Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO DECRETO Nº797 DE 11/12/2024.\nAbre Crédito Adicional Suplementar e da outras providências.\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso e gozo de suas legais atribuições e de acordo com a Lei N.º 3.255/ 2023.\nDECRETA\nArt. 1º - Fica aberto o Crédito Adicional Suplementar no valor de R$285.\n822,25 nos termos do artigo 43, parágrafo 1º, Inciso II da Lei 4320 de 17 de março de 1964, distribuídos as seguintes dotações:\n02 05 02 FUNDO MUNICIPAL DE SAÚDE 92 10.301.1003.2023.0000 SAÚDE MAIS PERTO DE VOCÊ 47.272,25 3.3.90.00.00 APLICAÇÕES DIRETAS F.R. GRUPO: 1 600 02 05 02 FUNDO MUNICIPAL DE SAÚDE 636 10.302.1003.2025.0000 SAÚDE MAIS PERTO DE VOCÊ 161.750,00 3.3.90.00.00 APLICAÇÕES DIRETAS F.R. GRUPO: 1 600 02 05 02 FUNDO MUNICIPAL DE SAÚDE 715 10.302.1003.2042.0000 SAÚDE MAIS PERTO DE VOCÊ 76.800,00 3.3.71.00.00 TRANSFERÊNCIAS A CONSÓRCIOS PÚBLICOS F.R.\nGRUPO: 1 600\nArt. 2º - Os recursos necessários à abertura do crédito de que trata o art.\n1º serão cobertos com o EXCESSO DE ARRECADAÇÃO.\nArt. 3º - Este decreto entrará em vigor na data de sua publicação.\nArt. 4° - Revogam-se as disposições em contrário.\nPrefeitura Municipal de Cáceres-MT, 11 de dezembro de 2024.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO PORTARIA Nº 803 DE 11 DE DEZEMBRO DE 2024.\nO SECRETÁRIO MUNICIPAL ADMINISTRAÇÃO, no uso das atribuições que lhe confere a Lei nº 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153 de 01 de abril de 2013, e:\nCONSIDERANDO o que consta no Processo submetido ao Memorando sob nº 42.201, de 10 de dezembro de 2024;\nRESOLVE:\nArt. 1º Suspender os prazos processuais da Comissão de Inquérito, pelo período de 10 (dez) dias, a partir de 10 de dezembro de 2024, correspon-dente ao prazo que a membro titular Elivânia Martins de Souza estará em gozo de férias.\nArt. 2º Esta Portaria entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 11 de dezembro de 2024.\nLEANDRO MARTINS BARBOSA Secretário Municipal de Administração EXTRATO DO 4° TERMO ADITIVO DE PRAZO AO CONTRATO ADMINISTRATIVO N. º 028/2023-PGM ASSESSORIA TECNICA I Extrato do 4° Termo Aditivo de Prazo ao Contrato Administrativo n. º 028/2023-PGM Contratante: Prefeitura Municipal de Cáceres-MT Contratada: CONSTRUTORA E LIMPADORA 1001 EIRELI Objeto: Aditar o PRAZO DE VIGÊNCIA do Contrato Administrativo n. ° 028/2023-PGM, celebrado entre o município de Cáceres através da Se-cretaria Municipal Saúde e a empresa CONSTRUTORA E LIMPADORA 1001 EIRELI, para mais 120 (cento e vinte) dias.\nCáceres - MT, 12 de Dezembro de 2024.\nCláudio Henrique Donatoni Secretário Municipal de Saúde SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO PORTARIA Nº 805 DE 12 DEZEMBRO DE 2024 O SECRETÁRIO MUNICIPAL DE EDUCAÇÃO, no uso das atribuições que lhe confere a Lei nº. 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº. 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013, e:\nCONSIDERANDO o § 3º Artigo 101 da Lei Complementar nº. 025 de 27 de novembro de 1997 e o Artigo 40, Inciso I, da Lei Complementar nº. 48, de 05 de setembro de 2003;\nCONSIDERANDO o que consta no Processo submetido ao Memorando nº 42.438 de 12 de dezembro de 2024;\nRESOLVE:\nArt.1º Conceder aos servidores, abaixo relacionados, lotados na Secreta-ria Municipal de Educação, Licença-Prêmio, conforme cronograma.\nNome Período de Gozo Período Aquisitivo Dias de Gozo LUIZ FELIPE GONÇALVES AMA-RANTE DOS SANTOS 16/12/2024 A 14/01/2025 2019/2024 30 DI-AS FERNANDA FERREIRA DE SOU-ZA 16/12/2024 A 14/01/2024 2016/2021 30 DI-AS\nArt.2º Esta Portaria entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 12 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.322, de 9 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03321",
+   "short": "Lei 3321/2024",
+   "title": "Lei nº 3.321, de 3 de dezembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1476",
+   "first_law": "lei-2024-03321",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-03",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1476/lei_no_3.321_de_03_de_dezembro_de_2024.pdf",
+     "sha256": "5be1a027aa8c44066410593d168e98730894b66e98e0832b527a4bfc25c31aa8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.321, DE 03 DE DEZEMBRO DE 2024 \"Autoriza o Poder Executivo Municipal a receber lote urbano, a título de doação, para finalidade que se especifica, e dá outras providênci-as.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a receber em doação, sem ônus ou encargos ao Município, em face de relevante interesse pú-blico,para fins de arruamento,uma área terras a ser desmembrada da Ma-trícula nº R-154.606, localizada na Via Arco íris esq. c/ Rua das Avenca, Bairro Olhos D'Água, com área total perfazendo o montante de 9.171,11 m², de propriedade da Sra. Renata Viviane da Silva, contendo a seguinte área/descrição:\n\"O perímetro desta área inicia-se e fecha-se no marco \"P1\", de coorde-nadas UTM SIRGAS 2000 E=431042.0564 e N=8228304.1799 contendo 96.171,11 m² de área remanescente da matrícula nº R-154.606 a título de doação para o Município de Cáceres, confrontando com as seguintes áre-as: ao NOROESTE COM JOSÉ NACIR BASTOS DOS SANTOS, AO SU-DESTE COM A ÁREA DESMEMBRADA 03, ÁREA DESMEMBRADA 06 E ÁREA DESMEMBRADA 07, ÁREA DESMEMBRADA 02, ÁREA DES-MEMBRADA 05, ÁREA DESMEMBRADA 01 E ÁREA DESMEMBRADA 04.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A instrumentalização da doação será perfectibilizada através de es-critura pública devidamente registrada, cujas despesas com emolumentos correrão por conta do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 03 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.321, de 3 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03320",
+   "short": "Lei 3320/2024",
+   "title": "Lei nº 3.320, de 2 de dezembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1479",
+   "first_law": "lei-2024-03320",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-04",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1479/lei_no_3.320_de_02_de_dezembro_de_2024.pdf",
+     "sha256": "b8e05653a66ba0729c40020c7f822edecfd025ca29c48727c0818f3786ff81f0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.320, DE 02 DE DEZEMBRO DE 2024 \"Denomina como 'Rua IGOR CÁCERES DAN' a Rua sem nome, loca-lizada no Bairro Distrito Industrial e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presen-te Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada como RUA IGOR CÁCERES DAN o Logradouro sem denominação, localizado no Bairro Distrito Industrial, neste Município de Cáceres/MT, conforme memorial descritivo e mapa anexos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres-MT, 02 de dezembro de 2024.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 3.321, DE 03 DE DEZEMBRO DE 2024 \"Autoriza o Poder Executivo Municipal a receber lote urbano, a título de doação, para finalidade que se especifica, e dá outras providênci-as.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º Fica o Poder Executivo Municipal autorizado a receber em doação, sem ônus ou encargos ao Município, em face de relevante interesse pú-blico,para fins de arruamento,uma área terras a ser desmembrada da Ma-trícula nº R-154.606, localizada na Via Arco íris esq. c/ Rua das Avenca, Bairro Olhos D'Água, com área total perfazendo o montante de 9.171,11 m², de propriedade da Sra. Renata Viviane da Silva, contendo a seguinte área/descrição:\n\"O perímetro desta área inicia-se e fecha-se no marco \"P1\", de coorde-nadas UTM SIRGAS 2000 E=431042.0564 e N=8228304.1799 contendo 96.171,11 m² de área remanescente da matrícula nº R-154.606 a título de doação para o Município de Cáceres, confrontando com as seguintes áre-as: ao NOROESTE COM JOSÉ NACIR BASTOS DOS SANTOS, AO SU-DESTE COM A ÁREA DESMEMBRADA 03, ÁREA DESMEMBRADA 06 E ÁREA DESMEMBRADA 07, ÁREA DESMEMBRADA 02, ÁREA DES-MEMBRADA 05, ÁREA DESMEMBRADA 01 E ÁREA DESMEMBRADA 04.\"\nArt. 2º A instrumentalização da doação será perfectibilizada através de es-critura pública devidamente registrada, cujas despesas com emolumentos correrão por conta do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 03 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.320, de 2 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03318",
+   "short": "Lei 3318/2024",
+   "title": "Lei nº 3.318, de 25 de novembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1477",
+   "first_law": "lei-2024-03318",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-02",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1477/lei_no_3.318_de_25_de_novembro_de_2024.pdf",
+     "sha256": "14c853ffe26e0524b2bf11a4c00263d370909a7ea9f3f9279cbebadc2784dd50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.318, DE 25 DE NOVEMBRO DE 2024 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Saúde, e dá outras providên-cias.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 103.753,99 (cento e três mil setecentos e cinquenta e três re-ais e noventa e nove centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas de custeio da Secretaria Municipal de Saúde, conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 301 - Atenção Básica Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.023 - MAN E ENC C/AS ATIV DAS UNIDADES BÁSICAS DE SAÚDE-UBS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 40.\n854,20 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.025 - MAN E ENC C/AS ATIV DA UNIDADE DE PRONTO ATENDIMENTO-UPA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 41.\n991,60 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.027 - MAN E ENC C/AS ATIV DO CENTRO ESPECIALIZADO DE REABILITAÇÃO-CER TIPO II Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 1.\n049,79 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.144 - MAN E ENC C/AS ATIV DO CENTRO DE ESP. MÉDICAS-CEM Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 6.\n779,83 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.033 - MAN E ENC C/AS ATIV DO AMB DE DERMATOLOGIA, PNEUMOLOGIA E TISIOLOGIA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 2.\n099,58 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n01 - SECRETARIA MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 122 - Administração Geral Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.021 - MAN E ENC C/AS ATIV DA SECRETARIA DE SAÚDE Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 4.\n199,16 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 304- Vigilância Sanitária Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.030 -MAN E ENC C/AS ATIV DO CENTRO DE TESTAGEM E ACONSELHAMENTO-CTA/SAE Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 1.\n049,79 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.026 - MAN E ENC C/AS ATIV DO CENTRO ESPECIALIZADO DE ODONTOLOGIA-CEO Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 481,09 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.028 - MAN E ENC C/AS ATIV DO CENTRO DE ATENÇÃO PSICOSSOCIAL-CAPS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 1.\n049,79 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 304-Vigilância Sanitária Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.036 - MAN E ENC C/AS ATIV DA VIGILÂNCIA SANITÁRIA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 2.\n099,58 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.029 - MAN E ENC C/AS ATIV DO CENTRO DE ATENÇÃO PSI-COSSOCIAL INFANTIL-CAPSI Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 2.\n099,58\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n1o serão cobertos com o EXCESSO DE ARRECADAÇÃO, conforme dis-posto no inciso II, § 1º do art. 43 da Lei Federal nº 4.320/1964.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.255, de 21 de dezembro de 2023-LOA/2024, Lei nº 3.254, de 21 de dezembro de 2023-LDO/2024 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 25 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.318, de 25 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03317",
+   "short": "Lei 3317/2024",
+   "title": "Lei nº 3.317, de 25 de novembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1474",
+   "first_law": "lei-2024-03317",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1474/lei_no_3.317_de_25_de_novembro_de_2024.pdf",
+     "sha256": "3499d76db49f09d99c5ed29dfdb92ad95afaca50190622ec023399dd7d982418",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.317, DE 25 DE NOVEMBRO DE 2024 \"Dispõe sobre autorização para transferência de recursos para o Conselho Deliberativo Escolar da Escola Municipal Doutor José Ro-drigues Fontes bem como para abertura de Crédito Adicional Especi-al em favor da Secretaria Municipal de Educação, e dá outras provi-dências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Município de Cáceres autorizado a transferir recursos para o Conselho Deliberativo Escolar da Escola Municipal Doutor José Rodrigues Fontes, inscrito no CNPJ 53.109.861/0001-79, com a finalidade de execu-ção do Programa Prêmio ALFABETIZA/MT.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 11.709,13 (onze mil setecentos e nove reais e treze centavos).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito preconizado no art. 1º desta Lei cobrirá despesas de custeio da Secretaria Municipal de Saúde, conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n06 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDU-CAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO INCLUSIVA DE QUALIDA-DE Proj/Atividade:\n1.086 - TRANSF. AO CONSELHO DELIBERATIVO ESCOLAR DA ESCOLA MUNICIPAL DOUTOR JOSÉ RODRIGUES FONTES Natureza da Despesa Fonte de Recursos Valor R$ 3.3.50. Transferências a Instituições Privadas sem Fins Lucrativos (1.576) Transferências de Recursos dos Estados para programas de edu-cação 11.\n709,13\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Os recursos necessários à abertura do crédito de que trata o art.\n2o serão cobertos com o EXCESSO DE ARRECADAÇÃO, conforme dis-posto no inciso II, § 1º do art. 43 da Lei Federal nº 4.320/1964.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Crédito Adicional Especial passa a integrar a Lei nº 3.255, de 21 de dezembro de 2023-LOA/2024, Lei nº 3.254, de 21 de dezembro de 2023-LDO/2024 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 25 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.317, de 25 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03316",
+   "short": "Lei 3316/2024",
+   "title": "Lei nº 3.316, de 13 de novembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1465",
+   "first_law": "lei-2024-03316",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-14",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1465/lei_no_3.316_de_13_de_novembro_de_2024.pdf",
+     "sha256": "cf1fb3c0a20daae142c616e53a24cf737428e4e59991ccdf314c83b6aad2df1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.316, DE 13 DE NOVEMBRO DE 2024 \"Autoriza o Poder Executivo Municipal a receber lote urbano, a título de doação, para finalidade que se especifica, e dá outras providênci-as.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a receber em doação, sem ônus ou encargos ao Município, em face de relevante interesse públi-co,consistente no prolongamento de via pública,uma área terras a ser des-membrada da Matrícula nº 17.412, localizada no bairro Jardim Guanabara, com área total perfazendo o montante de 997,64 m², registrados no Cartó-rio de Imóveis sob a Matrícula 17.412, de propriedade do Sr. KLERISTON MAGALHÃES FERREIRA, contendo a seguinte área/descrição:\nMatrícula 17.142 - Área Total 997,64 m² - AO NORTE: Inicia-se a descri-ção deste perímetro no vértice P1, de coordenadas N 8.221.321,81m e E 429.020,56m; Linha ideal; deste, segue confrontando com Rua dos Lava-pés, com os seguintes azimutes e distâncias: 149°38'26\" e 10,025 m até o vértice P2, de coordenadas N 8.221.313,16m e E 429.025,63m; Linha Ide-al; deste, segue confrontando com Luciane Aparecida dos Santos Oliveira, com os seguintes azimutes e distâncias: 235°35'20\" e 55,642 m até o vér-tice P3, de coordenadas N 8.221.281,71m e E 428.979,72m; 230°52'47\" e 43,748 m até o vértice P4, de coordenadas N 8.221.254,11m e E 428.\n945,78m; Linha Ideal; deste, segue confrontando com Rua dos Mamoei-ros, com os seguintes azimutes e distâncias: 325°20'53\" e 10,030 m até o vértice P5, de coordenadas N 8.221.262,36m e E 428.940,08m; Linha Ideal; deste, segue confrontando com Kleriston Magalhães Ferreira, com os seguintes azimutes e distâncias: 50°52'47\" e 43,378 m até o vértice P6, de coordenadas N 8.221.289,73m e E 428.973,73m; 55°35'20\" e 56,761 m até o vértice P1, ponto inicial da descrição deste perímetro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A instrumentalização da doação será perfectibilizada através de es-critura pública devidamente registrada, cujas despesas com emolumentos correrão por conta do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 13 de novembro de 2024.\nANTÔNIA ELIENE LIBERADO DIAS Prefeita Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO PORTARIA Nº. 777 DE 13 DE NOVEMBRO DE 2024.\nConvoca a 3ª Conferência Municipal do Meio Ambiente de Cáceres-MT.\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso de suas atribuições legais que lhe confere o Artigo 74, Inciso VIII da Lei Orgânica Municipal, e:\nCONSIDERANDO a necessidade de elaborar proposições sobre emer-gência climática para subsidiar a implementação da Política Nacional so-bre Mudança do Clima;\nCONSIDERANDO o que consta do Processo submetido ao Memorando sob nº.38978, de 12 de novembro de 2024;\nRESOLVE:\nArt. 1º Fica convocada a 3ª Conferência Municipal do Meio Ambiente, a ser realizada no dia 13 de dezembro de 2024, tendo como tema central:\n\"Emergência climática: o desafio da transformação ecológica\", em confor-midade com a Portaria do Ministério do Meio Ambiente e Mudança do Cli-ma (MMA) nº 1.079, de 10 de junho de 2024, que convoca a 5ª Conferên-cia Nacional do Meio Ambiente - 5ª CNMA.\nArt. 2º As despesas decorrentes da realização da Conferência Municipal do Meio Ambiente correrão por conta de dotação própria do orçamento do órgão gestor municipal de meio ambiente.\nArt. 3º Esta Portaria entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres-MT, 13 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.316, de 13 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03315",
+   "short": "Lei 3315/2024",
+   "title": "Lei nº 3.315, de 13 de novembro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1464",
+   "first_law": "lei-2024-03315",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-14",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1464/lei_no_3.315_de_13_de_novembro_de_2024.pdf",
+     "sha256": "9edc13af22832f2f57f431c7fc0b628a29bd36976a272e0955967227e45957cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.315, DE 13 DE NOVEMBRO DE 2024 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Esporte e Lazer e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 120.000,00 (cento e vinte mil reais), conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n12 - SEC. MUNICIPAL DE ESPORTE E LAZER Unidade:\n02 - FUNDO MUNICIPAL DO ESPORTE E LAZER-FMEL Função:\n27 - Desporto e Lazer Subfunção:\n812 - Desporto Comunitário Programa:\n1009 - DESENVOLVIMENTO DO ESPORTE MUNI-CIPAL Proj/Atividade:\n1.067 - AQUISIÇÃO DE IMOVEL DESTINADO À PRÁTI-CAS ESPORTIVAS Natureza da Despesa Fonte de Recursos Valor R$ 4.5.90 Aplicações Diretas (1.500) Recursos não Vinculados de Im-postos 120.\n000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com a pelas anulações de dotações, conforme disposto no inciso III, § 1º do art. 43 da Lei Federal nº 4.320/1964.\nÓrgão:\n12 - SEC. MUNICIPAL DE ESPORTE E LAZER Unidade:\n02 - FUNDO MUNICIPAL DO ESPORTE E LAZER-FMEL Função:\n27 - Desporto e Lazer Subfunção:\n812 - Desporto Comunitário Programa:\n1009 - DESENVOLVIMENTO DO ESPORTE MUNI-CIPAL Proj/Atividade:\n2.141 - MAN E ENC C/AS ATIV DAS PRÁTICAS ESPOR-TIVAS E DE LAZER Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90. Aplicações Diretas (1.500) Recursos não Vinculados de Im-postos 120.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Crédito Adicional Especial passa a integrar a Lei nº 3.255, de 21 de dezembro de 2023-LOA/2024, Lei nº 3.254, de 21 de dezembro de 2023-LDO/2024 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
+      },
+      "art-0003-a": {
+       "label": "Art. 3º - A",
+       "kind": "article",
+       "text": "Art. 3º - A. A efetivação do pagamento do imóvel aos herdeiros, somente se dará após os proprietários providenciarem a devida regularização do mesmo junto ao Cartório de Registro de Imóveis da Comarca de Cáceres, para a transferência da escritura para o Município de Cáceres, assumindo todas as despesas advindas deste ato, sob pena da responsabilidade civil e administrativa do servidor ou agente político responsável por unir ou au-torizar o pagamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 13 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.315, de 13 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-03313",
+   "short": "Lei 3313/2024",
+   "title": "Lei nº 3.313, de 21 de outubro de 2024",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1440",
+   "first_law": "lei-2024-03313",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-23",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1440/lei_no_3.313_de_21_de_outubro_de_2024.pdf",
+     "sha256": "1f2e305b686d439fc61a0bc25a0283543e70c927a0ae21a5d2c0cb946ccf4d91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.313, DE 21 DE OUTUBRO DE 2024 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Saúde e dá outras providên-cias.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 102.704,20 (cento e dois mil setecentos e quatro reais e vinte centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas de custeio da Secretaria Municipal de Saúde, conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 301 - Atenção Básica Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.023 - MAN E ENC C/AS ATIV DAS UNIDADES BÁSICAS DE SAÚDE-UBS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 40.\n854,20 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.025 - MAN E ENC C/AS ATIV DA UNIDADE DE PRONTO ATENDIMENTO-UPA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 41.\n991,60 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.027 - MAN E ENC C/AS ATIV DO CENTRO ESPECIALIZADO DE REABILITAÇÃO-CER TIPO II Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 1.\n049,79 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.144 - MAN E ENC C/AS ATIV DO CENTRO DE ESP. MÉDICAS-CEM Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 6.\n779,83 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.033 - MAN E ENC C/AS ATIV DO AMB DE DERMATOLOGIA, PNEUMOLOGIA E TISIOLOGIA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 2.\n099,58 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n01 - SECRETARIA MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 122 - Administração Geral Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.021 - MAN E ENC C/AS ATIV DA SECRETARIA DE SAÚDE Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 3.\n149,37 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 304- Vigilância Sanitária Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.030 -MAN E ENC C/AS ATIV DO CENTRO DE TESTAGEM E ACONSELHAMENTO-CTA/SAE Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 1.\n049,79 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.026 - MAN E ENC C/AS ATIV DO CENTRO ESPECIALIZADO DE ODONTOLOGIA-CEO Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 481,09 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.028 - MAN E ENC C/AS ATIV DO CENTRO DE ATENÇÃO PSICOSSOCIAL-CAPS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 1.\n049,79 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 304-Vigilância Sanitária Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.036 - MAN E ENC C/AS ATIV DA VIGILÂNCIA SANITÁRIA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 2.\n099,58 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção: 302 - Assistência Hospitalar e Ambulatorial Programa: 1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Ativi-dade:\n2.029 - MAN E ENC C/AS ATIV DO CENTRO DE ATENÇÃO PSI-COSSOCIAL INFANTIL-CAPSI Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90. Apli-cações Di-retas (1.605) Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem 2.\n099,58\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n1o serão cobertos com o EXCESSO DE ARRECADAÇÃO, conforme dis-posto no inciso II, § 1º do art. 43 da Lei Federal nº 4.320/1964.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.255, de 21 de dezembro de 2023-LOA/2024, Lei nº 3.254, de 21 de dezembro de 2023-LDO/2024 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 21 de outubro de 2024.\nANTÔNIA ELIENE LIBERADO DIAS Prefeita Municipal de Cáceres SECRETARIA MUNICIPAL DE FAZENDA PAUTA DE JULGAMENTO - CONSELHO DE CONTRIBUINTES DE CACERES/OUTUBRO 2024.\nPAUTA DE JULGAMENTO A Presidente do Conselho de Contribuintes de Cáceres, no uso de suas atribuições, conferidas pelo decreto Nº. 144 30 de março de 2020, e pelo Decreto Nº.253 de 07 de maio de 2020. Considerando o estabelecido pelo\n"
+      },
+      "art-0041": {
+       "label": "Artigo 41",
+       "kind": "article",
+       "text": "Artigo 41, Seção V do Decreto n° 144 de 30 de março de 2020. Torna pú-blica a pauta de julgamento de processos do Conselho de Contribuintes de Cáceres, que ocorrerá por videoconferência, conforme calendário abaixo:\nDATA E HO-RA LINK DE ACESSO 07/10/2024 17:30 https://meet.google.com/uzv-yvmu-gwa PROCESSO REQUERENTE CONSELHEIRO RELATOR 17.837/2023 Ped Serviço de Pediatria S/ S Ltda Adriane Souza Silva 5.942/2023 Luís César Pinto de Arruda Miriele Garcia 18.187/2024 Marcos Antônio de Oliveira Richard Rodrigues 3.066/2024 Viviane Almeida da S. Lica Patrícia Maria 27.930/2023 Gabriela Fernandes Garcia Fonseca Johnny Felipe 15.276/2024 Deraci Mendes Ferreira Jovanil de Campos DATA E HORA LINK DE ACESSO 14/10/2024 17:30 https://meet.google.com/xww-mmvg-vuh PROCESSO REQUERENTE CONSELHEIRO RELATOR 18.187/2024 Marcos Antônio de Oli-veira Richard Rodrigues 2.059/2024 Diego Odiney Pedroso Jovanil de Campos 17.299/2024 Reinaldo de Souza Marchesi Johnny Felipe 2.761/2024 Cristiano Viana de Mo-raes Adriane Souza Silva 3.773/2024 Rita de Laet Santos Miriele Garcia 20.301/2024 Beline Ribeiro Patrícia Maria DATA E HORA LINK DE ACESSO 21/10/ 2024 17:30 https://meet.google.\ncom/gxj-agpd-gia PROCESSO REQUERENTE CONSELHEIRO RELA-TOR 4.550/ 2024 Simões Santos, Nascimentos e associados-Sociedade de Advocacia Jovanil /Miriele/Patrí-cia 7.768/ 2024 Izidoria Hurtado Lara Richard Rodrigues 26.883/ 2024 Maria Jose Soares da S. Lica Adriane Souza Silva 3.029/ 2024 Vilma Antônio Pinto Johnny Felipe 16.898/ 2024 Digital Serviços Contábeis Jovanil de Campos DATA E HO-RA LINK DE ACESSO 24/10/2024 17:30 https://meet.google.com/ydj-seoi-zyw PROCESSO REQUERENTE CONSELHEIRO RELATOR 4.287/2024 Clínica Médica de Cuiabá Miriele Garcia 16.382/2024 Antônio Candido de C. Barbo-sa lima Jovanil de Campos 16.147/2024 Marcelo Marinho Martins Richard Rodrigues 3.066/2024 Viviane Almeida Dos Santos Patrícia Maria Cáceres-MT, 02 de Outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.313, de 21 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

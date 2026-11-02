@@ -1,0 +1,916 @@
+{
+ "country": {
+  "code": "BR-MT-CACERES",
+  "name": "Cáceres",
+  "slug": "brazil-caceres-city",
+  "lang": "pt",
+  "tz": "America/Cuiaba",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cáceres (SAPL)",
+   "email": "sapl@caceres.mt.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cáceres, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caceres.mt.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "15 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-03393": {
+   "label": "Lei nº 3.393, de 31 de dezembro de 2025",
+   "title": "\"Dispõe sobre o Plano Plurianual do Município de Cáceres-MT para Quadriênio 2026 a 2029, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-12-31",
+   "published": "2025-12-31",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2182",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03386": {
+   "label": "Lei nº 3.386, de 16 de dezembro de 2025",
+   "title": "\"Dispõe sobre a alteração da Lei Municipal n° 2.562, de 19 de janeiro de 2017, e dá outras providências.\".",
+   "kind": "law",
+   "enacted": "2025-12-16",
+   "published": "2025-12-18",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2175",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03385": {
+   "label": "Lei nº 3.385, de 15 de dezembro de 2025",
+   "title": "\"Dispõe sobre alteração de dispositivo da lei nº 3.332/2024, que Estima a Receita e Fixa a Despesa do Município de Cáceres para o Exercício Financeiro de 2025 e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-12-15",
+   "published": "2025-12-16",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2174",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03382": {
+   "label": "Lei nº 3.382, de 15 de dezembro de 2025",
+   "title": "\"Dispõe sobre a criação de verba indenizatória para desempenho de atividade delegada, nos termos que especifica, a ser paga aos Bombeiros Militares que exercerem atividade municipal delegada pelo Estado de Mato Grosso por meio de termo de cooperação celebrado com o Município de Cáceres e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-12-15",
+   "published": "2025-12-15",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2066",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00247": {
+   "label": "Lei Complementar nº 247, de 9 de dezembro de 2025",
+   "title": "\"Reajusta o piso salarial municipal dos profissionais da área da saúde - técnicos, auxiliares de enfermagem, do Município de Cáceres/MT, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-12-09",
+   "published": "2025-12-10",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2184",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03378": {
+   "label": "Lei nº 3.378, de 14 de novembro de 2025",
+   "title": "\"Dispõe sobre a criação do Programa de Saúde Integral para Jovens e Idosos do município de Cáceres-MT e dá outras providências\"",
+   "kind": "law",
+   "enacted": "2025-11-14",
+   "published": "2025-11-18",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2017",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03377": {
+   "label": "Lei nº 3.377, de 10 de novembro de 2025",
+   "title": "\"Dispõe sobre: obrigatoriedade da implantação de faixas elevadas para travessia de pedestres (lombofaixas) em frente a todas as escolas públicas municipais, estaduais e particulares no âmbito do Município de Cáceres, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-11-10",
+   "published": "2025-11-11",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2016",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03376": {
+   "label": "Lei nº 3.376, de 10 de novembro de 2025",
+   "title": "\"Institui o Dia Municipal do Pantanal, a ser comemorado anualmente em 12 de novembro, no Município de Cáceres, Estado de Mato Grosso.\"",
+   "kind": "law",
+   "enacted": "2025-11-10",
+   "published": "2025-11-11",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2015",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03375": {
+   "label": "Lei nº 3.375, de 10 de novembro de 2025",
+   "title": "\"Institui o Dia Municipal do Rio Paraguai, a ser comemorado anualmente em 14 de novembro, no Município de Cáceres, Estado de Mato Grosso.\"",
+   "kind": "law",
+   "enacted": "2025-11-10",
+   "published": "2025-11-11",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2014",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03371": {
+   "label": "Lei nº 3.371, de 4 de novembro de 2025",
+   "title": "\"Altera o inciso III do artigo 3º da Lei Ordinária nº 1.572, de 09 de março de 2000, alterado anteriormente pela Lei 2.269 de 22 de fevereiro de 2011, que estabelece os níveis de intensidade de som e ruídos nos comércios.\"",
+   "kind": "law",
+   "enacted": "2025-11-04",
+   "published": "2025-11-05",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2010",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03370": {
+   "label": "Lei nº 3.370, de 31 de outubro de 2025",
+   "title": "\"Autoriza a transferência do trecho que tem início entroncamento com a Rodovia MT-343, no município de Cáceres, nas coordenadas geográficas inicial de Latitudes 15°48'14.10\"S e Longitude 57°27'14.06\"W, estendendo-se até o ponto final de coordenadas de Latitudes 15°27'43.14\"S e Longitude 57°33'26.62\"W, perfazendo um total de 52,84 quilômetros.\"",
+   "kind": "law",
+   "enacted": "2025-10-31",
+   "published": "2025-11-05",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2009",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03367": {
+   "label": "Lei nº 3.367, de 29 de setembro de 2025",
+   "title": "\"Denomina como 'Antônio Brandão' a Rua sem nome, localizada no Bairro Jardim Paraíso e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-09-29",
+   "published": "2025-10-01",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1986",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03365": {
+   "label": "Lei nº 3.365, de 9 de setembro de 2025",
+   "title": "\"Altera o art. 1º, da Lei Municipal nº 2.562 de 19 de janeiro de 2017, e dá outras providências.\".",
+   "kind": "law",
+   "enacted": "2025-09-09",
+   "published": "2025-09-11",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1926",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03362": {
+   "label": "Lei nº 3.362, de 1 de setembro de 2025",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-09-01",
+   "published": "2025-09-02",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1923",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03361": {
+   "label": "Lei nº 3.361, de 22 de agosto de 2025",
+   "title": "\"Institui o Dia Municipal em Homenagem ao Padre Geraldo José dos Santos, a ser celebrado anualmente no dia 25 de junho, no município de Cáceres, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2025-08-22",
+   "published": "2025-08-27",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1899",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-03393",
+   "short": "Lei 3393/2025",
+   "title": "Lei nº 3.393, de 31 de dezembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2182",
+   "first_law": "lei-2025-03393",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2182/lei_no_3.393_de_31_de_dezembro_de_2025.pdf",
+     "sha256": "a11fe8077f6562fa76f4a77baaa9ff1cf9ae70e4529fe8b8663b7e677480e44e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.393, DE 31 DE DEZEMBRO DE 2025 LEI Nº 3.393, DE 31 DE DEZEMBRO DE 2025 \"Dispõe sobre o Plano Plurianual do Município de Cáceres-MT para Quadriênio 2026 a 2029, e dá outras providênci-as.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovará e eu sancionarei a se-guinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta lei institui o Plano Plurianual do Município de Cáce-res-MT, para o Quadriênio 2026 a 2029, em cumprimento ao que dispõe o inciso V, do art. 6º da Lei Orgânica Municipal, combina-do com o disposto no § 1º, do art. 165 da Constituição Federal/88, e, no que couber, na Lei Federal nº 4.320/64, de 17 de março de 1.964, na forma dos seguintes anexos:\nI - Fontes de Financiamento dos Programas Governamentais;\nII - Descrição dos Programas Governamentais/Metas/Custos;\nIII - Unidades Executoras e Ações voltadas ao Desenvolvimento do Programa Governamental e,\nIV - Estrutura de Órgãos, Unidades Orçamentárias e Executoras.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O PPA-Quadriênio-2026-2029, é o instrumento governa-mental que define as diretrizes, objetivos e as metas da admi-nistração pública municipal para as despesas de capital, outras delas decorrentes e para as relativas aos programas de duração continuada, com o propósito de viabilizar a implementação e ges-tão das políticas públicas através das Leis Orçamentárias Anuais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para fins desta Lei, considera-se:\nI - Programa: conjunto de políticas públicas financiadas por ações orçamentárias e não orçamentárias;\nII - Unidade Responsável: órgão ou entidade da administração pú-blica federal direta ou indireta, responsável pela gestão de pro-grama finalístico;\nIII - Estratégia: declaração ou conjunto de declarações que ori-entam os programas abrangidos no PPA 2026 a 2029, com funda-mento nas demandas da população;\nIV - Objetivo: declaração de resultado a ser alcançado que ex-pressa, em seu conteúdo, o que deve ser feito para a transforma-ção de determinada realidade;\nV - Indicador: instrumento gerencial que permite a mensuração de desempenho de programa em relação à meta declarada;\nVI - Meta: declaração de resultado a ser alcançado, de natureza quantitativa ou qualitativa, que contribui para o alcance do obje-tivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As ações governamentais consolidadas por programas, para o período de abrangência deste Plano Plurianual, são aque-las constantes do Anexo III desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As prioridades da Administração Pública Municipal, em ca-da exercício, serão expressas nas Leis de Diretrizes Orçamentári-as e extraídas dos Anexos desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os valores financeiros constantes desta Lei são referen-ciais e deverão ser revistos a cada exercício com a finalidade de compatibilização entre as peças orçamentárias, obedecidos os parâmetros fixados pela Lei de Diretrizes Orçamentárias, em con-formidade com a previsão anual de receitas respeitada a legisla-ção tributária vigente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A exclusão ou alteração de programas constantes desta Lei, bem como a inclusão de novos programas, serão propostas pelo Poder Executivo, através de Projeto de Lei de Revisão do Pla-no ou Projeto de Lei específica.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A inclusão, exclusão, alteração ou revisão das ações neste Plano Plurianual se formalizará através da Lei Orçamentária Anual ou de seus créditos adicionais, apropriando-se ao respectivo pro-grama as modificações consequentes.\n§ 1º Fica o Poder Executivo autorizado a alterar, incluir, excluir ou adequar as metas das ações para compatibilizá-las às modifica-ções efetivas nas Leis Orçamentárias Anuais, desde que contribu-am para o aperfeiçoamento de seus objetivos.\n§ 2º Fica o Poder Executivo autorizado a alterar, incluir ou excluir produtos e respectivas metas das ações do Plano Plurianual, des-de que estas modificações contribuam para a realização do obje-tivo do Programa.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A Lei de Diretrizes Orçamentárias definirá anualmente e para cada exercício a forma de avaliação dos resultados dos pro-gramas de governo, conforme disposto na alínea \"e\", inciso I do art. 4º da Lei Complementar nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0009-a": {
+       "label": "Art. 9º-A",
+       "kind": "article",
+       "text": "Art. 9º-A. Fica incluído no Anexo de Programas e Ações do Plano Plurianual para o período do Quadriênio 2026-2029, o seguinte programa finalístico da Câmara Municipal de Cáceres: PROGRA-MA: Assistência à Saúde Suplementar do Poder Legislativo Muni-cipal.\nOBJETIVO: Implementar e gerir o auxílio-saúde destinado aos Ve-readores e Servidores ativos da Câmara Municipal de Cáceres, vi-sando a valorização profissional e a preservação da saúde física e mental dos agentes públicos.\nPÚBLICO-ALVO: Vereadores e Servidores Públicos do Poder Le-gislativo.\n"
+      },
+      "art-0009-b": {
+       "label": "Art. 9º-B",
+       "kind": "article",
+       "text": "Art. 9º-B. As despesas decorrentes da execução deste programa correrão por conta de dotações orçamentárias próprias, a serem fixadas nas Leis Orçamentárias Anuais (LOA), observada a dispo-nibilidade financeira e os limites da Lei de Responsabilidade Fiscal (LRF).\"\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação, revo-gadas as disposições em contrário.\nCáceres/MT, 31 de dezembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.393, de 31 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03386",
+   "short": "Lei 3386/2025",
+   "title": "Lei nº 3.386, de 16 de dezembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2175",
+   "first_law": "lei-2025-03386",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-18",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2175/lei_no_3.386_de_16_de_dezembro_de_2025.pdf",
+     "sha256": "a069fbe5e1fc4a7549c1e5ede5497cac41f9df846b364ab75b19b12537585ff2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.386, DE 16 DE DEZEMBRO DE 2025 \"Dispõe sobre a alteração da Lei Municipal nº 2.562, de 19 de janeiro de 2017, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revogado o § 1º do art. 1º, da Lei Municipal nº 2.562, de 19 de janeiro de 2017.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A concessão de diárias aos Vereadores para cobertura de despesas com hospedagem, alimentação e locomoção em via-gens fora do Estado de Mato Grosso, observará o disposto na Re-solução nº 02, de 27 de março de 2017, e suas alterações poste-riores, ou em norma que vier a substitui-la.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3 º",
+       "kind": "article",
+       "text": "Art. 3 º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 16 de dezembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.386, de 16 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03385",
+   "short": "Lei 3385/2025",
+   "title": "Lei nº 3.385, de 15 de dezembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2174",
+   "first_law": "lei-2025-03385",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-16",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2174/lei_no_3.385_de_15_de_dezembro_de_2025.pdf",
+     "sha256": "61c1795f2751f3fed845671e32e50ae56a0fe2202bcba6a4d359df23a1783dd6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.385, DE 15 DE DEZEMBRO DE 2025 \"Dispõe sobre alteração de dispositivo da lei nº 3.332/ 2024, que Estima a Receita e Fixa a Despesa do Município de Cáceres para o Exercício Financeiro de 2025 e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O inciso I do art. 9º da Lei nº 3.332, de 23 de dezembro de 2024, Lei Orçamentária Anual, passa a vigorar com a seguinte redação:\n\"Art.\n9º...................................................................................\n...........................\nI- até o limite de 12% (doze por cento) das despesas fixadas, con-forme Incisos I e II do § 1º do Art. 43 da Lei Federal nº 4.320/64, combinado como o Inciso I do Art. 21 da Lei de Diretrizes Orça-mentárias, mediante a utilização de recursos disponíveis proveni-entes do: (...)\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, re-vogadas as disposições em contrário.\nCáceres/MT, em 15 de dezembro de 2025.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres LEI Nº 3.384, DE 15 DE DEZEMBRO DE 2025 \"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde, e dá outras providências\".\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art.\n74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 1.889.928,00 (um milhão oitocentos e oitenta e nove mil novecentos e vinte oito reais), conforme as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Funcão:\n10 - Saúde Subfunção:\n301 - Atenção Básica Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.152 - EXECUÇÃO DE SERVIÇOS PÚBLICOS DELEGADA AO CONSÓRCIO INTERMUNICIPAL DE SAÚDE Natureza da Despesa Fonte de Recursos Valor R$ 3.3.72. Execução Orçamentária Dele-gada a Consórcios Públicos (3.1.600) Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Manutenção das Ações e Serviços Públicos de Saúde 1.233.160,00 3.3.72. Execução Orçamentária Dele-gada a Consórcios Públicos (3.1.621) Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual 656.768,00\nArt. 2° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos pelo EXCESSO DE ARRECADAÇÃO, con-forme disposto no inciso II, § 1º do art. 43 da Lei Federal nº 4.320/1964.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Crédito Adicional Especial passa a integrar a Lei nº 3.332, de 23 de dezembro de 2024-LOA/2025, Lei nº 3.331, de 23 de dezembro de 2024-LDO/2025 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPaço da Prefeitura Municipal de Cáceres - MT, 15 de dezembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.385, de 15 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03382",
+   "short": "Lei 3382/2025",
+   "title": "Lei nº 3.382, de 15 de dezembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2066",
+   "first_law": "lei-2025-03382",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-15",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2066/lei_no_3.382_de_15_de_dezembro_de_2025.pdf",
+     "sha256": "38d297d7c5ee2aad143d70cf5d1a1a9cc2fb20d03d535b55740cd5a6e8283582",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.382, DE 15 DE DEZEMBRO DE 2025 \"Dispõe sobre a criação de verba indenizatória para de-sempenho de atividade delegada, nos termos que espe-cifica, a ser paga aos Bombeiros Militares que exercerem atividade municipal delegada pelo Estado de Mato Grosso por meio de termo de cooperação celebrado com o Municí-pio de Cáceres e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada verba indenizatória para desempenho de ativi-dade delegada a ser mensalmente paga aos integrantes do Corpo de Bombeiros Militar que, de forma voluntária, exercerem ativida-des de interesse do Município de Cáceres/MT, nos moldes do Ter-mo de Cooperação ou outro instrumento congênere a ser celebra-do com o Estado de Mato Grosso, por meio da Secretaria Estadual de Segurança Pública.\n§1º A verba indenizatória tem como objetivo reembolsar despe-sas dos agentes para o desempenho do trabalho, tais como ali-mentação, deslocamento, manutenção do fardamento e demais gastos necessários.\n§2º O pagamento da verba indenizatória ocorrerá na forma e va-lores abaixo descritos:\nI. Aos Oficiais Bombeiros Militares: 0,75% da maior remuneração do posto de Segundo Tenente por hora trabalhada, limitado a 8h/ dia e 40h/semanais;\nII. Aos Subtenentes e Sargentos Bombeiros Militares: 0,75% da maior remuneração da graduação de Terceiro Sargento por hora trabalhada, limitado a 8h/dia e 40h/semanais;\nIII. Aos Cabos e Soldados Bombeiros Militares: 0,75% da maior re-muneração da graduação de Soldado por hora trabalhada, limita-do a 8h/dia e 40h/semanais.\n§3º A verba indenizatória deverá ser paga diretamente ao Bom-beiro Militar, em conta corrente individual previamente cadastra-da.\n§4º Para pagamento da indenização, o agente encaminhará pla-nilha mensal com o número das horas despendidas ao Secretário Municipal de Administração.\n§5º Ficará a cargo do Comandante da Companhia Independente do Corpo de Bombeiros Militar a organização, distribuição e con-trole das horas trabalhadas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A operacionalização e a organização da presente Lei se-rão gerenciadas pelo Município de Cáceres, através da Secretaria Municipal de Administração.\n§1º A planilha mensal deverá ser enviada ao Secretário Municipal de Administração até o segundo dia útil do mês subsequente, pa-ra pagamento até o último dia do mês.\n§2º Se necessário, poderá o Município de Cáceres/MT criar comis-são para controle e fiscalização da atividade delegada, com par-ticipação de membro do Corpo de Bombeiros Militar e da Câmara Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º As despesas decorrentes desta Lei correrão por conta de dotação orçamentária própria do exercício de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica modificado o Plano Plurianual (PPA - 2022/2025) con-forme descrito no art. 1º desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam alteradas as Diretrizes Orçamentárias - LDO de 2025 conforme descrito no art. 1º desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Se necessário, decreto regulamentador poderá ser edita-do pelo Poder Executivo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Revogam-se as disposições em contrário.\nCáceres/MT, 15 de dezembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.382, de 15 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00247",
+   "short": "LC 247/2025",
+   "title": "Lei Complementar nº 247, de 9 de dezembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2184",
+   "first_law": "lc-2025-00247",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-10",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2184/lei_complementar_n_247_de_09_de_dezembro_de_2025..pdf",
+     "sha256": "83447cfb418592ad260152cd00dd71fab9630b54d3a421c4e5510aa2f389d3f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 247, DE 09 DE DEZEMBRO DE 2025.\n.\n\"Reajusta o piso salarial municipal dos profissionais da área da saúde - técnicos, auxiliares de enfermagem, do Municí-pio de Cáceres/MT, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art.\n74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reajustado em 2% (dois por cento) o piso salarial dos profissionais técnicos e auxiliares de enfermagem, do Município de Cáceres/MT, a título de aplicação do Piso Salarial Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nCáceres/MT, em 09 de dezembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 247, de 9 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03378",
+   "short": "Lei 3378/2025",
+   "title": "Lei nº 3.378, de 14 de novembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2017",
+   "first_law": "lei-2025-03378",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-18",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2017/lei_n_3.378_de_14_de_novembro_de_2025..pdf",
+     "sha256": "29a17f87b98d3877a86019f0dd3bf5beb47cbdef653540ac26ff6f38cef949fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.378, DE 14 DE NOVEMBRO DE 2025.\n\"Dispõe sobre a criação do Programa de Saúde Integral para Jovens e Idosos do município de Cáceres-MT e dá ou-tras providências\" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Saúde Integral para Jovens e Idosos, com o objetivo de promover a saúde preventiva e integral da população idosa e adulta, por meio de atividades físicas regu-lares, acompanhamento médico e nutricional, e monitoramento contínuo de indicadores de saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa será implementado em unidades de saúde municipais, com foco na prevenção de doenças crônicas e na re-dução de complicações graves, como Acidente Vascular Cerebral (AVC), infarto e cetoacidose diabética.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos do programa:\nI. Promover a saúde e a qualidade de vida dos idosos e adultos atendidos nas unidades de saúde;\nII. Reduzir os níveis de glicemia, colesterol e triglicerídeos da po-pulação atendida;\nIII. Diminuir a incidência de complicações graves, como AVCs, in-fartos e cetoacidose diabética;\nIV. Reduzir as internações hospitalares relacionadas a doenças crônicas;\nV. Promover a educação em saúde e a adoção de hábitos saudá-veis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O programa será desenvolvido com base nas seguintes diretrizes:\nI. Avaliação inicial dos pacientes para identificação de condições de saúde e riscos;\nII. Realização de atividades físicas supervisionadas por profissio-nais capacitados;\nIII. Palestras educativas sobre saúde e nutrição, com foco na pre-venção de doenças crônicas;\nIV. Acompanhamento médico periódico, com reavaliações trimes-trais;\nV. Parcerias com instituições de ensino, laboratórios e comercian-tes locais para apoio técnico e logístico.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O programa contará com os seguintes recursos:\nI. Espaço físico adequado para a realização de atividades físicas e palestras;\nII. Equipamentos necessários para a prática de exercícios físicos;\nIII. Materiais audiovisuais para suporte às palestras educativas;\nIV. Parcerias com laboratórios para a realização de exames perió-dicos;\nV. Incentivo à doação de alimentos saudáveis por comerciantes locais.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O cronograma de execução do programa será de 12 me-ses, com:\nI. Atividades físicas realizadas semanalmente;\nII. Palestras educativas realizadas mensalmente;\nIII. Acompanhamento médico e reavaliação dos resultados a cada três meses.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo poderá regulamentar esta Lei, estabe-lecendo os critérios para a seleção dos beneficiários e a alocação dos recursos neces-sários, quando houver dotação orçamentária disponível no orça-mento do município.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 14 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.378, de 14 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03377",
+   "short": "Lei 3377/2025",
+   "title": "Lei nº 3.377, de 10 de novembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2016",
+   "first_law": "lei-2025-03377",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-11",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2016/lei_n_3.377_de_10_de_novembro_de_2025..pdf",
+     "sha256": "1fa3aad7400089d0143a57530c1efd3040631b1194c6ea691b956ab7d3c9e8e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.377, DE 10 DE NOVEMBRO DE 2025.\n\"Dispõe sobre: obrigatoriedade da implantação de faixas elevadas para travessia de pedestres (lombofaixas) em frente a todas as escolas públicas municipais, estaduais e particulares no âmbito do Município de Cáceres, e dá ou-tras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo Municipal, por meio do órgão de trânsi-to competente, implementará a instalação de faixas elevadas pa-ra travessia de pedestres (lombo faixas) em frente às escolas pú-blicas municipais, estaduais e particulares situadas no território do Município de Cáceres, onde tecnicamente viável e legalmente permitido.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A implantação das lombo faixas de que trata esta Lei ob-servará rigorosamente as normas técnicas, os critérios e as ve-dações estabelecidos pelo Conselho Nacional de Trânsito (CON-TRAN), especialmente a Resolução nº 738/2018 ou outra que a suceder, e dependerá de estudo técnico prévio e autorização ex-pressa do órgão ou entidade executivos de trânsito com circuns-crição sobre a via para cada localidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, podendo o Poder Executivo firmar convênios e parcerias com órgãos estaduais e fe-derais, bem como com a iniciativa privada, para garantir sua efe-tividade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A implantação das lombo faixas deverá priorizar, confor-me avaliação técnica do órgão de trânsito competente, as unida-des escolares localizadas em vias de maior fluxo de veículos, mai-or índice de acidentes ou atropelamentos. e maior vulnerabilida-de para a travessia de crianças e adolescentes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 10 de novembro de 2025 ANTÔNIA ELIENE LIBERATO DIAS PREFEITA MUNICIPAL Terça-feira, 11 de Novembro de 2025 • Jornal Oficial Eletrônico dos Municípios do Estado de Mato Grosso • ANO XX | N° m. Fica a contratada obrigada a realizar os exames ocupacionais sempre que solicitado pela Prefeitura Municipal de Cáceres.\nDAS SANÇÕES ADMINISTRATIVAS Cláusula 10ª Em caso de não cumprimento total ou parcial das obrigações contratuais, ou se a avaliação de desempenho evidenciar que as funções para as quais o profissional foi contratado não estão sendo adequadamente executadas, será aplicada a sanção con-forme prevista no ordenamento jurídico, inclusive a rescisão unilateral do contrato.\nCláusula 11ª Este contrato, estabelecido por prazo determinado, está sujeito ao regime do Instituto Nacional do Seguro Social (INSS), conforme legislação vigente. A Contratada deverá cumprir com suas obrigações contributivas obrigatórias perante o INSS, garantindo assim o acesso aos benefícios previstos no regime geral de previdência social.\nDA RESCISÃO Cláusula 12ª - Rescisão por Inexecução ou Avaliação Negativa Este contrato está sujeito à rescisão unilateral, seja por inexe-cução total ou parcial do seu objeto, seja por avaliação de desempenho desfavorável do profissional contratado.\nCláusula 13ª - Rescisão por Interesse da Administração Pública O contrato pode ser rescindido a qualquer momento, por in-teresse da administração pública, conforme disposto na Lei 1931/2005, que regulamenta a contratação temporária para atender necessidades de excepcional interesse público. Cláusula 14ª - Formalização e Assinaturas Para validade e eficácia, este Contrato por Prazo Determinado é formalizado em duas vias de igual teor, assinadas e rubricadas pelas partes contratantes e por duas testemunhas.\nCláusula 15ª - Foro Competente Fica estabelecido o Foro da Comarca de Cáceres para resolver quaisquer controvérsias decorrentes deste contrato.\nPrefeitura Municipal de Cáceres-MT, 11 de novembro de 2025.\nMARIA DONISIA DE CARVALHO LIMA FRANSERGIO ROJAS PIOVESAN CONTRATADO CONTRATANTE LEI N° 3.377, DE 10 DE NOVEMBRO DE 2025.\n\"Dispõe sobre: obrigatoriedade da implantação de faixas elevadas para travessia de pedestres (lombofaixas) em frente a todas as escolas públicas municipais, estaduais e particulares no âmbito do Município de Cáceres, e dá ou-tras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º O Poder Executivo Municipal, por meio do órgão de trânsi-to competente, implementará a instalação de faixas elevadas pa-ra travessia de pedestres (lombo faixas) em frente às escolas pú-blicas municipais, estaduais e particulares situadas no território do Município de Cáceres, onde tecnicamente viável e legalmente permitido.\nArt. 2º A implantação das lombo faixas de que trata esta Lei ob-servará rigorosamente as normas técnicas, os critérios e as ve-dações estabelecidos pelo Conselho Nacional de Trânsito (CON-TRAN), especialmente a Resolução nº 738/2018 ou outra que a suceder, e dependerá de estudo técnico prévio e autorização ex-pressa do órgão ou entidade executivos de trânsito com circuns-crição sobre a via para cada localidade.\nArt. 3º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, podendo o Poder Executivo firmar convênios e parcerias com órgãos estaduais e fe-derais, bem como com a iniciativa privada, para garantir sua efe-tividade.\nArt. 4º A implantação das lombo faixas deverá priorizar, confor-me avaliação técnica do órgão de trânsito competente, as unida-des escolares localizadas em vias de maior fluxo de veículos, mai-or índice de acidentes ou atropelamentos. e maior vulnerabilida-de para a travessia de crianças e adolescentes.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 10 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.377, de 10 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03376",
+   "short": "Lei 3376/2025",
+   "title": "Lei nº 3.376, de 10 de novembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2015",
+   "first_law": "lei-2025-03376",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-11",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2015/lei_n_3.376_de_10_de_novembro_de_2025..pdf",
+     "sha256": "212a754421426ebd287d086566f79d4fd68cc45cc1edee1da1461a6637074c17",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.376, DE 10 DE NOVEMBRO DE 2025.\n\"Institui o Dia Municipal do Pantanal, a ser comemorado anualmente em 12 de novembro, no Município de Cáceres, Estado de Mato Grosso.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia Municipal do Pantanal, a ser cele-brado anualmente em 12 de novembro, com o objetivo de reco-nhecer a importância ecológica, cultural e socioeconômica do bi-oma Pantanal para o município de Cáceres; promover a consci-entização e sensibilização ambiental e climática; incentivar ações de preservação e uso responsável dos recursos naturais; e valori-zar as comunidades tradicionais, ribeirinhas e indígenas que inte-gram e protegem este ecossistema único, em conexão com o Rio Paraguai e com iniciativas de justiça climática e responsabilidade socioambiental.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As comemorações deverão contar com a participação de escolas, universidades, organizações ambientais, comunida-des tradicionais e órgãos públicos, por meio de atividades educa-tivas, culturais e de conscientização sobre a importância da pre-servação do Pantanal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 10 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.376, de 10 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03375",
+   "short": "Lei 3375/2025",
+   "title": "Lei nº 3.375, de 10 de novembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2014",
+   "first_law": "lei-2025-03375",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-11",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2014/lei_n_3.375_de_10_de_novembro_de_2025..pdf",
+     "sha256": "bf2803fe7b002ad4cfb6b9aa6f07aad2adf6426ecdfe03330408eb819d7b7293",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.375, DE 10 DE NOVEMBRO DE 2025.\n\"Institui o Dia Municipal do Rio Paraguai, a ser comemora-do anualmente em 14 de novembro, no Município de Cáce-res, Estado de Mato Grosso.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Cáceres, o \"Dia Municipal do Rio Paraguai\", a ser comemorado anualmente em 14 de novembro, com o objetivo de reconhecer e valorizar a im-portância histórica, cultural, ecológica e socioeconômica do Rio Paraguai para o município e para toda a Bacia do Alto Pantanal, promovendo a conscientização e o engajamento da população na proteção dos recursos hídricos e na preservação socioambiental.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data tem como finalidade estimular ações de educação ambiental e climática, fortalecer políticas públicas voltadas à jus-tiça climática, incentivar práticas de responsabilidade socioambi-ental e assegurar a preservação dos ecossistemas aquáticos e ri-beirinhos, valorizando as comunidades tradicionais, ribeirinhas e indígenas que integram e protegem o Rio Paraguai.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O \"Dia Municipal do Rio Paraguai\" integrará o calendário oficial de eventos do município, podendo ser desenvolvido em ar-ticulação com instituições de ensino, organizações da sociedade civil, comitês de bacia hidrográfica, órgãos públicos ambientais, coletivos culturais e comunidades tradicionais, visando a promo-ção de atividades educativas, culturais, científicas e comunitárias voltadas à valorização do rio e de seus povos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo Poderá regulamentar esta Lei no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 10 de novembro de 2025 ANTÔNIA ELIENE LIBERATO DIAS PREFEITA MUNICIPAL LEI N° 3.376, DE 10 DE NOVEMBRO DE 2025.\n\"Institui o Dia Municipal do Pantanal, a ser comemorado anualmente em 12 de novembro, no Município de Cáceres, Estado de Mato Grosso.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º Fica instituído o Dia Municipal do Pantanal, a ser cele-brado anualmente em 12 de novembro, com o objetivo de reco-nhecer a importância ecológica, cultural e socioeconômica do bi-oma Pantanal para o município de Cáceres; promover a consci-entização e sensibilização ambiental e climática; incentivar ações de preservação e uso responsável dos recursos naturais; e valori-zar as comunidades tradicionais, ribeirinhas e indígenas que inte-gram e protegem este ecossistema único, em conexão com o Rio Paraguai e com iniciativas de justiça climática e responsabilidade socioambiental.\nArt. 2º As comemorações deverão contar com a participação de escolas, universidades, organizações ambientais, comunida-des tradicionais e órgãos públicos, por meio de atividades educa-tivas, culturais e de conscientização sobre a importância da pre-servação do Pantanal.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 10 de novembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.375, de 10 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03371",
+   "short": "Lei 3371/2025",
+   "title": "Lei nº 3.371, de 4 de novembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2010",
+   "first_law": "lei-2025-03371",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2010/lei_n_3.371_de_04_de_novembro_de_2025.pdf",
+     "sha256": "628e98bc290f1b9ff10a30dd3bdc3517840848b0a20eadbf22a36c244df6a273",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.371, DE 04 DE NOVEMBRO DE 2025 \"Altera o inciso III do artigo 3º da Lei Ordinária nº 1.572, de 09 de março de 2000, alterado anteriormente pela Lei 2.269 de 22 de fevereiro de 2011, que estabelece os níveis de intensidade de som e ruídos nos comércios.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1 º",
+       "kind": "article",
+       "text": "Art. 1 º O inciso III do artigo 3º da Lei Ordinária nº 1.572, de 09 de março de 2000, alterado pela Lei 2.269 de 22 de fevereiro de 2011, passa a vigorar com a seguinte redação:\n\"Art. 3 º............\nI- ......................\nII - ....................\nIII - Nos comércios:\na) 70 (setenta) decibéis no horário compreendido entre 07h00min e 19h00min, medidos na Curva \"A\";\nb) 65 (sessenta e cinco) decibéis no horário compreendido entre 19h00min e 00h00min, medidos na Curva \"A\";\nc) 55 (cinquenta e cinco) decibéis no horário compreendido entre 00h00min e 07h00min de segunda-feira a sábado, medidos na Curva \"A\";\nd) 55 (cinquenta e cinco) decibéis no horário compreendido entre 00h00min e 09h00min de domingos e feriados, medidos na Curva \"A\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entrará em vigor na data de sua publicação, re-vogando-se as disposições em contrário.\nCáceres/MT, 04 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.371, de 4 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03370",
+   "short": "Lei 3370/2025",
+   "title": "Lei nº 3.370, de 31 de outubro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/2009",
+   "first_law": "lei-2025-03370",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/2009/lei_n_3.370_de_31_de_outubro_de_2025..pdf",
+     "sha256": "7a280c2ca801b854f54ce41a50741e92e53a410d178b6c8ab6a032e11b88287f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.370, DE 31 DE OUTUBRO DE 2025.\n\"Autoriza a transferência do trecho que tem início en-troncamento com a Rodovia MT-343, no município de Cá-ceres, nas coordenadas geográficas inicial de Latitudes 15°48'14.10\"S e Longitude 57°27'14.06\"W, estendendo-se até o ponto final de coordenadas de Latitudes 15°27'43.14\"S e Longitude 57°33'26.62\"W, perfazendo um total de 52,84 quilômetros.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica autorizado a transferência do trecho que tem início no entroncamento com a Rodovia MT-343, no município de Cáce-res, nas coordenadas geográficas inicial de Latitude 15°48'14.10\" S e Longitude 57°27'14.06\"W, estendendo-se até o ponto final de coordenadas de Latitudes 15°27'43.14\"S e Longitude 57°33'26.62\"W, perfazendo um total de 52,84 quilômetros, ao Es-tado de Mato Grosso.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O trecho da estrada de que trata o art.1°, tem início no entroncamento com a Rodovia MT-343, no município de Cáceres, nas coordenadas geográficas inicial de Latitude 15°48'14.10\"S e Longitude 57°27'14.06\"W, estendendo-se até o ponto final de coordenadas de Latitude 15°27'43.14\"S e Longitude 57°33'26.62\"W, perfazendo um total de 52,84 quilômetros no município de Cáceres, permitindo o acesso de interligação das re-giões Oeste e Médio Norte do Estado Mato Grosso.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. - Fica liberado a faixa de domínio de 40m (quarenta me-tros), sendo 20m (vinte metros) de cada lado a partir do eixo da pista rolante.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A recuperação, manutenção da estrada e obras de arte especiais de que trata esta lei serão de responsabilidade do Go-verno do Estado de Mato Grosso, que estabelecerá o cronograma de execução das obras de acordo com critérios próprios.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Fica o trecho de estrada vicinal, cujos limites e coorde-nadas estão descritos nesta Lei, desafetado de sua finalidade de uso comum do povo, passando a constituir bem dominical do Mu-nicípio de Cáceres, tornando-se patrimônio disponível para a alie-nação autorizada por esta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Esta Lei entra em vigor na data de sua publicação, revo-gadas as disposições em contrário.\nCáceres/MT, em 31 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.370, de 31 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03367",
+   "short": "Lei 3367/2025",
+   "title": "Lei nº 3.367, de 29 de setembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1986",
+   "first_law": "lei-2025-03367",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-01",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1986/lei_n_3.367_de_29_de_setembro_de_2025..pdf",
+     "sha256": "4c2554f8cd0c5b4d92a2e20fb738f7a9effe218b36e6d85f578e82e39ca94f2c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.367, DE 29 DE SETEMBRO DE 2025.\n\"Denomina como 'Antônio Brandão' a Rua sem nome, lo-calizada no Bairro Jardim Paraíso e dá outras providênci-as.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, IV, da Lei Orgânica Municipal, faz saber que a Câma-ra Municipal de Cáceres-MT, aprovará e eu sancionarei a seguin-te Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"rua Antônio Brandão\", o Logradouro hoje sem denominação, localizado no bairro Jardim Paraíso, ao lado da borracharia 2 irmãos, neste Município de Cáceres-MT.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entrará em vigor na data de sua publicação, re-vogadas as disposições em contrário.\nPrefeitura Municipal de Cáceres-MT, 29 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.367, de 29 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03365",
+   "short": "Lei 3365/2025",
+   "title": "Lei nº 3.365, de 9 de setembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1926",
+   "first_law": "lei-2025-03365",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-11",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1926/lei_n_3.365_de_09_de_setembro_de_2025..pdf",
+     "sha256": "146eee49588ca610d370d35c1840433278342fe37eabc5302cad634a19dbab57",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.365, DE 09 DE SETEMBRO DE 2025.\nLEI N° 3.365, DE 09 DE SETEMBRO DE 2025.\n\"Altera o art. 1º, da Lei Municipal nº 2.562 de 19 de janeiro de 2017, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O caput do art. 1º da Lei Municipal nº 2.562, de 19 de ja-neiro de 2017, alterado pelas Leis Municipais nº 3.007, de 03 de dezembro de 2021, 3.132, de 23 de janeiro de 2023 e 3.339, de 01 de abril de 2025, passa a ter a seguinte redação:\n\"Art. 1º Fica instituída a verba de natureza indenizatória, nos ter-mos do § 11 do artigo 37 da Constituição Federal, em razão das despesas decorrentes das atividades parlamentares externas de vereador, no valor de R$ 6.502,86 (seis mil, quinhentos e dois reais e oitenta e seis centavos), que terá um acréscimo de 50% (cinquenta por cento) da verba indenizatória do Vereador que for eleito como Presidente da Câmara Municipal de Cáceres, deposi-tados na conta corrente do Edil titular.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da presente Lei ocorrerão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se as disposições em contrário.\nCáceres/MT, em 09 de setembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.365, de 9 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03362",
+   "short": "Lei 3362/2025",
+   "title": "Lei nº 3.362, de 1 de setembro de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1923",
+   "first_law": "lei-2025-03362",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-02",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1923/lei_n_3.362_de_01_de_setembro_de_2025..pdf",
+     "sha256": "b683f83de76599a8cbed3469232a18b0441209af94381cef0c2321c317b30d33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.362, DE 01 DE SETEMBRO DE 2025.\nLEI N° 3.362, DE 01 DE SETEMBRO DE 2025.\n\"Dispõe sobre autorização para abertura de Crédito Adici-onal Especial em favor da Secretaria Municipal de Saúde e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Es-pecial no valor de R$ 1.000.000,00 (um milhão de reais), confor-me as funcionais-programáticas a seguir discriminadas:\nÓrgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n01 - SECRETARIA MUNICIPAL DE SAÚDE Funcão:\n10 - Saúde Subfunção:\n301 - Atenção Básica Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.042 - CONTRIBUIÇÃO AO CONSÓRCIO INTER-MUNICIPAL DE SAÚDE Natureza da Despesa Fonte de Recur-sos Valor R$ 3.3.71 Transferências a Consórcios Públicos (1.600) Transfe-rências Fundo a Fundo de Recur-sos do SUS prove-nientes do Gover-no Federal - Bloco de Manutenção das Ações e Ser-viços Públicos de Saúde 1.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos necessários à abertura do crédito de que tra-ta o art. 1o serão cobertos com a pelas anulações de dotações, conforme disposto no inciso III, § 1º do art. 43 da Lei Federal nº 4.320/1964.\nÓrgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Funcão:\n10 - Saúde Subfunção:\n301 - Atenção Básica Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.023 - MAN E ENC C/AS ATIV DAS UNIDADES BÁ-SICAS DE SAÚDE-UBS Natureza da Despesa Fonte de Recur-sos Valor R$ 3.1.90. Aplicações Diretas (1.600) Transfe-rências Fundo a Fundo de Recur-sos do SUS prove-nientes do Gover-no Federal - Bloco de Manutenção das Ações e Ser-viços Públicos de Saúde 1.000.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Crédito Adicional Especial passa a integrar a Lei nº 3.332, de 23 de dezembro de 2024-LOA/2025, Lei nº 3.331, de 23 de dezembro de 2024-LDO/2025 e Lei nº 3.014, de 23 de dezem-bro de 2021-PPA-Quadriênio 2022-2025, e suas alterações.\n"
+      },
+      "art-0004": {
+       "label": "Art 4°",
+       "kind": "article",
+       "text": "Art 4° Esta Lei entrará em vigor na data de sua publicação, revo-gadas as disposições em contrário.\nCáceres/MT, em 01 de setembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.362, de 1 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03361",
+   "short": "Lei 3361/2025",
+   "title": "Lei nº 3.361, de 22 de agosto de 2025",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1899",
+   "first_law": "lei-2025-03361",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-27",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2025/1899/lei_n_3.361_de_22_de_agosto_de_2025.pdf",
+     "sha256": "a4504ca71647c75637c451263c7f41cde363f4f324ce635ba71375c820e313d8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.361, DE 22 DE AGOSTO DE 2025 \"Institui o Dia Municipal em Homenagem ao Padre Geraldo José dos Santos, a ser celebrado anualmente no dia 25 de junho, no município de Cáceres, e dá outras providênci-as.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das prerrogativas que lhe são estabelecidas pe-lo art. 74, inciso VII, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a pre-sente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica instituído, no Município de Cáceres, o Dia Municipal em Homenagem ao Padre Geraldo José dos Santos, a ser celebra-do anualmente no dia 25 de junho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data mencionada no artigo anterior passa a integrar o Calendário Oficial de Eventos do Município e será considerada fe-riado municipal facultativo, com o objetivo de homenagear e re-conhecer o legado religioso, social e cultural do Padre Geraldo Jo-sé dos Santos, que dedicou mais de 60 anos de sua vida sacerdo-tal à comunidade cacerense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º No âmbito das comemorações desta data, poderão ser realizados eventos de caráter religioso, social, cultural e educa-cional, tais como missas, palestras, homenagens, atividades es-colares, encontros comunitários e outras ações que ressaltem a importância da atuação do Padre Geraldo José dos Santos para o município de Cáceres.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo Municipal poderá firmar parcerias com entidades religiosas, instituições de ensino, movimentos sociais e culturais para a realização de atividades alusivas à data.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 22 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.361, de 22 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
