@@ -22,7 +22,7 @@
    "url": "https://sapl.caceres.mt.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "29 acts in this part."
+   "notes": "26 acts in this part."
   }
  ],
  "laws": {
@@ -147,28 +147,6 @@
    "restores": null,
    "note": null
   },
-  "lei-2024-03258": {
-   "label": "Lei nº 3.258, de 3 de janeiro de 2024",
-   "title": "\"Altera o nome da Rua Almirante Barroso para Rua Lazaro Rocha e dá outras providências.\"",
-   "kind": "law",
-   "enacted": "2024-01-03",
-   "published": "2024-01-09",
-   "url": "https://sapl.caceres.mt.leg.br/norma/1059",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2024-03257": {
-   "label": "Lei nº 3.257, de 3 de janeiro de 2024",
-   "title": "\"Altera a Lei Municipal nº 2.431, de 12 de maio de 2014, art. 1º, item 90, para denominar a Rua Santa Adelaide, localizada no Bairro Santa Isabel, nesta cidade de Cáceres/MT, passando a denominar-se como \"RUA NOSSA SENHORA DO CARMO\" e dá outras providências.\"",
-   "kind": "law",
-   "enacted": "2024-01-03",
-   "published": "2024-01-09",
-   "url": "https://sapl.caceres.mt.leg.br/norma/1058",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
   "lc-2024-00219": {
    "label": "Lei Complementar nº 219, de 3 de janeiro de 2024",
    "title": "\"Dispõe sobre a criação da Coordenação de Nutrição e Alimentação Escolar, no âmbito da Secretaria Municipal de Educação, alterando o art. 31 da Lei Complementar nº 115, de 24 de julho de 2017 e dá outras providências.\"",
@@ -231,17 +209,6 @@
    "enacted": "2023-12-19",
    "published": "2023-12-22",
    "url": "https://sapl.caceres.mt.leg.br/norma/1035",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2023-03246": {
-   "label": "Lei nº 3.246, de 18 de dezembro de 2023",
-   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor do Gabinete da Prefeita, Secretaria Municipal Especial de Assuntos Estratégicos e Secretarias Municipais de Administração, Finanças e Infraestrutura e Logística, e dá outras providências.\"",
-   "kind": "law",
-   "enacted": "2023-12-18",
-   "published": "2023-12-19",
-   "url": "https://sapl.caceres.mt.leg.br/norma/1005",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -876,77 +843,6 @@
    ]
   },
   {
-   "slug": "lei-2024-03258",
-   "short": "Lei 3258/2024",
-   "title": "Lei nº 3.258, de 3 de janeiro de 2024",
-   "url": "https://sapl.caceres.mt.leg.br/norma/1059",
-   "first_law": "lei-2024-03258",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2024-01-09",
-     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1059/lei_no_3.258_de_03_de_janeiro_de_2024.pdf",
-     "sha256": "ef0f0d205a7146678b8c1462b056856f70c9b36ae66e373656cf77c5d67c934b",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 3.258, DE 03 DE JANEIRO DE 2024 \"Altera o nome da Rua Almirante Barroso para Rua Lazaro Rocha e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presen-te Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Fica Alterado o nome da Rua Almirante Barroso, que passará a ser chamada de Rua Lazaro Rocha.\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º Revogadas as disposições em contrário.\nCáceres-MT, 03 de janeiro de 2024.\nANTÔNIA ELIENE LIBERADO DIAS Prefeita Municipal de Cáceres SECRETARIA DE ADMINISTRAÇÃO DO MUNICÍPIO DE CÁCERES PORTARIA Nº 017 DE 05 DE JANEIRO DE 2024 O SECRETÁRIO MUNICIPAL DE EDUCAÇÃO, no uso das atribuições que lhe confere a Lei nº. 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº. 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013, e:\nCONSIDERANDO o art. 67 de Lei 8.666, de 21 de junho de 1993, onde determina que a execução dos Contratos seja acompanhada e fiscalizada por um representante da Administração Pública;\nCONSIDERANDO o que consta no Processo submetido ao Memorando sob nº 46.722 de 15 de dezembro de 2023;\nRESOLVE:\nArt.1º Designar as servidoras, ora indicadas, lotadas no Secretaria de Educação, como responsáveis pela fiscalização e controle do contra-to relacionado abaixo:\nTitular: Luciana de Souza Gattass Crepaldi Suplente: Noelma Aparecida Gonçalves Nº Contratado Objeto Data da Assinatura Vigência do contra-to 006/ PGM BEL MICRO TECNOLOGIA S/A Constitui o objeto do presente a aquisição equipamento de infor-mática do tipo sistema de proje-ção, para atender a demanda da Secretaria Municipal de Edu-cação, conforme condições, es-pecificações técnicas e quantita-tivas estabelecidas neste Instru-mento Contratual e no Termo de Referência.\n05/01/24 12 me-ses\n§ 1º As senhoras acima designadas deverão acompanhar e fiscalizar a execução do Contrato, bem como, registrar detalhadamente por escrito to-das as ocorrências, encaminhá-las à Secretaria Municipal de Educação e determinar o que for necessário para a regularização.\n§ 2º Os casos em que exceder a competência das servidoras responsáveis pela fiscalização, deverão ser repassados ao Gestor da Pasta, para a ado-ção das providências necessárias.\nArt.2º Esta Portaria entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 05 de janeiro de 2024.\nFRANSERGIO ROJAS PIOVESAN Secretário Municipal de Educação PROCURADORIA GERAL DO MUNICIPIO LEI Nº 3.257, DE 03 DE JANEIRO DE 2024 \"Altera a Lei Municipal nº 2.431, de 12 de maio de 2014, art. 1º, item 90, para denominar a Rua Santa Adelaide, localizada no Bairro Santa Isabel, nesta cidade de Cáceres/MT, passando a denominar-se como \"RUA NOSSA SENHORA DO CARMO\" e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\nArt. 1º O art. 1º, item 90, da Lei Municipal nº 2.431, de 12 de maio de 2014, passa a vigorar com a seguinte redação:\n\"Art. 1º (...) (...) Item Nome anterior Nome atual Referência da localização BAIRRO SANTA ISABEL Rua Santa Adelaide Rua Nossa Senhora do Carmo Entre a Av. Talhamares e Av. Getúlio Vargas\nArt. 2° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres-MT, 03 de janeiro de 2024.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.258, de 3 de janeiro de 2024; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2024-03257",
-   "short": "Lei 3257/2024",
-   "title": "Lei nº 3.257, de 3 de janeiro de 2024",
-   "url": "https://sapl.caceres.mt.leg.br/norma/1058",
-   "first_law": "lei-2024-03257",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2024-01-09",
-     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1058/lei_no_3.257_de_03_de_janeiro_de_2024.pdf",
-     "sha256": "50e5ec2c9dc0b3e7866875c108f3d20acb3628e5aaa3adf743a5fd65bd5d3ff8",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 3.257, DE 03 DE JANEIRO DE 2024 \"Altera a Lei Municipal nº 2.431, de 12 de maio de 2014, art. 1º, item 90, para denominar a Rua Santa Adelaide, localizada no Bairro Santa Isabel, nesta cidade de Cáceres/MT, passando a denominar-se como \"RUA NOSSA SENHORA DO CARMO\" e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º O art. 1º, item 90, da Lei Municipal nº 2.431, de 12 de maio de 2014, passa a vigorar com a seguinte redação:\n\"Art. 1º (...) (...) Item Nome anterior Nome atual Referência da localização BAIRRO SANTA ISABEL Rua Santa Adelaide Rua Nossa Senhora do Carmo Entre a Av. Talhamares e Av. Getúlio Vargas\n"
-      },
-      "art-0002": {
-       "label": "Art. 2°",
-       "kind": "article",
-       "text": "Art. 2° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres-MT, 03 de janeiro de 2024.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.257, de 3 de janeiro de 2024; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
    "slug": "lc-2024-00219",
    "short": "LC 219/2024",
    "title": "Lei Complementar nº 219, de 3 de janeiro de 2024",
@@ -1331,49 +1227,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 215, de 19 de dezembro de 2023; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2023-03246",
-   "short": "Lei 3246/2023",
-   "title": "Lei nº 3.246, de 18 de dezembro de 2023",
-   "url": "https://sapl.caceres.mt.leg.br/norma/1005",
-   "first_law": "lei-2023-03246",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2023-12-19",
-     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2023/1005/lei_no_3.246_de_18_de_dezembro_de_2023.pdf",
-     "sha256": "ff4693b5fc5abec1824781a3b2cb55dc198df0061cec8e18a88ba0ba6aa9035a",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 3.246, DE 18 DE DEZEMBRO DE 2023 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor do Gabinete da Prefeita, Secretaria Municipal Especial de Assuntos Estratégicos e Secretarias Municipais de Administração, Finanças e Infraestrutura e Logística, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Fica autorizado a abertura de crédito adicional especial, no orça-mento vigente, no valor de R$ 1.000.000,00 (um milhão de reais).\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas pela inclusão de Programa, categoria econômica, grupo de natureza de despe-sa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n01 - GABINETE DO(A) PREFEITO(A) Unidade:\n01 - GABINETE DO(A) PREFEITO(A) Função:\n04 - Administração Subfunção:\n092 - Representação Judicial e Extrajudi-cial Programa:\n1002 - GOVERNANÇA PÚBLICA MUNI-CIPAL Proj/Atividade:\n2.005 - MAN E ENC C/AS ATIV DA PROCU-RADORIA GERAL DO MUNICÍPIO Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vanta-gens Fixas-Pessoal Civil (2.500) Recursos não Vincula-dos de Impostos.\n150.\n000,00 Órgão:\n01 - GABINETE DO(A) PREFEITO(A) Unidade:\n01 - GABINETE DO(A) PREFEITO(A) Função:\n04 - Administração Subfunção:\n122 - Administração Geral Programa:\n1002 - GOVERNANÇA PÚBLICA MUNICIPAL Proj/Atividade:\n2.007 - MAN E ENC C/AS ATIV DA OUVI-DORIA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vanta-gens Fixas-Pessoal Civil (2.500) Recursos não Vincu-lados de Impostos.\n70.\n000,00 Órgão:\n02 - SEC. MUNICIPAL ESPECIAL DE AS-SUNTOS ESTRATÉGICOS Unidade:\n01 - SEC. MUNICIPAL ESPECIAL DE AS-SUNTOS ESTRATÉGICOS Função:\n04 - Administração Subfunção:\n122 - Administração Geral Programa:\n1002 - GOVERNANÇA PÚBLICA MUNICI-PAL Proj/Atividade:\n2.012 - MAN E ENC C/AS ATIV DA SECRETARIA ESPECIAL DE ASSUNTOS ESTRATÉGICOS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vantagens Fixas-Pessoal Civil (2.500) Recursos não Vinculados de Impostos.\n100.\n000,00 Órgão:\n03 - SEC. MUNICIPAL DE ADMINIS-TRAÇÃO Unidade:\n01 - SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO Função:\n04 - Administração Subfunção:\n122 - Administração Geral Programa:\n1002 - GOVERNANÇA PÚBLICA MU-NICIPAL Proj/Atividade:\n2.018 - MAN E ENC C/AS ATIV DA SECRE-TARIA DE ADMINISTRAÇÃO Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vanta-gens Fixas-Pessoal Civil (2.500) Recursos não Vincula-dos de Impostos.\n300.\n000,00 Órgão:\n04 - SEC. MUNICIPAL DE FINAN-ÇAS Unidade:\n01 - SECRETARIA MUNICIPAL DE FINANÇAS Função:\n04 - Administração Subfunção:\n123 - Administração Financeira Programa:\n1002 - GOVERNANÇA PÚBLICA MUNICIPAL Proj/Atividade:\n2.019 - MAN E ENC C/AS ATIV DA SE-CRETARIA DE FINANÇAS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vanta-gens Fixas-Pessoal Civil (2.500) Recursos não Vincu-lados de Impostos.\n150.\n000,00 Órgão:\n07 - SEC. MUNICIPAL DE INFRAESTRU-TURA E LOGÍSTICA Unidade:\n01 - SECRETARIA MUNICIPAL DE IN-FRAESTRUTURA E LOGÍSTICA Função:\n04 - Administração Subfunção:\n122 - Administração Geral Programa:\n1005 - INFRAESTRUTURA E MOBILIDA-DE URBANA E RURAL Proj/Atividade:\n2.061 - MAN E ENC C/AS ATIV DA SECRETA-RIA DE INFRAESTURA E LOGÍSTICA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Van-tagens Fixas-Pessoal Civil (2.500) Recursos não Vincula-dos de Impostos.\n140.\n000,00 Órgão:\n07 - SEC. MUNICIPAL DE INFRAESTRUTU-RA E LOGÍSTICA Unidade:\n01 - SECRETARIA MUNICIPAL DE INFRA-ESTRUTURA E LOGÍSTICA Função:\n15 - Urbanismo Subfunção:\n452 - Serviços Urbanos Programa:\n1005 - INFRAESTRUTURA E MOBILIDADE URBANA E RURAL Proj/Atividade:\n2.062 - MAN E ENC C/OS SERVIÇOS E MELHO-RAMENTO DE INFRAESTRUTURAS URBANAS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vantagens Fixas-Pessoal Civil (2.500) Recursos não Vinculados de Impostos.\n90.\n000,00\n"
-      },
-      "art-0003": {
-       "label": "Art. 3°",
-       "kind": "article",
-       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n1o estão amparados pela anulação de dotação, conforme Inciso III, § 1º do\n"
-      },
-      "art-0043": {
-       "label": "Art. 43",
-       "kind": "article",
-       "text": "Art. 43 da Lei Federal nº 4.320/1964.\nÓrgão:\n07 - SEC. MUNICIPAL DE INFRAESTRUTURA E LO-GÍSTICA Unidade:\n01 - SECRETARIA MUNICIPAL DE INFRAESTRUTU-RA E LOGÍSTICA Função:\n15 - Urbanismo Subfunção:\n451 - Infraestrutura Urbana Programa:\n1005 - INFRAESTRUTURA E MOBILIDADE URBANA E RURAL Proj/Atividade:\n1.019 - CONST., AMPL., REF. E REVITALIZAÇÃO DE PRA-ÇAS E LOGRADOUROS PÚBLICOS Natureza da Despe-sa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (2.500) Recursos não Vinculados 1.000.000,00\nArt. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.121, de 21 de dezembro de 2022-LOA/2023, Lei nº 3.120, de 21 de dezembro de 2022-LDO/2023 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, em 18 de dezembro de 2023.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO DECRETO Nº 912 DE 15 DE DEZEMBRO DE 2023 A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso de suas atribuições legais que lhe confere o Artigo 74, Inciso VIII da Lei Orgânica Municipal, e:\nCONSIDERANDO a Lei nº 3120 de 21 de dezembro de 2022 que esta-beleceu diretrizes, metas e prioridades do orçamento do Município para 2023;\nCONSIDERANDO o que consta no Memorando nº. 46.845, de 15 de de-zembro de 2023, DECRETA:\nArt.1º. Fica alterada a discriminação dos elementos de despesa nos ter-mos do Anexo a este Decreto.\nArt.2º. A alteração introduzida pelo presente Decreto não implica em aber-tura de crédito adicional, suplementar, especial ou mesmo extraordinário, já que efetuada dentro das limitações do inc. II do art. 21 da Lei de Diretri-zes Orçamentárias (Lei nº 3120, de 21 de dezembro de 2022) e dentro dos valores aprovados para os poderes, órgãos e unidades contemplados.\nArt.3º. Este Decreto entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal De Cáceres, 15 de dezembro de 2023\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.246, de 18 de dezembro de 2023; dated by its publication date in SAPL."
     }
    ]
   },

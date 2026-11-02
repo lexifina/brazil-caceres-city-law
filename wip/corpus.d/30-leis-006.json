@@ -22,7 +22,7 @@
    "url": "https://sapl.caceres.mt.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "28 acts in this part."
+   "notes": "26 acts in this part."
   }
  ],
  "laws": {
@@ -55,17 +55,6 @@
    "enacted": "2023-11-22",
    "published": "2023-11-23",
    "url": "https://sapl.caceres.mt.leg.br/norma/945",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lc-2023-00210": {
-   "label": "Lei Complementar nº 210, de 22 de novembro de 2023",
-   "title": "\"Dispõe sobre a alteração das tabelas 2 e 3 do Anexo IV da Lei Complementar 199/2023 e dá outras providências.\"",
-   "kind": "law",
-   "enacted": "2023-11-22",
-   "published": "2023-11-22",
-   "url": "https://sapl.caceres.mt.leg.br/norma/942",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -301,17 +290,6 @@
    "restores": null,
    "note": null
   },
-  "lei-2023-03192": {
-   "label": "Lei nº 3.192, de 4 de julho de 2023",
-   "title": "\"Institui o Programa de Recuperação de Créditos do Município de Cáceres - Programa REFIS 2023, e dá outras providências.\"",
-   "kind": "law",
-   "enacted": "2023-07-04",
-   "published": "2023-07-05",
-   "url": "https://sapl.caceres.mt.leg.br/norma/743",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
   "lei-2023-03191": {
    "label": "Lei nº 3.191, de 3 de julho de 2023",
    "title": "\"Institui, em âmbito municipal, o 'Fevereiro Cinza', mês destinado à campanha de conscientização e cuidados relacionados ao Transtorno de Ansiedade Generalizada (TAG).\"",
@@ -462,54 +440,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.227, de 22 de novembro de 2023; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lc-2023-00210",
-   "short": "LC 210/2023",
-   "title": "Lei Complementar nº 210, de 22 de novembro de 2023",
-   "url": "https://sapl.caceres.mt.leg.br/norma/942",
-   "first_law": "lc-2023-00210",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2023-11-22",
-     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2023/942/lei_complementar_no_210_de_22_de_novembro_de_2023.pdf",
-     "sha256": "435532494e3e2f55cb0f9ec2540a5aec83cb6f1168e05321ccb7460e5c689f76",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI COMPLEMENTAR Nº 210, DE 22 DE NOVEMBRO DE 2023 \"Dispõe sobre a alteração das tabelas 2 e 3 do Anexo IV da Lei Complementar 199/2023 e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Altera-se a tabela 2 do anexo IV da Lei Complementar nº 199, de 19 de janeiro de 2023, remanejando desta os Técnicos de Enfermagem, pas-sando os mesmos a possuir tabela própria a seguir listados, de acordo com os respectivos valores:\nTabela 20 CLASSE NIVEL A B C D E F G H I J COD\nI - 1.0 1.783,41 1.882,41 1.986,86 2.097,11 2.213,47 2.336,28 2.465,92 2.602,78 2.747,19 2.901,02 COD\nII - 1.4 2.496,77 2.635,35 2.781,60 2.935,96 3.098,92 3.270,91 3.452,43 3.644,01 3.846,25 4.061,63 COD\nIII - 1.6 2.853,49 3.011,85 3.178,95 3.355,40 3.541,61 3.738,17 3.945,58 4.164,54 4.395,66 4.641,84 COD\nIV - 1.8 3.210,18 3.388,37 3.576,34 3.774,83 3.984,30 4.205,41 4.438,81 4.685,18 4.945,19 5.222,11 COD\nV - 2.0 3.566,84 3.764,77 3.973,73 4.194,28 4.427,02 4.672,72 4.932,03 5.205,78 5.494,70 5.802,34 20 - Técnico em Enfermagem\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º Altera-se a tabela 3 do anexo IV da Lei Complementar nº 199, de 19 de janeiro de 2023, remanejando desta os Auxiliares de Enfermagem, passando os mesmos a possuir tabela própria a seguir listados, de acordo com os respectivos valores:\nTabela 21 CLASSE NIVEL A B C D E F G H I J COD\nI-1.0 1.559,05 1.645,58 1.732,11 1.818,64 1.905,16 1.991,69 2.078,22 2.164,75 2.251,28 2.338,58 COD\nII - 1.4 2.182,67 2.303,81 2.424,94 2.546,09 2.667,23 2.788,37 2.909,50 3.030,64 3.151,78 3.274,01 COD\nIII - 1.6 2.494,48 2.632,93 2.771,37 2.909,81 3.048,25 3.186,71 3.325,15 3.463,59 3.602,03 3.741,72 COD\nIV - 1.8 2.806,29 2.962,04 3.117,79 3.273,54 3.429,29 3.585,03 3.740,79 3.896,53 4.052,29 4.209,44 COD\nV - 2.0 3.118,10 3.291,16 3.464,22 3.637,27 3.810,33 3.983,37 4.156,43 4.329,48 4.502,54 4.677,16 21 - Auxiliares de Enfermagem\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, em 22 de novembro de 2023.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 3.227, DE 22 DE NOVEMBRO DE 2023 \"Dispõe sobre autorização para abertura de Crédito Adicional Especi-al em favor da Secretaria Municipal de Turismo e Cultura e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 1.005,18 (mil e cinco reais e dezoito centavos).\nArt. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas pela inclusão de Programa, categoria econômica, grupo de natureza de despe-sa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programática:\nÓrgão:\n08 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECRETARIA MUNICIPAL DE TURISMO E CULTURA Função:\n23 - Comércio e Serviços Subfunção:\n695 - Turismo Programa:\n1006 - PROMOÇÃO E FOMENTO DO TURISMO E DA CULTURA CACERENSE Proj/Atividade:\n1.029 - PROMOÇÃO DO TURISMO, ECOTURISMO, FESTI-VAIS, FEIRAS E OUTROS EVENTOS Natureza da Despe-sa Fonte de Recursos Valor R$ 3.3.90.93 Indeniza-ções e Restituições (2.701) Outras Transferências de Convênios ou Instrumentos Congêneres dos Estados 1.\n005,18\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.121, de 21 de dezembro de 2022-LOA/2023, Lei nº 3.120, de 21 de dezembro de 2022-LDO/2023 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
-      },
-      "art-0005": {
-       "label": "Art. 5°",
-       "kind": "article",
-       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, em 22 de novembro de 2023.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 210, de 22 de novembro de 2023; dated by its publication date in SAPL."
     }
    ]
   },
@@ -1568,104 +1498,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.193, de 4 de julho de 2023; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2023-03192",
-   "short": "Lei 3192/2023",
-   "title": "Lei nº 3.192, de 4 de julho de 2023",
-   "url": "https://sapl.caceres.mt.leg.br/norma/743",
-   "first_law": "lei-2023-03192",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2023-07-05",
-     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2023/743/lei_no_3.192_de_04_de_julho_de_2023.pdf",
-     "sha256": "a5ec0197e097e9868c19379a453ba9364615ff60ac08ecb866db6bc5f71aad5a",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 3.192, DE 04 DE JULHO DE 2023 \"Institui o Programa de Recuperação de Créditos do Município de Cá-ceres - Programa REFIS 2023, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Fica instituído o Programa de Recuperação de Créditos do Muni-cípio de Cáceres, denominado REFIS, por meio da Procuradoria Geral do Município, que estabelece medidas conciliadoras para a recuperação de créditos tributários e não tributários, com a finalidade de racionalizar o an-damento dos processos de execução fiscal e evitar a judicialização dos demais débitos inscritos em dívida ativa.\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º O prazo para adesão ao programa \"REFIS-2023\" é de 10 de julho a 29 de setembro de 2023, cuja informação respectiva será ampla e obje-tivamente divulgada nas mídias locais com o fim de conferir a maior publi-cidade, podendo este prazo ser prorrogado por ato infralegal.\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º Este programa visa a quitação de créditos tributários e não tributá-rios, observados os limites e condições estabelecidos nesta Lei.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º A fruição dos benefícios previstos nesta Lei fica condicionada ao pagamento do débito, total ou parcelado, exclusivamente, em moeda naci-onal, sendo vedada a utilização de quaisquer outras modalidades de extin-ção, devendo ser encaminhado à Procuradoria Geral do Município o com-provante de quitação ou de pagamento da primeira parcela.\n"
-      },
-      "art-0005": {
-       "label": "Art. 5º",
-       "kind": "article",
-       "text": "Art. 5º A adesão aos benefícios desta Lei deverá se dar por meio da as-sinatura do Termo de Confissão e Parcelamento de Débitos e implicará no reconhecimento irretratável e irrevogável dos débitos nele indicados, bem como renúncia ou desistência a quaisquer meios de defesa ou impug-nações judiciais e administrativas, devendo todos serem subscritos pelos procuradores que atuam nos atos de cobrança dos créditos do Município.\n"
-      },
-      "art-0006": {
-       "label": "Art. 6º",
-       "kind": "article",
-       "text": "Art. 6º O termo deverá conter:\nI - qualificação das partes, indicação do crédito objeto do acordo, data, lo-cal e assinatura dos envolvidos;\nII - a modalidade de pagamento elegida, as concessões aplicáveis, com a advertência de que, em caso de descumprimento do acordo, os valores originários da dívida serão restabelecidos, com a perda dos benefícios aplicados;\nIII - declaração de confissão, renúncia e desistência, conforme menciona-do no art. 4º;\nIV - indicação da Certidão de Dívida Ativa objeto do acordo, caso se tratar de débito já inscrito em dívida ativa.\n"
-      },
-      "art-0007": {
-       "label": "Art. 7º",
-       "kind": "article",
-       "text": "Art. 7º Poderá ser dispensada a formalização, inclusive quanto à aposição das assinaturas no documento, quando o Termo de Confissão e Parcela-mento de Débitos forem gerados em ambiente informatizado e disponibili-zado ao contribuinte pela Procuradoria Fiscal, hipótese em que a formali-zação da respectiva opção pelo benefício e homologação pela autoridade administrativa ocorrerá no momento da efetivação do pagamento à vista ou da primeira parcela, nas formas e condições previstas nesta Lei.\nParágrafo único. A formalização da opção pelo benefício, materializada na forma do caput, terá o mesmo valor probante, para todos os fins de di-reito, que o documento assinado e arquivado fisicamente, bem como con-sistirá no reconhecimento irretratável e irrevogável dos débitos acordados, bem como renúncia ou desistência a quaisquer meios de defesa ou impug-nações judiciais e administrativas, devendo, entretanto, ser encaminhado a Procuradoria do Município o comprovante de pagamento integral ou da primeira parcela, para fim das baixas necessárias.\n"
-      },
-      "art-0008": {
-       "label": "Art. 8º",
-       "kind": "article",
-       "text": "Art. 8º A adesão considera-se formalizada com o pagamento total, ou com o pagamento da primeira parcela, acrescido dos honorários advocatícios que estarão sujeitos a um desconto de 50% (cinquenta por cento), salvo para contribuinte com débitos ajuizados, aos aderentes ao Programa Re-fis-2023.\n§ 1º O pagamento será realizado por meio de Documento de Arrecadação Municipal - DAM.\n§ 2º O devedor deverá efetuar o pagamento do Documento de Arrecada-ção, referente ao pagamento total ou à primeira parcela, no prazo de até 05 (cinco) dias, a contar da assinatura do Termo de Confissão e Parcela-mento de Débitos, sendo a sua efetivação condição essencial para o re-querimento da suspensão da respectiva ação judicial, bem como para a concessão de anuência para o cancelamento de eventuais protestos e/ou negativações em bancos de dados e fornecimento, conforme o caso, de certidão negativa ou certidão positiva com efeitos de negativa.\n§ 3º Na hipótese de parcelamento, ressalvada a primeira parcela, o pa-gamento das demais parcelas será realizado mensal e sucessivo, respei-tando sempre o intervalo de 30 (trinta) dias, a contar do vencimento da entrada, sendo corrigidas em conformidade com os encargos previstos na legislação de regência do respectivo crédito, observado o valor mínimo de cada parcela fixado nos termos desta Lei.\n§ 4º O parcelamento decorrente da transação prestar-se-á à suspensão da execução fiscal, quando o débito estiver ajuizado.\n§ 5º A adesão aos benefícios previstos nesta Lei não desobriga o interes-sado de promover, às suas expensas, o cancelamento do respectivo ins-trumento de protesto ou de efetuar o pagamento das custas e emolumen-tos para formalização da desistência dos apontamentos a protesto, em re-lação aos títulos já encaminhados para o Cartório de Protesto, até o mo-mento da assinatura do Termo de Confissão e Parcelamento de Débitos, assim como não o exonera do pagamento das custas processuais no caso de execuções fiscais já ajuizadas, devendo comprovar junto à Procurado-ria Geral do Município a quitação ou o pagamento da primeira parcela.\n"
-      },
-      "art-0009": {
-       "label": "Art. 9º",
-       "kind": "article",
-       "text": "Art. 9º O valor de cada parcela não poderá ser inferior a:\nI - R$ 125,00 (cento e vinte e cinco reais) para as pessoas físicas e em-preendedor individual;\nII - R$ 250,00 (duzentos e cinquenta reais) para microempresas e empre-sas de pequeno porte;\nIII - R$ 350,00 (trezentos e cinquenta reais) para as demais pessoas jurí-dicas.\n"
-      },
-      "art-0010": {
-       "label": "Art. 10",
-       "kind": "article",
-       "text": "Art. 10. Será admitida a fruição dos benefícios previstos nesta Lei quando o valor do crédito estiver garantido por bloqueio ou penhora em dinheiro, nos autos de execução fiscal ou ação judicial, hipótese em que realizada a quitação ou o pagamento da primeira parcela, os valores bloqueados se-rão liberados ao contribuinte no próprio juízo em que se deu o bloqueio ou penhora.\n"
-      },
-      "art-0011": {
-       "label": "Art. 11",
-       "kind": "article",
-       "text": "Art. 11. O acordo extrajudicial celebrado por meio do Termo de Confissão e Parcelamento de Débito de que trata esta Lei será considerado descum-prido e sujeito à denúncia por ato da autoridade administrativa quando, al-ternativamente:\nI - ocorrer a inobservância de qualquer das exigências estabelecidas nesta Lei;\nII - for constatado atraso no pagamento de 03 (três) parcelas, sucessivas, ou não.\nParágrafo único. Verificada a ocorrência da denúncia, perderá o con-tribuinte os benefícios concedidos, sendo restabelecidos, em relação ao acordo, os valores originários do crédito fiscal, prosseguindo-se na cobran-ça do saldo remanescente, com a adoção dos atos necessários à execu-ção do valor, com a distribuição de execução fiscal ou retomada de execu-ção fiscal em curso, conforme o caso.\n"
-      },
-      "art-0012": {
-       "label": "Art. 12",
-       "kind": "article",
-       "text": "Art. 12. Os créditos tributários e não tributários, com fatos geradores até 31 de dezembro de 2022, inscritos em dívida ativa, podem ser liquidados nas seguintes condições:\nI - para pagamento total dos débitos com fatos geradores até 31 de de-zembro de 2016, inscritos em dívida ativa, desconto de 30% (trinta por cento) sobre o valor principal e desconto de 100% (cem por cento) sobre o valor dos juros de mora e da multa moratória;\nII - para pagamento total: desconto de 100% (cem por cento) sobre o valor dos juros de mora e sobre o valor da multa moratória;\nIII - para pagamento parcelado de 02 a 06 meses: desconto de 80% (oi-tenta por cento) sobre o valor dos juros de mora e sobre o valor da multa moratória;\nIV - para pagamento parcelado de 07 a 12 meses: desconto de 60% (ses-senta por cento) sobre o valor dos juros de mora e sobre o valor da multa moratória.\nV - para pagamento parcelado de 13 a 24 meses: desconto de 40% (qua-renta por cento) sobre o valor dos juros de mora e sobre o valor da multa moratória.\n"
-      },
-      "art-0013": {
-       "label": "Art. 13",
-       "kind": "article",
-       "text": "Art. 13. Fica o Poder Executivo autorizado a editar decreto para regula-mentar o disposto nesta Lei.\nParágrafo único. O decreto regulamentar disporá sobre o prazo máximo, para o interessado formalizar sua opção pelo pagamento do crédito fiscal à vista ou mediante parcelamento, podendo estender esse prazo até o exer-cício seguinte, nos termos desta Lei.\n"
-      },
-      "art-0014": {
-       "label": "Art. 14",
-       "kind": "article",
-       "text": "Art. 14. O disposto nesta lei não autoriza a devolução, restituição ou com-pensação de importância já paga ou compensada.\n"
-      },
-      "art-0015": {
-       "label": "Art. 15",
-       "kind": "article",
-       "text": "Art. 15. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições contrárias.\nCáceres/MT, em 04 de julho de 2023.\nANTÔNIA ELIENE LIBERADO DIAS Prefeita Municipal de Cáceres EXTRATO DO CONTRATO ADMINISTRATIVO N. º 159/2023-PGM ASSESSORIA TECNICA I Extrato do Contrato Administrativo n. º 159/2023-PGM Contratante: Prefeitura Municipal de Cáceres-MT Contratada: INSTITUTO HOMEM BRASILEIRO Objeto: Estabelecer os parâmetros para a Declaração de Endosso Institucional e a salvaguarda definitiva dos acervos arqueológicos provenientes do Projeto de Acompanhamento Arqueológico na Obra de Reforma da Praça Major João Carlos, Município de Cáceres-MT (Processo IPHAN n° 01425.000338/2019-51), de acordo com as condi-ções estabelecidas no Termo de Referência e nas normas do IPHAN/ MT. O objeto do presente contrato está orçado em R$ 14.000,00 (quator-ze mil reais) e o prazo de sua Vigência estipulado em 90 (noventa) dias, contados a partir da data de sua assinatura e o Recebimento do Objeto fi-ca estipulado conforme o estabelecido no item 6 do Termo de Referência.\nCáceres - MT, 04 de julho de 2023.\nWesley de Sousa Lopes Secretário Municipal De Infraestrutura e Logística SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO PORTARIA Nº 492 DE 03 DE JULHO DE 2023 O SECRETÁRIO MUNICIPAL DE TURISMO E CULTURA, no uso das atribuições que lhe confere a Lei nº. 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº.\n098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013, e:\nCONSIDERANDO o art. 67 de Lei 8.666, de 21 de junho de 1993, onde determina que a execução dos Contratos seja acompanhada e fiscalizada por um representante da Administração Pública;\nCONSIDERANDO o que consta no Processo submetido ao Memorando sob nº 24.387 de 28 de junho de 2023;\nRESOLVE:\nArt.1º Designar os servidores ora indicados, lotados na Secretaria Munici-pal Turismo e Cultura, como responsáveis pela fiscalização e controle do contrato abaixo.\nTitular: Alessandra Castilho Paiva Paulino Suplente:Ricardo Vanini Nº Contratado Objeto Data da Assinatura do Contra-to Vigência 148/ MARIANA FA-GUNDES PRODUÇÕES EIRELI Constitui o objeto do presente Contrato, contratação de empre-sa especializada em prestação de serviços de intermediação, agenciamento e representação de direitos artísticos musicais com exclusividade para execu-ção do Show Nacional da canto-ra MARIANA FAGUNDES, a ser realizado no dia 0 5 de julho de 202 3, na 40ª Edição do Festival Internacional de Pesca Esportiva de Cáceres -MT, conforme condi-ções, especificações técnicas e quantitativas estabelecidas neste Instrumento Contratual e no Ter-mo de Referência.\n01/07/23 03 me-ses\n§ 1º Os servidores acima designados devem acompanhar e fiscalizar a execução do Contrato, bem como, registrar detalhadamente por escrito to-das as ocorrências, encaminhá-las à Secretaria Municipal de Turismo e Cultura e determinar o que for necessário para a regularização.\n§ 2º Os casos em que excederem a competência dos servidores respon-sáveis pela fiscalização, deverão ser repassados ao Gestor da Pasta, para a adoção das providências necessárias.\nArt.2º Esta Portaria entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 03 de julho de 2023.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.192, de 4 de julho de 2023; dated by its publication date in SAPL."
     }
    ]
   },
