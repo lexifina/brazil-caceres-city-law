@@ -1,0 +1,1192 @@
+{
+ "country": {
+  "code": "BR-MT-CACERES",
+  "name": "Cáceres",
+  "slug": "brazil-caceres-city",
+  "lang": "pt",
+  "tz": "America/Cuiaba",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cáceres (SAPL)",
+   "email": "sapl@caceres.mt.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cáceres, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caceres.mt.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "19 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-03142": {
+   "label": "Lei nº 3.142, de 20 de março de 2023",
+   "title": "\"Dispõe sobre autorização para efetuar a transposição, o remanejamento e a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, na forma prevista no inciso VI, do art. 167, da Constituição Federal, e na Lei Municipal nº 3.120, de 21 de dezembro de 2022-LDO, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2023-03-20",
+   "published": "2023-03-22",
+   "url": "https://sapl.caceres.mt.leg.br/norma/708",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03140": {
+   "label": "Lei nº 3.140, de 17 de março de 2023",
+   "title": "Institui no Calendário Oficial de Eventos do Município de Cáceres o \"Dia Municipal do Caiaqueiro\"",
+   "kind": "law",
+   "enacted": "2023-03-17",
+   "published": "2023-03-21",
+   "url": "https://sapl.caceres.mt.leg.br/norma/712",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03137": {
+   "label": "Lei nº 3.137, de 15 de fevereiro de 2023",
+   "title": "\"Cria o Conselho Municipal de Cultura e revoga as Leis nº 1.539, de 14 de outubro de 1999 e nº 2.250, de 16 de julho de 2010.\"",
+   "kind": "law",
+   "enacted": "2023-02-15",
+   "published": "2023-02-20",
+   "url": "https://sapl.caceres.mt.leg.br/norma/949",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03136": {
+   "label": "Lei nº 3.136, de 14 de fevereiro de 2023",
+   "title": "\"Institui a Mesa Permanente de Negociação Coletiva, entre a Administração e os Servidores, no município de Cáceres e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2023-02-14",
+   "published": "2023-02-16",
+   "url": "https://sapl.caceres.mt.leg.br/norma/827",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03135": {
+   "label": "Lei nº 3.135, de 2 de fevereiro de 2023",
+   "title": "\"Altera o art. 3º, da Lei nº 1.815, de 02 de dezembro de 2002, que dispõe sobre o Conselho Municipal Antidrogas, alterado pelas Leis n.ºs 2.248/2010, 2.416/2014 e 2.876/2020, bem como revoga a Lei nº 2.876/2020.\"",
+   "kind": "law",
+   "enacted": "2023-02-02",
+   "published": "2023-05-01",
+   "url": "https://sapl.caceres.mt.leg.br/norma/703",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03131": {
+   "label": "Lei nº 3.131, de 23 de janeiro de 2023",
+   "title": "\"Estabelece o reajuste do vencimento base dos servidores públicos e subsidio dos vereadores da Câmara Municipal de Cáceres a título de revisão geral anual, prevista pela Lei Municipal n. ° 2.348/2012, e ao auxilio alimentação previsto na Lei Ordinária nº 3.005, de 26 de novembro de 2021 na forma que especifica.\"",
+   "kind": "law",
+   "enacted": "2023-01-23",
+   "published": "2023-01-23",
+   "url": "https://sapl.caceres.mt.leg.br/norma/707",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00197": {
+   "label": "Lei Complementar nº 197, de 17 de janeiro de 2023",
+   "title": "\"Dispõe sobre a aplicação do percentual final do índice do piso salarial aos Profissionais do Magistério do Município de Cáceres/MT, na forma que especifica.\"",
+   "kind": "law",
+   "enacted": "2023-01-17",
+   "published": "2023-01-18",
+   "url": "https://sapl.caceres.mt.leg.br/norma/936",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00191": {
+   "label": "Lei Complementar nº 191, de 23 de novembro de 2022",
+   "title": "\"Dispõe sobre alterações no lotacionograma contido na Lei Complementar 168/2021, promovendo a supressão de vagas de médico clínico geral e acrescentando vagas de fisioterapeuta na Secretaria Municipal de Saúde e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-11-23",
+   "published": "2022-11-30",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1049",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00190": {
+   "label": "Lei Complementar nº 190, de 9 de novembro de 2022",
+   "title": "\"Dispõe sobre a aplicação parcial do índice do piso salarial aos Profissionais do Magistério do Município de Cáceres/MT, na forma que especifica, alterando anexos da Lei Complementar nº 047/2003.\"",
+   "kind": "law",
+   "enacted": "2022-11-09",
+   "published": "2022-11-11",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1048",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00189": {
+   "label": "Lei Complementar nº 189, de 1 de novembro de 2022",
+   "title": "\"Altera dispositivos da Lei Complementar nº 25, de 27 de novembro de 1997, que dispõe sobre o Regime Jurídico dos Servidores do Município de Cáceres, bem como da Lei Complementar nº 63, de 14 de fevereiro de 2006, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-11-01",
+   "published": "2022-11-03",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1047",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00185": {
+   "label": "Lei Complementar nº 185, de 30 de agosto de 2022",
+   "title": "\"Altera dispositivos da Lei Complementar nº 48 de 05 de setembro de 2003, organizando a tabela salarial de Agente de Desenvolvimento do Saneamento Municipal (Nível Médio), composta pelos cargos de Operador de ETA, Encanador de Adutora e Agente de Consumo.\"",
+   "kind": "law",
+   "enacted": "2022-08-30",
+   "published": "2022-09-02",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1042",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-00184": {
+   "label": "Lei Complementar nº 184, de 26 de julho de 2022",
+   "title": "\"Dispõe sobre a aplicação parcial do índice do piso salarial aos Profissionais do Magistério do Município de Cáceres/MT, na forma que especifica, alterando anexos da Lei Complementar nº 47/2003.\"",
+   "kind": "law",
+   "enacted": "2022-07-26",
+   "published": "2022-07-27",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1041",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03086": {
+   "label": "Lei nº 3.086, de 17 de junho de 2022",
+   "title": "Projeto de Lei 051, de 23 de maio de 2022, que Dispõe sobre autorização para abertura de CréditobAdicional Especial em favor da Secretaria Municipal de Administração, conforme celebração do Termo de Convênio com o Consorcio Intermunicipal de Saúde do Oeste de Mato Grosso, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-06-17",
+   "published": "2022-06-27",
+   "url": "https://sapl.caceres.mt.leg.br/norma/425",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03085": {
+   "label": "Lei nº 3.085, de 17 de junho de 2022",
+   "title": "Projeto de Lei nº 050, de 23 de maio de 2022, que Autoriza o Poder Executivo Municipal, através da Secretaria Municipal de Administração, a firmar Convênio com o Consórcio Intermunicipal de Saúde do Oeste de Mato Grosso CISOMT, para o fim específico de contratação de profissionais de saúde (Médicos Peritos) para prestação de serviços especializados de Perícias Médicas, conforme demanda, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-06-17",
+   "published": "2022-06-27",
+   "url": "https://sapl.caceres.mt.leg.br/norma/426",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03057": {
+   "label": "Lei nº 3.057, de 4 de maio de 2022",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-05-04",
+   "published": "2022-05-05",
+   "url": "https://sapl.caceres.mt.leg.br/norma/415",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03056": {
+   "label": "Lei nº 3.056, de 4 de maio de 2022",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal Infraestrutura e Logística e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-05-04",
+   "published": "2022-05-05",
+   "url": "https://sapl.caceres.mt.leg.br/norma/414",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03055": {
+   "label": "Lei nº 3.055, de 4 de maio de 2022",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal Esporte e Lazer e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-05-04",
+   "published": "2022-05-05",
+   "url": "https://sapl.caceres.mt.leg.br/norma/413",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03051": {
+   "label": "Lei nº 3.051, de 4 de maio de 2022",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-05-04",
+   "published": "2022-05-05",
+   "url": "https://sapl.caceres.mt.leg.br/norma/409",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03050": {
+   "label": "Lei nº 3.050, de 4 de maio de 2022",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Agricultura e Desenvolvimento Econômico, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-05-04",
+   "published": "2022-05-05",
+   "url": "https://sapl.caceres.mt.leg.br/norma/408",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-03142",
+   "short": "Lei 3142/2023",
+   "title": "Lei nº 3.142, de 20 de março de 2023",
+   "url": "https://sapl.caceres.mt.leg.br/norma/708",
+   "first_law": "lei-2023-03142",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-22",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2023/708/lei_no_3.142_de_20_de_marco_de_2023.pdf",
+     "sha256": "d1290cf3a0a66240aed35d7e7b61d39a4a063105887e86da7b0ebe8e8676cd69",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.142, DE 20 DE MARÇO DE 2023 \"Dispõe sobre autorização para efetuar a transposição, o remaneja-mento e a transferência de recursos de uma categoria de programa-ção para outra ou de um órgão para outro, na forma prevista no in-ciso VI, do art. 167, da Constituição Federal, e na Lei Municipal nº 3.\n120, de 21 de dezembro de 2022-LDO, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo, em havendo a necessidade de reprioriza-ção de suas ações, autorizado a efetuar a transposição, o remanejamento e a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, no orçamento aprovado pela Lei nº 3.121, de 21 de dezembro de 2022 - LOA, para o exercício financeiro de 2023, nos termos do inciso VI, do art. 167, da Constituição Federal e Lei Municipal nº 3.120, de 21 de dezembro de 2022-LDO.\nParágrafo único. A autorização definida no caput aplica-se ao Poder Le-gislativo e a todos os órgãos da administração direta e indireta do Poder Executivo, e está limitada a 9% (nove por cento), do total do orçamento aprovado para o exercício financeiro de 2023, previsto no art. 2º da Lei Municipal nº 3.121, de 21 de dezembro de 2022 - LOA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei, entende-se como:\nI - Transposição: são realocações de dotações orçamentárias no âmbito dos programas de trabalho dentro do mesmo órgão;\nII - Remanejamento: são realocações de dotações orçamentárias destina-ção de recursos de um órgão para outro;\nIII - Transferência: são as realocações de dotações orçamentárias entre as categorias econômicas de despesas, dentro do mesmo órgão e do mesmo programa de trabalho.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, 20 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.142, de 20 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03140",
+   "short": "Lei 3140/2023",
+   "title": "Lei nº 3.140, de 17 de março de 2023",
+   "url": "https://sapl.caceres.mt.leg.br/norma/712",
+   "first_law": "lei-2023-03140",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-21",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2023/712/lei_no_3.140_de_17_de_marco_de_2023.pdf",
+     "sha256": "2fe158a0bd6c7146d896cadcea34d5c68d7d295cd92143886793384ccd05828f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.140, DE 17 DE MARÇO DE 2023 \"Institui no Calendário Oficial de Eventos do Município de Cáceres o \"Dia Municipal do Caiaqueiro.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inci-so VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o \"Dia Municipal do Caiaqueiro\", que passa a integrar o Calendário Oficial de Eventos do Município de Cáceres.\nParágrafo único. O \"Dia Municipal do Caiaqueiro\" será comemorado, anu-almente, no dia 20 de fevereiro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"Dia Municipal do Caiaqueiro\" poderá ser celebrado pelos grupos de Caiaqueiros por meio das seguintes ações:\nI - passeios em rios e praias; ou\nII - palestras, treinamentos e seminários.\nParágrafo único. O objetivo das ações referidas no caput será divulgar essa prática esportiva e fomentar o turismo local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 17 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.140, de 17 de março de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03137",
+   "short": "Lei 3137/2023",
+   "title": "Lei nº 3.137, de 15 de fevereiro de 2023",
+   "url": "https://sapl.caceres.mt.leg.br/norma/949",
+   "first_law": "lei-2023-03137",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-02-20",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2023/949/lei_no_3.137_de_15_de_fevereiro_de_2023.pdf",
+     "sha256": "c6a82615786d3750342f8d9ce455fb52a993d9671900896572df4e5bc4f42c04",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.137, DE 15 DE FEVEREIRO DE 2023 \"Cria o Conselho Municipal de Cultura e revoga as Leis nº 1.539, de 14 de outubro de 1999 e nº 2.250, de 16 de julho de 2010.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Conselho Municipal de Cultura, órgão colegiado de deliberação coletiva, paritário, consultivo, normativo, fiscalizador das políticas públicas e ações voltadas à Cultura, organizado em Câ-maras e vinculado à Secretaria Municipal de Turismo e Cultura, ges-tor da política cultural do Município. Art. 2º Compete ao Conselho Mu-nicipal de Cultura:\nI - Formular, acompanhar, orientar e avaliar a Política Municipal de Cultura, zelando pela sua execução;\nII - Participar da elaboração do Plano Municipal de Cultura, estabelecendo diretrizes e programas, acompanhando a sua execução e revisão;\nIII - Incentivar a edição de obras literárias cujo conteúdo vise a preserva-ção da memória ou difusão das diversas manifestações culturais do Muni-cípio;\nIV - Apoiar as manifestações culturais;\nV - Articular-se com órgãos federais e estaduais voltados às atividades cul-turais de modo a assegurar o conhecimento científico da realidade cultural do município e um desenvolvimento equilibrado dos programas culturais existentes;\nVI - Deliberar e propor medidas adequadas de proteção e conservação de obras, monumentos e documentos de valor histórico e artístico, bem como de arquivos, museus e monumentos naturais e locais de beleza paisagís-tica;\nVII - Incentivar o aperfeiçoamento e a valorização dos profissionais da cul-tura;\nVIII - Elaborar o regimento interno;\nIX - Apreciar e aprovar os projetos culturais financiados pelo Fundo Muni-cipal de Cultural, respeitadas as disposições legais e regulamentares, es-tabelecidas no regimento interno do Conselho Municipal da Cultura, as di-retrizes da política cultural e o planejamento das aplicações financeiras do Fundo;\nX - Apreciar, dar parecer e encaminhar projetos culturais a serem enviados ao Conselho Estadual de Cultura;\nXI - Acompanhar a execução dos projetos aprovados pelo Fundo Municipal de Cultura;\nXII - Propor políticas de intercâmbio cultural com Países, Estados da Fe-deração e outros Municípios, zelando pela sua execução e continuidade;\nXIII - Estimular a criação de Entidades locais de Cultura, estimulando a participação comunitária.\nXIV - Incentivar projetos culturais, acompanhando sua execução, avalia-ção e zelando pela sua integração;\nXV - Incentivar a realização de eventos, estudos, programas e pesquisas voltados para a promoção, a proteção e a defesa dos direitos culturais;\nXVI - Zelar pela efetiva participação de grupos culturais e organizações re-presentativas da cultura na implementação de política, planos, programas e projetos de promoção, divulgação e preservação da cultura;\nXVII - Estimular atividades que visem a dinamização da Cultura como ins-trumento gerador de emprego e renda no âmbito municipal;\nXVIII - Promover e cooperar na defesa e conservação do Patrimônio Natu-ral, Cultural e Histórico do Município;\nXIX - Incentivar a cooperação entre os movimentos sociais, entidades representativas das linguagens artísticas, sindicatos, organizações não-governamentais, demais entidades do terceiro setor e empresários;\nXX - Incentivar a participação democrática na gestão das políticas e dos investimentos públicos na área cultural, além de fornecer indicativos da se-ara para o setor privado;\nXXI - Estimular a democratização, a descentralização, a gestão comparti-lhada e a transversalidade das políticas de formação, produção, criação, difusão e fruição culturais no Município;\nXXII - Emitir e discutir pareceres sobre projetos que digam respeito à for-mação, produção, criação, ao acesso e à difusão cultural, à memória his-tórica, sociopolítica, artística e cultural do município, quando solicitado;\nXXIII - Sugerir critérios de uso e ocupação dos bens móveis e imóveis cul-turais do Município;\nXXIV - Propor e acompanhar o Cadastro Municipal de Cultura, incentivan-do a permanente atualização do banco de dados da Secretaria Municipal de Turismo e Cultura;\nXXV - Articular com os demais órgãos e entes da Administração Pública Direta e Indireta do Município a inserção das linguagens artísticas e cultu-rais nos seus respectivos projetos educativos e de comunicação;\nXXVI - Convocar e organizar a Conferência Municipal de Cultura, e siste-matizando seus registros, apresentando ao Executivo os resultados.\nParágrafo único. Aos membros do Conselho Municipal da Cultura será facilitado o acesso a todos os setores da administração pública municipal, especialmente às Secretarias e aos programas, a fim de possibilitar a apresentação de sugestões e propostas de medidas de atuação, subsidi-ando as políticas de ação em cada área de interesse da cultura do Municí-pio.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Conselho Municipal de Cultura será composto por 08 (oito) mem-bros titulares e suplentes, sendo 04 (quatro) do Poder Público e 04 (qua-tro) da Sociedade Civil com finalidade cultural, com a indicação de seus respectivos suplentes.\n§ 1º Integram a representação do Poder Público no Conselho Municipal de Cultura:\nI - 01 (um) representante da Secretaria Municipal de Turismo e Cultura, além do Secretário (a) ocupante do cargo;\nII - 01 (um) representante da Secretaria Municipal de Educação;\nIII - 01 (um) representante da Universidade do Estado do Mato Grosso - Campus Cáceres;\nIV - 01 (um) representante da Secretaria Municipal de Finanças.\n§ 2º Integram a representação da Sociedade Civil no Conselho Municipal de Cultura:\nI - 01 (um) representante de Entidades Culturais de direito privado,\nII - 01 (um) representante da Sociedade Civil Organizada;\nIII - 02 (dois) representantes dos artistas, produtores culturais e congêne-res.\n§ 3º O mandato dos membros do Conselho será de 02 (dois) anos, permi-tida uma recondução por igual período.\n§ 4º Nenhum membro da Sociedade Civil, titular ou suplente, poderá ser detentor de cargo em comissão ou função de confiança vinculada ao Mu-nicípio de Cáceres.\n§ 5º Pelas atividades exercidas no Conselho Municipal de Cultura, os seus membros, titulares e suplentes não receberão qualquer tipo de remunera-ção.\n§ 6º Os Conselheiros do Conselho Municipal de Cultura serão nomeados por ato administrativo do Prefeito Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Secretário Municipal de Turismo e Cultura, será considerado Conselheiro nato do Conselho Municipal de Cultura.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Presidente do Conselho será eleito dentre seus membros titula-res, através de votação secreta, pela maioria absoluta do colegiado.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Conselho deverá ter sede própria e realizará reuniões no período e na forma fixados no respectivo regimento interno.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º No prazo máximo de 30 (trinta) dias, após a assinatura da presente lei, os representantes da sociedade civil e instituições serão indicados me-diante documentos subscrito pelos membros da categoria ou pelos respec-tivos órgãos e entidades que os representam em data previamente desig-nada.\nParágrafo único. A não indicação no prazo estipulado de representantes das entidades designadas na presente Lei facultará ao Município nomear, com base em exposição de motivos ao Conselho Municipal de Cultura, pessoas de reconhecida atuação cultural no Município, integrantes das áreas respectivas, a fim de providenciarem a composição de seus repre-sentantes nos termos da Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Conselho manifestar-se-á através de resoluções.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Para estudo dos assuntos de competência do Conselho, poderão ser constituídas Câmaras Técnicas.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O suporte técnico e administrativo, assim como a cobertura das despesas oriundas da aplicação dos dispositivos desta Lei serão realiza-dos através de dotação ou suplementação orçamentária da Secretaria Mu-nicipal de Turismo e Cultura.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Conselho realizará, no mínimo, uma Audiência Pública por ano, para prestação de contas do seu exercício, cabendo eventual convocação de audiências públicas para debater quaisquer outros assuntos atinentes às suas funções.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entrará em vigor na data de sua publicação, revogando-se as Leis nº 1.539, de 14 de outubro de 1999 e nº 2.250, de 16 de julho de 2010.\nCáceres/MT, 15 de fevereiro de 2023.\nANTÔNIA ELIENE LIBERADO DIAS Prefeita Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO DECRETO Nº. 139 DE 15 DE FEVEREIRO DE 2023 A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso de suas atribuições legais que lhe confere o Artigo 74, Inciso VIII da Lei Orgânica Municipal, e:\nCONSIDERANDO o Decreto nº 120 de 03 de março de 2022, que instituiu a Conselho Municipal dos Direitos da Mulher;\nCONSIDERANDO o que consta do Processo sob. Memorando nº. 5.618, de 15 de fevereiro de 2023;\nRESOLVE:\nArt.1º Nomear a senhora relacionada abaixo, para compor o CONSELHO MUNICIPAL DOS DIREITOS DA MULHER - CMDM, para mandato do bi-ênio 2022/2024.\nSECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL Titular: Ludimilla Fernanda Couto da Costa Lousada Cruz em substituição a Senhora Denise Maria de Oliveira Carvalho\nArt.2º Este Decreto entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 15 de fevereiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.137, de 15 de fevereiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03136",
+   "short": "Lei 3136/2023",
+   "title": "Lei nº 3.136, de 14 de fevereiro de 2023",
+   "url": "https://sapl.caceres.mt.leg.br/norma/827",
+   "first_law": "lei-2023-03136",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-02-16",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2023/827/lei_no_3.136_de_14_de_fevereiro_de_2023.pdf",
+     "sha256": "a804a40606d0861ba000ec9fbc8766b3232e47ca99fa151c686f58f4c2dbe775",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.136, DE 14 DE FEVEREIRO DE 2023 \"Institui a Mesa Permanente de Negociação Coletiva, entre a Administra-ção e os Servidores, no município de Cáceres e dá outras providências.\"\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso de suas atribuições legais, especificamente pre-vista nos §§ 7º e 8º do artigo 53 da Lei Orgânica Municipal, e artigo 24, I, \"v\" c/c II, \"g\", do Regimento Interno da Câmara Municipal de Cáceres/MT, promulga a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Mesa Permanente de Negociação Coletiva, que constitui o foro apropriado para a apresentação de reivindicações, propos-tas e efetivação de negociações entre servidores públicos municipais e a administração direta e autárquica do Poder Executivo Municipal.\n§ 1º Nas negociações de que trata o caput, ter-se-á em vista sempre a valorização dos servidores públicos municipais, por meio de qualificação profissional continuada e de políticas de melhoria salarial, das condições de trabalho, saúde e segurança, entre outras que digam respeito à vida funcional dos servidores.\n§ 2º Para efeitos desta lei, entende-se por servidores públicos municipais todos os agentes públicos vinculados à administração direta e autárquica do Poder Executivo Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Mesa Permanente de Negociação Coletiva tem por finalidade promover a democratização das relações de trabalho e a valorização dos servidores públicos, através da negociação coletiva, sempre na perspecti-va da prestação de um serviço público de qualidade, caracterizando-se co-mo instrumento de negociação que abrange órgãos e entidades da admi-nistração pública direta, autárquica e fundacional do Poder Executivo Mu-nicipal e entidades representativas dos servidores públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Constituem objetivos da Mesa Permanente de Negociação Coleti-va:\nI - promover a participação dos servidores públicos, através de seus re-presentantes, no planejamento e execução de programas voltados para o aperfeiçoamento e a valorização profissional.\nII - implantar as diretrizes gerais relativas ao plano de cargos, carreiras e vencimentos dos servidores públicos, abrangendo, inclusive, o desenvolvi-mento do plano de capacitação profissional, da avaliação de desempenho por categoria, buscando a paridade entre os cargos de idêntica natureza;\nIII - discutir a política salarial dos servidores públicos, enfatizando sua im-plantação na perspectiva de recuperação do poder aquisitivo dos salários;\nIV - assegurar a participação dos servidores públicos na elaboração do or-çamento relativo às despesas com pessoal;\nV - implementar programas de benefícios para os servidores públicos;\nVI - integrar as diversas entidades representativas dos servidores públicos com o Poder Executivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Mesa Permanente de Negociação Coletiva será executada pela Secretaria de Administração, obedecendo à seguinte estrutura:\nI - Mesa Geral de Negociação, que tratará das questões de interesse de todas as categorias de servidores públicos e, com exclusividade, das questões de natureza financeira;\nII - Mesa Específica de Negociação, que tratará das questões de natureza técnica e específica de cada categoria de servidores públicos e da aplica-ção da política definida na Mesa Geral de Negociação Permanente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Mesa Geral de Negociação terá a seguinte composição:\nI - Secretário de Administração, que exercerá a função de Coordenador;\nII - Secretário de Finanças;\nIII - Secretário de Planejamento;\nIV - Procurador-Geral do Município;\nV - 02 (dois) representantes de cada categoria de servidores públicos, in-dicados pelo Sindicato dos Servidores Públicos Municipais de Cáceres.\nParágrafo único. Os representantes indicados nos incisos I a IV deste ar-tigo, na condição de membros permanentes, poderão designar substitutos em razão de ausência justificada ou impedimento.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A Mesa Específica de Negociação terá a seguinte composição:\nI - dirigente superior do órgão ou entidade autárquica, que exercerá a fun-ção de Coordenador daquela categoria específica;\nII - gestor de recursos humanos do órgão ou entidade autárquica;\nIII - até 2 (dois) representantes por categoria de servidores públicos, indi-cados pelo Sindicato dos Servidores Públicos Municipais de Cáceres.\n§ 1º Os representantes indicados nos incisos I e II deste artigo, na condi-ção de membros permanentes, poderão designar substitutos em razão de ausência justificada ou impedimento.\n§ 2º Poderão, ainda, integrar a Mesa outros membros que julgarem neces-sário, após deliberação entre todos os integrantes da Mesa Específica.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As Mesas Geral e Específica de Negociação reunir-se-ão ordinaria-mente uma vez por mês e, extraordinariamente, quando convocadas pelo seu Coordenador, de ofício ou por solicitação da maioria simples de seus membros.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A participação em quaisquer das Mesas de que trata este Decreto não ensejará percepção de remuneração de qualquer natureza.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A Mesa Geral de Negociação deverá elaborar o Regimento Interno, submetendo-o à aprovação dos demais integrantes, inclusive os que irão compor as mesas específicas de cada categoria.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Os casos omissos serão dirimidos por deliberação da Mesa Geral de Negociação.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta lei entra em vigor na data da sua publicação.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Revogam-se as disposições em contrário.\nCâmara Municipal de Cáceres/MT, 15 de fevereiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.136, de 14 de fevereiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03135",
+   "short": "Lei 3135/2023",
+   "title": "Lei nº 3.135, de 2 de fevereiro de 2023",
+   "url": "https://sapl.caceres.mt.leg.br/norma/703",
+   "first_law": "lei-2023-03135",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-01",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2023/703/lei_no_3.135_de_09_de_fevereiro_de_2023.pdf",
+     "sha256": "7b5b3f9bc4f06b44ed73d2d0804601e8bce037a36eed5e81067f212668045138",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.135, DE 09 DE FEVEREIRO DE 2023 \"Altera o art. 3º, da Lei nº 1.815, de 02 de dezembro de 2002, que dis-põe sobre o Conselho Municipal Antidrogas, alterado pelas Leis n.ºs 2.248/2010, 2.416/2014 e 2.876/2020, bem como revoga a Lei nº 2.876/ 2020.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 3º, da Lei nº 1.815/2002, alterado pelas Leis n.ºs 2.248/2020, 2.416/2014 e 2.876/2020, passa a vigorar com a seguinte redação:\n\"Art. 3º O Conselho Municipal de Políticas sobre Drogas - COMAD será composto por 10 (dez) membros e respectivos suplentes, cujos nomes se-rão indicados ao órgão da Administração Público Municipal e em seguida nomeados pela Prefeita mediante Decreto Municipal sendo eles:\nI - 05 (cinco) representantes de Entidades Governamentais, sendo:\na) 01 (um) representante da Secretaria Municipal de Saúde; b) 01 (um) re-presentante da Secretaria Municipal de Educação; c) 01 (um) representan-te da Secretaria Municipal de Assistência Social; d) 01 (um) representante do Poder Judiciário Estadual; e) 01 (um) representante da Secretaria de Segurança Pública;\nII - 05 (cinco) representantes de Entidades Não Governamentais, sendo:\na) 01 (um) representante da Ordem dos Advogados do Brasil; b) 01 (um) representante dos Clubes de Serviços; c) 01 (um) representante de Insti-tuições religiosas; d) 01 (um) representante da Associação de Moradores de Bairro; e) 01 (um) representante de Entidade de Defesa e Garantia de Direitos;\n§ 1º Para cada titular será indicado um suplente, que substituirá aquele em caso de ausência ou impedimento, de acordo com o que dispuser o regi-mento interno do Conselho respectivo.\n§ 2º Os representantes do Governo Municipal junto ao Conselho Municipal de Políticas sobre Drogas serão designados pelo Chefe do Executivo, no prazo máximo de 30 (trinta) dias após o início do mandato.\n§ 3º É vedada a indicação de entidades ou nomes ou qualquer outra forma de ingerência do poder público no processo de escolha dos representan-tes da sociedade civil junto ao COMAD.\n§ 4º Os Conselheiros, cujas nomeações serão publicadas através dos mei-os de comunicação e divulgação utilizados pela Prefeitura Municipal, cum-prirão mandato de 02 (dois) anos, permitida uma única recondução.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação, revogando a Lei nº 2.876/2020.\nCáceres/MT, 09 de fevereiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.135, de 2 de fevereiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03131",
+   "short": "Lei 3131/2023",
+   "title": "Lei nº 3.131, de 23 de janeiro de 2023",
+   "url": "https://sapl.caceres.mt.leg.br/norma/707",
+   "first_law": "lei-2023-03131",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-23",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2023/707/lei_no_3.131_de_23_de_janeiro_de_2023.pdf",
+     "sha256": "3f9aec8b33c6cdaa1fa746c304b0411a383453e5478d1698340ce9bfec95f5e6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.131, DE 23 DE JANEIRO DE 2023 LEI Nº 3.131, DE 23 DE JANEIRO DE 2023 \"Estabelece o reajuste do vencimento base dos servidores públicos e subsidio dos vereadores da Câmara Municipal de Cáceres a título de revisão geral anual, prevista pela Lei Municipal n. ° 2.348/2012, e ao auxílio alimentação previsto na Lei Ordinária nº 3.005, de 26 de novembro de 2021 na forma que especifica.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aplicado, a título de revisão geral anual, ao subsídio dos vereadores, o índice de 1,57% (um vírgula cinquenta e sete por cento), em confor-midade com o percentual contido no INPC dos meses de novembro e dezembro de 2021, com efeitos a partir de 1º de janeiro do ano de 2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica aplicado, a título de revisão geral anual, ao subsídio dos vereadores, o índice de 5,79% (cinco vírgula setenta e nove por cento), em confor-midade com o percentual contido no IPCA dos meses de janeiro a dezembro de 2022, com efeitos a partir de 1º de janeiro do ano de 2023.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica aplicado o reajuste ao vencimento base dos servidores públicos da Câmara Municipal de Cáceres o percentual de 7,74% (sete vírgula se-tenta e quatro por cento), com efeitos a partir de 1º de janeiro do ano de 2023.\nParágrafo único. Estão excluídos do reajuste descrito nos artigos 1º, 2º e 3º os Diretores de Secretaria, Diretor - Geral, os Assessores de Gabinete I e o Assessor de Planejamento e Orçamento desta Casa de Leis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica reajustado o auxílio alimentação dos servidores públicos da Câmara Municipal de Cáceres, previsto na Lei Ordinária nº 3.005, de 26 de novembro de 2021, para o valor de R$ 700,00 (setecentos reais) com efeitos a partir de 1 º de janeiro do ano de 2023.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da presente Lei ocorrerão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Revogam-se as disposições em contrário.\nCáceres-MT, 23 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.131, de 23 de janeiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00197",
+   "short": "LC 197/2023",
+   "title": "Lei Complementar nº 197, de 17 de janeiro de 2023",
+   "url": "https://sapl.caceres.mt.leg.br/norma/936",
+   "first_law": "lc-2023-00197",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-18",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2023/936/lei_complementar_no_197_de_17_de_janeiro_de_2023.pdf",
+     "sha256": "4105bdafd2b657225a5e82cc5355fc4eb48c67ae40305deb9295b68ea8fa856b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 197, DE 17 DE JANEIRO DE 2023 \"Dispõe sobre a aplicação do percentual final do índice do piso salarial aos Profissionais do Magistério do Município de Cáceres/MT, na forma que especifica.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reajustado em 7,89% (sete vírgula oitenta e nove por cento) o piso salarial do Profissional do Magistério do Município de Cáceres/MT, a título de aplicação parcial do Piso Salarial Nacional do Magistério definido pelo MEC.\nParágrafo único. O reajuste será aplicado a partir do mês de janeiro de 2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os ANEXOS da Lei Complementar nº 047/2003 passam a vigorar conforme o ANEXO I da presente Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Permanecem vigentes as demais disposições da Lei Complementar nº 47/2003.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCáceres/MT, em 17 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 197, de 17 de janeiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00191",
+   "short": "LC 191/2022",
+   "title": "Lei Complementar nº 191, de 23 de novembro de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1049",
+   "first_law": "lc-2022-00191",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-30",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/1049/lei_complementar_no_191_de_23_de_novembro_de_2022.pdf",
+     "sha256": "76ddc4f43a18bf7cd3e9cc217bbd2d12e855c1dc237c11e413df609fc7612544",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 191, DE 23 DE NOVEMBRO DE 2022 \"Dispõe sobre alterações no lotacionograma contido na Lei Comple-mentar 168/2021, promovendo a supressão de vagas de médico clíni-co geral e acrescentando vagas de fisioterapeuta na Secretaria Muni-cipal de Saúde e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam suprimidas 08 (oito) vagas do cargo de médico clínico geral - 20h do lotacionograma contido na Lei Complemantar nº 168, de 23 de dezembro de 2021, acrescentando 04 (quatro) vagas do cargo de fisiote-rapeuta .\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Revogam-se as disposições em contrário no anexo da Lei Comple-mentar nº 168/2021 e suas alterações\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os casos omissos serão resolvidos pela Secretaria Municipal de Saúde.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação, revogadas de-mais disposições em contrário.\nCáceres/MT, em 23 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 191, de 23 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00190",
+   "short": "LC 190/2022",
+   "title": "Lei Complementar nº 190, de 9 de novembro de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1048",
+   "first_law": "lc-2022-00190",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-11",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/1048/lei_complementar_no_190_de_09_de_novembro_de_2022.pdf",
+     "sha256": "8ea17b19557fc5add9fe528556a6248edeae92312101acbdd89e005af557ddf3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 190, DE 09 DE NOVEMBRO DE 2022 \"Dispõe sobre a aplicação parcial do índice do piso salarial aos Profissionais do Magistério do Município de Cáceres/MT, na forma que espe-cifica, alterando anexos da Lei Complementar nº 047/2003.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reajustado em 4% (quatro por cento) o piso salarial do Profissional do Magistério do Município de Cáceres/MT, a título de aplicação parcial do Piso Salarial Nacional do Magistério definido pelo MEC.\nParágrafo único. O reajuste será aplicado a partir do mês de novembro de 2022.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os ANEXOS da Lei Complementar nº 047, de 29 de setembro de 2003, passam a vigorar conforme o Anexo Único da presente Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Permanecem vigentes as demais disposições da Lei Complementar nº 047, de 29 de setembro de 2003.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 09 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 190, de 9 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00189",
+   "short": "LC 189/2022",
+   "title": "Lei Complementar nº 189, de 1 de novembro de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1047",
+   "first_law": "lc-2022-00189",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-03",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/1047/lei_complementar_no_189_de_1o_de_novembro_de_2022.pdf",
+     "sha256": "a5742dbb02e4f6e818538c0fa39069e5e30e84b5067c345b77170dce883183fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 189, DE 1º DE NOVEMBRO DE 2022 \"Altera dispositivos da Lei Complementar nº 25, de 27 de novembro de 1997, que dispõe sobre o Regime Jurídico dos Servidores do Mu-nicípio de Cáceres, bem como da Lei Complementar nº 63, de 14 de fevereiro de 2006, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O § 3º do art. 27 da Lei Complementar nº 25, de 27 de novembro de 1997, passa a vigorar com a seguinte redação:\n\"Art. 27. ........................................................................................................\n..............\n......................................................................................................................\n................\n§ 3º A administração municipal poderá adotar, à critério da Administração Superior, o regime de dedicação não exclusiva, ao servidor comissionado, o qual poderá desempenhar outra atividade profissional particular ou públi-ca, havendo compatibilidade de horários, podendo ser convocado sempre que houver interesse da administração. \"(NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 224 da Lei Complementar nº 25, de 27 de novembro de 1997, passa a vigorar com a seguinte redação:\n\"Art.224. .......................................................................................................\n..............\n......................................................................................................................\n................\n§ 4º Não se impedirá a aposentadoria pela existência de inquérito disci-plinar em trâmite por prazo superior ao estipulado no caput, ressalvada a possibilidade de penalidade posterior gerar efeitos sobre a aposentadoria.\n\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O art. 3º da Lei Complementar nº 63, de 14 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 3º No caso de afastamento por período superior a 30 (trinta) dias, no lapso temporal de 12 (doze) meses, a contar da apresentação do ates-tado, não serão rateados e pagos ao Procurador do Município solicitante da licença, os valores tratados no art. 2º desta lei, salvo em razão de fé-rias regulamentadas, licença-prêmio por assiduidade, licença à gestante e adotante.\nParágrafo único. Serão igualmente excluídos do rateio e pagamento o Procurador do Município, que não esteja recebendo a distribuição igualitá-ria dos processos judiciais e administrativos, advindos para manifestação na Procuradoria Geral do Município, em razão de atribuição exercida em outro órgão ou setor, por período superior a 30 (trinta) dias no lapso tem-poral de 12 (doze) meses.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os Procuradores do Município que se encontram em licença com prazo superior a 30 (trinta) dias, ou que já usufruiu de 30 (trinta) dias de afastamento, salvo as exceções, contados do início do presente ano civil, estarão sujeitos aos efeitos da alteração do art. 3º da Lei Complementar nº 63, de 14 de fevereiro de 2006, imediatamente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nCáceres/MT, em 1º de novembro de 2022.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres SECRETARIA DE ADMINISTRAÇÃO DO MUNICÍPIO DE CÁCERES PORTARIA Nº 779 DE 21 DE OUTUBRO DE 2022.\nO SECRETÁRIO MUNICIPAL DE ADMINISTRAÇÃO, no uso das atribuições que lhe confere a Lei nº 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258 de 16 de dezembro de 2010 e o Decreto nº 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013, e:\nCONSIDERANDO os artigos 19, 20 e 21 da Lei Complementar nº 47, de 29 de setembro de 2003 e os artigos 18, 19 e 20 da Lei Complementar nº 48, de 05 de setembro de 2003;\nCONSIDERANDO o que consta no Memorando sob nº 38.918, de 21 de outubro de 2022;\nRESOLVE:\nArt. 1º Conceder a Progressão de Nível e Classe aos servidores de carreira do Município de Cáceres relacionados no anexo único da presente Portaria, em razão de nova habilitação específica alcançada e por tempo de serviços prestados, obedecendo aos critérios de promoção para cada Classe, no mês de OUTUBRO/2022.\nArt. 2º As despesas decorrentes desta Portaria correrão à conta do Elemento de Despesa Específico das respectivas Secretarias.\nArt. 3º Esta Portaria entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 21 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 189, de 1 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00185",
+   "short": "LC 185/2022",
+   "title": "Lei Complementar nº 185, de 30 de agosto de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1042",
+   "first_law": "lc-2022-00185",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-02",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/1042/lei_complementar_no_185_de_30_de_agosto_de_2022.pdf",
+     "sha256": "03d3acb1908c390cb71d85a03a8cd8d3ed888afc69abf3a5d2b7ae20daa62d12",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 185, DE 30 DE AGOSTO DE 2022 LEI COMPLEMENTAR Nº 185, DE 30 DE AGOSTO DE 2022 \"Altera dispositivos da Lei Complementar nº 48 de 05 de setembro de 2003, organizando a tabela salarial de Agente de Desenvolvimento do Saneamento Municipal (Nível Médio), composta pelos cargos de Operador de ETA, Encanador de Adutora e Agente de Consumo.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 5º, da Lei Complementar nº 48, de 05 de setembro de 2003, passa a vigorar acrescido de inciso VI, com a seguinte redação:\n\"Art.5º.......................................................................................................................................................................................................................................\n....\n(...)\nVI - Agente de Desenvolvimento do Saneamento Municipal (Nível Médio) é composto pelos cargos de Operador de ETA, Encanador de Adutora e Agente de Consumo.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os Agentes de Desenvolvimento do Saneamento Municipal serão remunerados conforme tabela salarial em anexo, a qual será incluída como \"Anexo VIII\" na Lei Complementar nº 48, de 05 de setembro de 2003, em consonância com as demais tabelas salariais acrescidas e/ou modificadas pela Lei Complementar nº 168 de 23 de dezembro de 2021.\n§1º Haja vista sua definição em tabela própria, os Agentes de Desenvolvimento do Saneamento Municipal ficam desvinculados de qualquer outra cate-goria profissional, especialmente das tabelas que se referem a Agente de Desenvolvimento Municipal, Apoio de Desenvolvimento Municipal e Agente de Arrecadação e Fiscalização Municipal.\n§2º Para todos os cargos que integram Agente de Desenvolvimento do Saneamento Municipal, exigir-se-á o nível de escolaridade Ensino Médio com-pleto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O art. 28, da Lei Complementar nº 48, de 05 de setembro de 2003, passa a vigorar acrescido de inciso VI, com a seguinte redação:\n\"Art.28......................................................................................................................................................................................................................................\n.........\n(...)\nVI - Piso salarial para o cargo de Agente de Desenvolvimento Municipal de Saneamento (Nível Médio), conforme anexo VIII.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O § 1º, do art. 29, da Lei Complementar nº 48, de 05 de setembro de 2003, passa a vigorar com a seguinte redação:\n\"Art.29......................................................................................................................................................................................................................................\n.............\n§ 1º (...) (...)\nIII - A composição salarial dos níveis de Agente de Desenvolvimento Municipal, Agente de Desenvolvimento do Saneamento Municipal e Agente de Arrecadação e Fiscalização Municipal, dar-se-á com a aplicação dos seguintes índices sobre o primeiro nível da classe A:\n(...)\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Compete ao Agente de Desenvolvimento do Saneamento Municipal (Nível Médio) do cargo:\nI- Operador de ETA: a) operar Estação de Tratamento de Água - ETA, conservando para seu pleno funcionamento; fazer consertos e manutenção dos equipamentos; b) cuidar dos acessórios e ferramentas que utiliza na execução de suas atividades, acompanhar a eficiência do tratamento de águas para destinação final; fazer vistorias na Estação de tratamento de água - ETA; c) verificar possíveis anormalidades no funcionamento do sistema; d) elaborar relatório técnico das atividades; e) responder por todas as atividades relacionadas à operação e manutenção dos sistemas de água existente no município; f) zelar pela manutenção, limpeza e conservação da estação de tratamento de água - ETA, do pátio e demais locais pertinentes à ETA, utilizando material de proteção e segurança; g) zelar pela limpeza e conservação das bombas, ligar quando necessário, ligar ramais domiciliares de água; h) promover a limpeza e desobstrução das redes de águas; i) executar conservação das redes de água, efetuar serviços de manutenção de equi-pamentos abastecendo-os lubrificando-os e executando pequenos reparos, para assegurar o seu bom funcionamento; j) manter organizados, limpos e conservados os materiais, máquinas, equipamentos e local da prestação do serviço; k) realizar a coleta do material, empregando técnicas e instrução adequadas, para proceder aos testes exames c amostras de laboratórios; l) elaborar relatório técnico e de dados estatísticos, anotando e reunindo os resultados dos exames e informações, para possibilitar consultas por outros órgãos; m) operar equipamentos e sistemas de informática e outros quando necessário ao exercício da atividade, dirigir veículos leves mediante autorização prévia quando necessária ao exercício da atividade; n) executar outras tarefas correlatas às acima descritas, a critério de seus superiores. II- Encanador de Adutora: a) executar serviços técnicos para assentar e conectar dutos e peças especiais; b) executar ligações de ramais domiciliares de água, instalar e reparar peças sanitárias; c) executar serviços especiais como montagem em conjuntos elevatórias, estações de tratamento de água e esgoto; d) executar serviços de construções de redes de águas, troca de ra-mais, ligações de água, vazamentos de cavaletes e reparos em geral; e) fazer as manutenções das redes; f) zelar pela conservação das ferramentas de trabalho; g) cumprir plantões nos serviços de manutenção; h) fazer troca de hidrômetro; i) fazer vistorias em geral em instalações hidráulicas internas e externas dos imóveis; j) proceder à interrupção do fornecimento de água quando necessário; k) executar tarefas correlatas a critério de seus superiores.\nIII - Agente de Consumo: a) auxiliar nos serviços de orientação ao consumidor e aferição de faturas; b) atendimento ao público; c) realizar cálculos matemáticos e financeiros: d) selecionar e conceituar multas, juros e taxas; e) ter noções sobre direito do consumidor, funcionamento do PROCON ou qualquer outro órgão de fiscalização e orientação do consumidor; f) recepcionar e orientar consumidores; g) montar processos e acompanhar tramita-ções de negociações; h) operações de computadores com conhecimento básico para operar sistema de informática; i) conhecer sobre as regras básicas de comportamento profissional para o trato diário com o público interno e externo e colegas de trabalho; j) zelar pelo patrimônio público; k) observar e cumprir os procedimentos determinados pelos Superiores; l) executar tarefas correlatas a critério de seus superiores.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O quadro dos cargos existentes por grupo de categoria do Anexo VI da Lei Complementar nº 48/2003, alterado pela Lei Complementar nº 168, de 23 de dezembro de 2021, viger-se-á na forma do Anexo II da presente Lei Complementar.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os cargos de Operador de ETA, Encanador de Adutora e Agente de Consumo, constantes na Lei Complementar nº 48 de 05 de setembro de 2003, ficam redistribuídos para as respectivas carreiras de nível médio da Lei Complementar nº 106 de 07 de outubro de 2015, passando a integrar o quadro de pessoal da Autarquia Águas do Pantanal, com base no art. 52 da Lei Complementar nº 25 de 27 de novembro de 1997, e no art. 5º da Lei Complementar nº 2.476, de 05 de maio de 2015.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei Complementar entra em vigor na data de sua publicação, ficando revogadas as disposições em contrário.\nCáceres/MT, 30 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 185, de 30 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-00184",
+   "short": "LC 184/2022",
+   "title": "Lei Complementar nº 184, de 26 de julho de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/1041",
+   "first_law": "lc-2022-00184",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-27",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/1041/lei_complementar_no_184_de_26_de_julho_de_2022.pdf",
+     "sha256": "7e56e4048f2d208228d08a75d9ae4ed5d2b4de781e50ed1ab2a885281d70cad4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 184, DE 26 DE JULHO DE 2022 \"Dispõe sobre a aplicação parcial do índice do piso salarial aos Profissionais do Magistério do Município de Cáceres/MT, na forma que espe-cifica, alterando anexos da Lei Complementar nº 47/2003.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reajustado em 4% (quatro por cento) o piso salarial do Profissional do Magistério do Município de Cáceres/MT, a título de aplicação parcial do Piso Salarial Nacional do Magistério definido pelo MEC, com efeito a partir de 1º de janeiro de 2022.\n§ 1º O reajuste será aplicado a partir do mês de julho de 2022.\n§ 2º O valor retroativo do reajuste, relativo aos meses de janeiro a junho de 2022, será quitado em 06 (seis) parcelas iguais e sucessivas, a iniciar em julho de 2022.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os Anexos I, II, III e IV, da Lei Complementar nº 047/2003, passam a vigorar conforme o ANEXO I da presente Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Permanecem vigentes as demais disposições da Lei Complementar nº 47/2003.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, em 26 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 184, de 26 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03086",
+   "short": "Lei 3086/2022",
+   "title": "Lei nº 3.086, de 17 de junho de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/425",
+   "first_law": "lei-2022-03086",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-27",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/425/lei_no_3.086_de_17_de_junho_de_2022.pdf",
+     "sha256": "ffe683cf034b88c056c034e8e9015dfb13f5d8508b7065070e4222c3b0422fd6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.086, DE 17 DE JUNHO DE 2022 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Administração, conforme ce-lebração do Termo de Convênio com o Consórcio Intermunicipal de Saúde do Oeste de Mato Grosso, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 60.000,00 (sessenta mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas da Se-cretaria Municipal de Administração, pela inclusão de Programa, catego-ria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes caracterís-ticas financeiras e funcional-programáticas:\nÓrgão:\n03 - SEC. MUNICIPAL DE ADMINISTRAÇÃO Unidade:\n01 - SEC. MUNICIPAL DE ADMINISTRAÇÃO Função:\n04 - Administração Subfunção:\n122 - Administração Geral Programa:\n1002 - Governança Pública Municipal Proj/Atividade:\n2.133 - TRANSFERÊNCIA DE RECURSOS AO CON-SÓRCIO INTERMUNICIPAL DE SAÚDE PARA EXECU-ÇÃO DE PERÍCIAS MÉDICAS Natureza da Despesa Fonte de Recursos Valor R$ 3.3.72.39 Outros Ser-viços de Terceiros-Pessoa Jurídica (1.500) Recursos não vinculados de Im-postos 60.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 2º decorrem da anulação parcial de dotação orçamentária, consoante o que dispõe o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, conforme discriminação:\nÓrgão:\n03 - SEC. MUNICIPAL DE ADMINIS-TRAÇÃO Unidade:\n01 - SEC. MUNICIPAL DE ADMINIS-TRAÇÃO Função:\n04 - Administração Subfunção:\n122 - Administração Geral Programa:\n1002 - Governança Pública Municipal Proj/Atividade:\n2.018 - MAN E ENC C/AS ATIV DA SECRE-TARIA DE ADMINISTRAÇÃO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Ter-ceiros - Pessoa Jurídica (1.500) Recursos não vincula-dos de Impostos 60.\n000,00\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.016, de 23 de dezembro de 2021-LOA/2022, Lei nº 3.015, de 23 de dezembro de 2021-LDO/2022 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 17 de junho de 2022.\nODENILSON JOSÉ DA SILVA Vice-prefeito Municipal (Decreto de Delegação de Poderes nº 438/2022) SECRETARIA DE ADMINISTRAÇÃO DO MUNICÍPIO DE CÁCERES PORTARIA Nº 373 DE 24 DE JUNHO DE 2022.\nA SECRETÁRIA MUNICIPAL DE ASSISTÊNCIA SOCIAL, no uso das atribuições que lhe confere a Lei nº 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153 de 01 de abril de 2013, e:\nCONSIDERANDO o que consta no Processo submetido ao memorando sob nº 21989, de 15 de junho de 2022;\nRESOLVE:\nArt. 1º Conceder licença para tratar de interesse particular, sem ônus, para a servidora, PRICILLA ALVES MORAES, Educadora-Orientadora Social, lotada na Secretaria Municipal de Assistência Social, pelo pe-ríodo de 30 de junho de 2022 a 29 de junho de 2024.\nArt. 2º Esta Portaria entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 24 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.086, de 17 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03085",
+   "short": "Lei 3085/2022",
+   "title": "Lei nº 3.085, de 17 de junho de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/426",
+   "first_law": "lei-2022-03085",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-27",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/426/lei_no_3.085_de_17_de_junho_de_2022.pdf",
+     "sha256": "299335fd5e36b98558a78795cc72f3eaf2c9c06acd50323ee61870b8368c7127",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.085, DE 17 DE JUNHO DE 2022 \"Autoriza o Poder Executivo Municipal, através da Secretaria Munici-pal de Administração, a firmar Convênio com o Consórcio Intermuni-cipal de Saúde do Oeste de Mato Grosso - CISOMT, para o fim especí-fico de contratação de profissionais de saúde (Médicos Peritos) para prestação de serviços especializados de Perícias Médicas, conforme demanda, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Poder Executivo Municipal, através da Secretaria Muni-cipal de Administração, a firmar Termo de Convênio junto ao Consórcio In-termunicipal de Saúde do Oeste de Mato Grosso - CISOMT, para o fim es-pecífico de contratação de profissionais de saúde (Médicos Peritos) para prestação de serviços especializados de Perícias Médicas, conforme de-manda.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O convênio a ser celebrado deverá ser instituído com o respectivo Plano de trabalho, e, ainda, descrevendo, expressamente, os deveres e obrigações das partes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes com a execução da presente Lei correrão à conta de dotações próprias, suplementadas, se necessário, ou por cré-ditos especiais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 17 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.085, de 17 de junho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03057",
+   "short": "Lei 3057/2022",
+   "title": "Lei nº 3.057, de 4 de maio de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/415",
+   "first_law": "lei-2022-03057",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-05",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/415/lei_no_3.057_de_04_de_maio_de_2022.pdf",
+     "sha256": "2766a0983e32eea66f468f3eb902f24819ee51e30ef50ccb9100d79ebbe7631b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.057, DE 04 DE MAIO DE 2022 \"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 2.662.154,00 (dois milhões seiscentos e sessenta e dois mil cento e cinquenta e quatro reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas pela inclusão de Programa, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programática:\nÓrgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n1.009 - AQUISIÇÃO DE AMBULÂNCIAS, VEÍCULOS UTILITÁ-RIOS E OUTROS TIPOS-MÉDIA E ALTA COMPLEXIDADE-MAC Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.52 Equipamentos e Material Perma-nente (2.621) Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Esta-dual 500.\n000,00 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n301 - Atenção Básica Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.023 - MAN E ENC C/AS ATIV DAS UNIDADES BÁSICAS DE SAÚDE-UBS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vantagens Fixas - Pessoal Civil 3.3.90.30 Material de Consumo (2.621) Transferências Fundo a Fundo de Recursos do SUS proveni-entes do Governo Estadual (2.621) Transferências Fundo a Fundo de Recursos do SUS proveni-entes do Governo Estadual 1.045.000,00 195.050,00 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.025 - MAN E ENC C/AS ATIV DA UNIDADE DE PRONTO ATENDIMENTO-UPA Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (2.621) Transferências Fundo a Fundo de Recur-sos do SUS provenientes do Governo Estadual 56.000,00 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.027 - MAN E ENC C/AS ATIV DO CENTRO ESPECIALIZADO DE REABILITAÇÃO-CER TIPO II Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (2.621) Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual 32.\n000,00 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.028 - MAN E ENC C/AS ATIV DO CENTRO DE ATENÇÃO PSICOSSOCIAL-CAPS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vantagens Fixas - Pesso-al Civil (2.621) Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual 117.\n000,00 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.031 - MAN E ENC C/AS ATIV DA CENTRAL DE REGULAÇÃO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (2.621) Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual 5.400,00 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n304 - Vigilância Sanitária Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.036 - MAN E ENC C/AS ATIV DA VIGILÂNCIA SANITÁRIA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.94 Indenizações e Restituições Traba-lhistas (2.621) Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Es-tadual 41.\n000,00 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n301 - Atenção Básica Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.040 - OPERACIIONALIZAÇÃO DO PROG SAÚDE BUCAL-ATENÇÃO BÁSICA Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (2.621) Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual 88.\n000,00 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n301 - Atenção Básica Programa:\n1003 - SAÚDE MAIS PERTO DE VOCÊ Proj/Atividade:\n2.043 - REPASSE DO PAICI AO CONSÓRCO INTERMUNICIPAL DE SAÚDE Natureza da Despesa Fonte de Recursos Valor R$ 3.3.71.70 Rateio Pela Participação em Consórcio Público (2.621) Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual 490.\n574,00 Órgão:\n05 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n301 - Atenção Básica Programa:\n1015 - COVID-ENFRENTAMENTO DA EMERGÊNCIA DE SAÚDE PÚBLICA DECORRENTE DO CORONAVÍRUS Proj/Atividade:\n2.044 - AÇÕES DE ENFRENTAMENTO À PANDEMIA DO CORONAVÍRUS NO ÂMBITO DO SUS-COVID19 Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (2.621-800) Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual/Recurso recebido para enfrentamento do Coronavírus 92.\n130,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.016, de 23 de dezembro de 2021-LOA/2022, Lei nº 3.015, de 23 de dezembro de 2021-LDO/2022 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 04 de maio de 2022.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal SECRETARIA DE ADMINISTRAÇÃO DO MUNICÍPIO DE CÁCERES DECRETO Nº. 301 DE 02 DE MAIO DE 2022.\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o Art. 74, Inciso VIII, da Lei Orgâni-ca Municipal, CONSIDERANDO o que consta submetido ao Memorando sob nº 15.684 de 02 de maio de 2022;\nDECRETA:\nArt. 1º Exonerar o senhor ALEX DE PAULA SANTOS do cargo em co-missão de Gerência de Controle de Transporte, da Secretaria Municipal de Infraestrutura e Logística, do município de Cáceres, Estado de Mato Gros-so, a partir de 03 de Abril de 2022.\nArt. 2º Este Decreto entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 02 de maio de 2022.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres WESLEY DE SOUSA LOPES Secretário Municipal de Infraestrutura e Logística.\nSECRETARIA DE ADMINISTRAÇÃO DO MUNICÍPIO DE CÁCERES DECRETO Nº. 298 DE 29 DE ABRIL DE 2022.\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o Art. 74, Inciso VIII, da Lei Orgâni-ca Municipal, CONSIDERANDO o que consta submetido ao Protocolo sob nº 11.508 de 28 de abril de 2022;\nDECRETA:\nArt. 1º Exonerar o senhor JOÃO VITOR MACEDO GALOSSI, do cargo de Gerência do Ambulatório da Criança, da Secretaria Municipal de Saúde, do município de Cáceres, Estado de Mato Grosso, com efeitos a partir 05 de maio de 2022.\nArt. 2º Este Decreto entrará em vigor na data da sua publicação, revogando-se as disposições em contrário.\nPrefeitura Municipal de Cáceres, 29 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.057, de 4 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03056",
+   "short": "Lei 3056/2022",
+   "title": "Lei nº 3.056, de 4 de maio de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/414",
+   "first_law": "lei-2022-03056",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-05",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/414/lei_no_3.056_de_04_de_maio_de_2022.pdf",
+     "sha256": "d264091f02e4064523fc65962d30bf89c06f59a7e56646b3195816839ad9a98f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.056, DE 04 DE MAIO DE 2022 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal Infraestrutura e Logística e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 4.000.000,00 (quatro milhões de reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas pela inclusão de Programa, categoria econômica, grupo de natureza de despe-sa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programática:\nÓrgão:\n07 - SEC. MUNICIPAL DE INFRAESTRUTU-RA E LOGÍSTICA Unidade:\n01 - SECRETARIA MUNICIPAL DE INFRA-ESTRUTURA E LOGÍSTICA Função:\n15 - Urbanismo Subfunção:\n452 - Serviços Urbanos Programa:\n1005 - INFRAESTRUTURA E MOBILIDADE URBANA E RURAL Proj/Atividade:\n2.062 - MAN E ENC C/OS SERVIÇOS E MELHO-RAMENTO DE INFRAESTRUTURAS URBANAS Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurí-dica (2.500) Recursos não Vinculados de Impostos 4.000.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.016, de 23 de dezembro de 2021-LOA/2022, Lei nº 3.015, de 23 de dezembro de 2021-LDO/2022 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 04 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.056, de 4 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03055",
+   "short": "Lei 3055/2022",
+   "title": "Lei nº 3.055, de 4 de maio de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/413",
+   "first_law": "lei-2022-03055",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-05",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/413/lei_no_3.055_de_04_de_maio_de_2022.pdf",
+     "sha256": "f9930df696bc176236dfbba2e065e675ed4bbeb1b2a75f78d063cf53d78d2bff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.055, DE 04 DE MAIO DE 2022 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal Esporte e Lazer e dá outras pro-vidências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 151.000,00 (cento e cinquenta e um mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas pela inclusão de Programa, categoria econômica, grupo de natureza de despe-sa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programática:\nÓrgão:\n12 - SEC. MUNICIPAL DE ESPORTE E LAZER Unidade:\n01 - SECRETARIA MUNICIPAL DE ES-PORTE E LAZER Função:\n27 - Desporto e Lazer Subfunção:\n122 - Administração Geral Programa:\n1009 - DESENVOLVIMENTO DO ES-PORTE MUNICIPAL Proj/Atividade:\n2.107 - MAN E ENC C/AS ATIV DA SECRETA-RIA MUNICIPAL DE ESPORTE E LAZER Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (2.500) Recursos não Vincula-dos de Impostos 100.\n500,00 3.3.90.31 Premiações Cultu-rais, Artísticas, Científicas, desp.\n(2.500) Recursos não Vincula-dos de Impostos 2.\n500,00 3.3.90.36 Outros Serviços de Terceiros - Pessoa Física (2.500) Recursos não Vincula-dos de Impostos 36.\n000,00 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (2.500) Recursos não Vincula-dos de Impostos 12.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.016, de 23 de dezembro de 2021-LOA/2022, Lei nº 3.015, de 23 de dezembro de 2021-LDO/2022 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 04 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.055, de 4 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03051",
+   "short": "Lei 3051/2022",
+   "title": "Lei nº 3.051, de 4 de maio de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/409",
+   "first_law": "lei-2022-03051",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-05",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/409/lei_no_3.051_de_04_de_maio_de_2022.pdf",
+     "sha256": "a18a6cb72119b3f0b8c73dd953bc9e778e1a63d47da62b58e2ca656e34c20aa5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.051, DE 04 DE MAIO DE 2022 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 2.005.269,27 (dois milhões cinco mil duzentos e sessenta e nove reais e vinte e sete centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas da Secretaria Municipal de Educação, pela inclusão de Programa, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, ele-mentos de despesas, fonte de recursos e terão as seguintes característi-cas financeiras e funcional-programáticas:\nÓrgão:\n06 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO INCLUSIVA DE QUALIDADE Proj/Ativida-de:\n1.010 - CONST, AMPL, REF E ADEQUAÇÕES DE UNIDADES ESCOLARES DE ENSINO FUNDAMENTAL Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Ins-talações (2.500.1001000) Recursos não Vinculados de Im-postos 552.\n715,65 4.4.90.51 Obras e Ins-talações (1.571) Transferências do Estado referentes a Convênios e Instrumentos Congêneres vinculados à Educação 1.452.\n553,62\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n1o serão cobertos com o SUPERÁVIT FINANCEIRO apurado em balan-ço patrimonial do exercício anterior bem como recursos do EXCESSO DE ARRECADAÇÃO.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.016, de 23 de dezembro de 2021-LOA/2022, Lei nº 3.015, de 23 de dezembro de 2021-LDO/2022 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCáceres/MT, 04 de maio de 2022.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal SECRETARIA DE ADMINISTRAÇÃO DO MUNICÍPIO DE CÁCERES DECRETO Nº303, DE 03/05/2022.\nAbre Crédito Adicional Suplementar e da outras providências.\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso e gozo de suas legais atribuições e de acordo com a Lei N.º 3.016/ 2021.\nDECRETA\nArt. 1º - Fica aberto o Crédito Adicional Suplementar nos termos do item III, parágrafo primeiro do Art. 43 da Lei n.º 4.320 de 17 de março de 1964, no valor de R$462.000,00 distribuídos as seguintes dotações:\n02 05 02 FUNDO MUNICIPAL DE SAÚDE 240 10.302.1003.2025.0000 MAN E ENC C/AS ATIV DA UNIDADE DE PRONTO ATENDIMENTO-UPA 150.000,00 3.3.90.30.00 MATERIAL DE CONSUMO F.R. Grupo: 1600.\n241 10.302.1003.2025.0000 MAN E ENC C/AS ATIV DA UNIDADE DE PRONTO ATENDIMENTO-UPA 102.000,00 3.3.90.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA F.R. Grupo: 1500.\n1118 10.302.1003.2025.0000 MAN E ENC C/AS ATIV DA UNIDADE DE PRONTO ATENDIMENTO-UPA 200.000,00 3.3.90.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA F.R. Grupo: 1600.\n02 06 01 SECRETARIA MUNICIPAL DE EDUCAÇÃO 383 12.122.1004.2046.0000 MAN E ENC C/AS ATIV DA SECRETARIA DE EDUCAÇÃO 10.000,00 3.3.90.14.00 DIÁRIAS - CIVIL F.R. Grupo: 1500.\nArt. 2º - Para cumprimento do artigo anterior e de acordo com o art. 43, parágrafo 1º inciso III da Lei Federal nº 4.320/64 ficam parcialmente anu-ladas as seguintes dotações orçamentárias:\n02 05 02 FUNDO MUNICIPAL DE SAÚDE 221 10.301.1003.2041.0000OPERACIONALIZAÇÃO DO PROG MAIS MÉDICOS -6.000,00 3.3.90.48.00 OUTROS AUXÍLIOS FINANCEIROS A PESSOAS FÍSICAS F.R. Grupo: 1500.\n321 10.302.1003.2034.0000MAN E ENC C/AS ATIV DO LABORATÓRIO MUNICIPAL -250.000,00 3.3.90.30.00 MATERIAL DE CONSUMO F.R. Grupo: 1600.\n323 10.302.1003.2034.0000MAN E ENC C/AS ATIV DO LABORATÓRIO MUNICIPAL -100.000,00 3.3.90.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA F.R. Grupo: 1600.\n327 10.302.1003.2042.0000CONTRIBUIÇÃO AO CONSÓRCIO INTER-MUNICIPAL DE SAÚDE -96.000,00 3.3.71.70.00 RATEIO PELA PARTICIPAÇÃO EM CONSÓRCIO PÚBLICO F.R. Grupo: 1500.\n02 06 01 SECRETARIA MUNICIPAL DE EDUCAÇÃO 402 12.122.1004.2049.0000MAN E ENC C/AS ATIV DO ARMAZÉM DA DISTRIBUIÇÃO DA ALIMENTAÇÃO ESCOLAR -10.000,00 3.3.90.34.00 OUTRAS DESP.PESSOAL DEC. CONTRATOS TERCEIRIZ.\nF.R. Grupo: 1500.\nArt. 3º - Este decreto entrará em vigor na data de sua publicação.\nArt. 4° - Revogam-se as disposições em contrário.\nPREFEITURA MUNICIPAL DE CÁCERES-MT, 03 DE ABRIL DE 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.051, de 4 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03050",
+   "short": "Lei 3050/2022",
+   "title": "Lei nº 3.050, de 4 de maio de 2022",
+   "url": "https://sapl.caceres.mt.leg.br/norma/408",
+   "first_law": "lei-2022-03050",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-05",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2022/408/lei_no_3.050_de_04_de_maio_de_2022.pdf",
+     "sha256": "d264091f02e4064523fc65962d30bf89c06f59a7e56646b3195816839ad9a98f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.050, DE 04 DE MAIO DE 2022 \"Dispõe sobre autorização para abertura de Crédito Adicional Especi-al em favor da Secretaria Municipal de Agricultura e Desenvolvimento Econômico, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 440.382,00 (quatrocentos e quarenta mil e trezentos e oitenta e dois reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas, pela inclusão de Programa, categoria econômica, grupo de natureza de despe-sa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n10 - SEC. MUNICIPAL DE AGRICULTURA E DESENVOLVIMENTO ECONOMICO Unidade:\n01 - SECRETARIA MUN DE AGRICULTU-RA E DESENVOLVIMENTO ECONOMICO Função:\n20 - Agricultura Subfunção:\n606 - Extensão Rural Programa:\n1007 - DESENVOLVIMENTO AGRO-SÓCIO-ECONÔMICO Proj/Atividade:\n1.056 - REALIZAÇÃO DE EVENTOS DA AGRI-CULTURA FAMILIAR Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (1.701) Outras Transferências de Convênios ou Instrumentos - Esta-do 377.\n500,00 3.3.90.32 Material, Bem ou Serviço para Distribuição Gratuito (1.701) Outras Transferências de Convênios ou Instrumentos - Esta-do 22.\n500,00 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (1.500) Recursos não vinculados de Impostos 40.\n382,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 2º decorrem da anulação parcial de dotação orçamentária, consoante o que dispõe o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, conforme discriminação:\nÓrgão:\n10 - SEC. MUNICIPAL DE AGRICULTURA E DESENVOLVIMENTO ECONOMICO Unidade:\n01 - SECRETARIA MUN DE AGRICULTURA E DESENVOLVIMENTO ECONOMICO Função:\n20 - Agricultura Subfunção:\n122 - Administração Geral Programa:\n1007 - DESENVOLVIMENTO AGRO-SÓCIO-ECONÔMICO Proj/Atividade:\n2.072 - MAN E ENC C/AS ATIV DA SECRETARIA DE AGRICULTURA E DESENVOLVIMENTO ECONÔMICO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurí-dica (1.500) Recursos não vinculados de Impostos 40.\n382,00 Órgão:\n08 - SEC. MUNICIPAL DE TURISMO E CUL-TURA Unidade:\n01 - SEC. MUNICIPAL DE TURISMO E CUL-TURA Função:\n23 - Comércio e Serviços Subfunção:\n695 - Turismo Programa:\n1006 - Promoção e Fomento do Turismo e da Cultura Cacerense Proj/Atividade:\n1.029 - PROMOÇÃO DO TURISMO, ECOTURIS-MO, FESTIVAIS, FEIRAS E OUTROS EVENTOS Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.31 Premiações Cul-turais, Artísticas, Científi-cas, Des (1.701) Outras Transferências de Convênios ou Instrumentos - Esta-do 100.\n000,00 3.3.90.32 Material, Bem ou Serviço para Distribuição Gratuito (1.701) Outras Transferências de Convênios ou Instrumentos - Esta-do 100.\n000,00 Órgão:\n08 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SEC. MUNICIPAL DE TURISMO E CULTURA Função:\n13 - Cultura Subfunção:\n392 - Difusão Cultural Programa:\n1006 - Promoção e Fomento do Turismo e da Cultura Cacerense Proj/Atividade:\n1.030 - PROMOÇÃO DA CULTURA, FESTIVAIS, FEIRAS E OUTROS EVENTOS Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (1.701) Outras Transferências de Convênios ou Instrumentos - Esta-do 200.\n000,00\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.016, de 23 de dezembro de 2021-LOA/2022, Lei nº 3.015, de 23 de dezembro de 2021-LDO/2022 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 04 de maio de 2022.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal PROCURADORIA GERAL DO MUNICIPIO LEI Nº 3.056, DE 04 DE MAIO DE 2022 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal Infraestrutura e Logística e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 4.000.000,00 (quatro milhões de reais).\nArt. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas pela inclusão de Programa, categoria econômica, grupo de natureza de despe-sa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programática:\nÓrgão:\n07 - SEC. MUNICIPAL DE INFRAESTRUTU-RA E LOGÍSTICA Unidade:\n01 - SECRETARIA MUNICIPAL DE INFRA-ESTRUTURA E LOGÍSTICA Função:\n15 - Urbanismo Subfunção:\n452 - Serviços Urbanos Programa:\n1005 - INFRAESTRUTURA E MOBILIDADE URBANA E RURAL Proj/Atividade:\n2.062 - MAN E ENC C/OS SERVIÇOS E MELHO-RAMENTO DE INFRAESTRUTURAS URBANAS Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurí-dica (2.500) Recursos não Vinculados de Impostos 4.000.\n000,00\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\nArt. 4º O Crédito Adicional Especial passa a integrar a Lei nº 3.016, de 23 de dezembro de 2021-LOA/2022, Lei nº 3.015, de 23 de dezembro de 2021-LDO/2022 e Lei nº 3.014, de 23 de dezembro de 2021-PPA-Quadriênio 2022-2025.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 04 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.050, de 4 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
