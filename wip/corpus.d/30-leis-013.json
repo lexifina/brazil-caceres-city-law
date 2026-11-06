@@ -1,0 +1,1534 @@
+{
+ "country": {
+  "code": "BR-MT-CACERES",
+  "name": "Cáceres",
+  "slug": "brazil-caceres-city",
+  "lang": "pt",
+  "tz": "America/Cuiaba",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cáceres (SAPL)",
+   "email": "sapl@caceres.mt.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cáceres, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caceres.mt.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "22 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2020-00152": {
+   "label": "Lei Complementar nº 152, de 15 de junho de 2020",
+   "title": "\"Altera a Lei Complementar nº 25, de 27 de novembro de 1997. Dispõe sobre o Regime Jurídico dos Servidores Públicos do Município de Cáceres.\"",
+   "kind": "law",
+   "enacted": "2020-06-15",
+   "published": "2020-06-16",
+   "url": "https://sapl.caceres.mt.leg.br/norma/16",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02868": {
+   "label": "Lei nº 2.868, de 19 de maio de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-05-19",
+   "published": "2020-05-21",
+   "url": "https://sapl.caceres.mt.leg.br/norma/94",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02866": {
+   "label": "Lei nº 2.866, de 19 de maio de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-05-19",
+   "published": "2020-05-21",
+   "url": "https://sapl.caceres.mt.leg.br/norma/92",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02864": {
+   "label": "Lei nº 2.864, de 13 de maio de 2020",
+   "title": "Dispõe sobre autorização para abertura de crédito adicional especial em favor da Secretaria Municipal de Educação e dá Outras Providências.",
+   "kind": "law",
+   "enacted": "2020-05-13",
+   "published": "2020-05-15",
+   "url": "https://sapl.caceres.mt.leg.br/norma/97",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02861": {
+   "label": "Lei nº 2.861, de 5 de maio de 2020",
+   "title": "Dispõe sobre a obrigatoriedade do uso de máscaras como medida não farmacológica para evitar a disseminação do novo corona vírus (COVID-19) nos estabelecimentos públicos e privados no âmbito do Município de Cáceres e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-05-05",
+   "published": "2020-05-08",
+   "url": "https://sapl.caceres.mt.leg.br/norma/89",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02860": {
+   "label": "Lei nº 2.860, de 24 de abril de 2020",
+   "title": "Projeto de Lei nº 51, de 07 de outubro de 2019, que dispõe sobre a doação de um lote de terreno urbano integrante do Patrimônio Municipal, ao Estado de Mato Grosso, e dá outras providências, apenso.",
+   "kind": "law",
+   "enacted": "2020-04-24",
+   "published": "2020-04-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/88",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02859": {
+   "label": "Lei nº 2.859, de 24 de abril de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde e dá outras providências",
+   "kind": "law",
+   "enacted": "2020-04-24",
+   "published": "2020-04-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/87",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02858": {
+   "label": "Lei nº 2.858, de 15 de abril de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação.",
+   "kind": "law",
+   "enacted": "2020-04-15",
+   "published": "2020-04-16",
+   "url": "https://sapl.caceres.mt.leg.br/norma/86",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02857": {
+   "label": "Lei nº 2.857, de 15 de abril de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-04-15",
+   "published": "2020-04-16",
+   "url": "https://sapl.caceres.mt.leg.br/norma/85",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02856": {
+   "label": "Lei nº 2.856, de 15 de abril de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-04-15",
+   "published": "2020-04-16",
+   "url": "https://sapl.caceres.mt.leg.br/norma/84",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02855": {
+   "label": "Lei nº 2.855, de 15 de abril de 2020",
+   "title": "Projeto de Lei nº 020, de 25 de março de 2020, que Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação.",
+   "kind": "law",
+   "enacted": "2020-04-15",
+   "published": "2020-04-16",
+   "url": "https://sapl.caceres.mt.leg.br/norma/83",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02854": {
+   "label": "Lei nº 2.854, de 15 de abril de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação.",
+   "kind": "law",
+   "enacted": "2020-04-15",
+   "published": "2020-04-16",
+   "url": "https://sapl.caceres.mt.leg.br/norma/82",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02850": {
+   "label": "Lei nº 2.850, de 7 de abril de 2020",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Infraestrutura e Logística.\"",
+   "kind": "law",
+   "enacted": "2020-04-07",
+   "published": "2020-04-08",
+   "url": "https://sapl.caceres.mt.leg.br/norma/78",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02849": {
+   "label": "Lei nº 2.849, de 7 de abril de 2020",
+   "title": "Dispõe sobre autorização para abertura de Créditos Adicionais Suplementares até o limite de 15% das despesas fixadas pela LOA - Lei Orçamentária Anual, no exercício de 2020 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-04-07",
+   "published": "2020-04-08",
+   "url": "https://sapl.caceres.mt.leg.br/norma/77",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02848": {
+   "label": "Lei nº 2.848, de 31 de março de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde.",
+   "kind": "law",
+   "enacted": "2020-03-31",
+   "published": "2020-04-01",
+   "url": "https://sapl.caceres.mt.leg.br/norma/76",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02847": {
+   "label": "Lei nº 2.847, de 31 de março de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde.",
+   "kind": "law",
+   "enacted": "2020-03-31",
+   "published": "2020-04-01",
+   "url": "https://sapl.caceres.mt.leg.br/norma/75",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02844": {
+   "label": "Lei nº 2.844, de 30 de março de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-03-30",
+   "published": "2020-04-01",
+   "url": "https://sapl.caceres.mt.leg.br/norma/72",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02843": {
+   "label": "Lei nº 2.843, de 30 de março de 2020",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assistência Social e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2020-03-30",
+   "published": "2020-04-01",
+   "url": "https://sapl.caceres.mt.leg.br/norma/71",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02842": {
+   "label": "Lei nº 2.842, de 18 de março de 2020",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Turismo e Cultura e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2020-03-18",
+   "published": "2020-03-20",
+   "url": "https://sapl.caceres.mt.leg.br/norma/70",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02841": {
+   "label": "Lei nº 2.841, de 18 de março de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação.",
+   "kind": "law",
+   "enacted": "2020-03-18",
+   "published": "2020-03-20",
+   "url": "https://sapl.caceres.mt.leg.br/norma/69",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2020-00151": {
+   "label": "Lei Complementar nº 151, de 18 de março de 2020",
+   "title": "Institui o Código de Ética aplicável aos servidores públicos da Prefeitura Municipal de Cáceres.",
+   "kind": "law",
+   "enacted": "2020-03-18",
+   "published": "2020-03-20",
+   "url": "https://sapl.caceres.mt.leg.br/norma/67",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2020-00149": {
+   "label": "Lei Complementar nº 149, de 15 de janeiro de 2020",
+   "title": "Dispõe sobre a alteração do Regime de Jornada de Trabalho dos ocupantes do cargo efetivo de Vigia da Câmara Municipal de Cáceres previsto na Lei Complementar n° 111/2017 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-01-15",
+   "published": "2020-01-16",
+   "url": "https://sapl.caceres.mt.leg.br/norma/65",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2020-00152",
+   "short": "LC 152/2020",
+   "title": "Lei Complementar nº 152, de 15 de junho de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/16",
+   "first_law": "lc-2020-00152",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-06-16",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/16/lei_complementar_no_152_de_15_de_junho_de_2020.pdf",
+     "sha256": "885f57d59a79548e23c886c5411712b995828050dc59f9bef05e6e1b018045d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 152 DE 15 DE JUNHO DE 2020 \"Altera a Lei Complementar nº 25, de 27 de novembro de 1997, que \"Dis-põe sobre o Regime Jurídico dos Servidores Públicos do Município de Cá-ceres.\"\nO VICE-PRESIDENTE DA CÂMARA MUNICIPAL DE CÁCERES, ESTA-DO DE MATO GROSSO, no uso de suas atribuições legais, especifica-mente prevista no artigo 53, § 8º do da Lei Orgânica Municipal, e artigo 26, inciso I, do Regimento Interno da Câmara Municipal de Cáceres/MT, faz saber que a Câmara Municipal de Cáceres-MT. aprovou e eu promulgo a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 25, de 27 de novembro de 1997, que \"Dis-põe sobre o Regime Jurídico dos Servidores Públicos do Município de Cá-ceres\" passa a vigorar com as seguintes alterações e inclusões:\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "Art. 69. .......................\n....................................\n§ 3º As férias poderão ser parceladas em até 03 (três) etapas, se assim requeridas pelo servidor, sendo que cada período não poderá ser inferior a 10 (dez) dias.\n§ 4º Em caso de fracionamento, o terço constitucional de férias deverá ser pago integralmente de uma só vez no primeiro período de férias.\n.....................................\n"
+      },
+      "art-0092": {
+       "label": "Art. 92",
+       "kind": "article",
+       "text": "Art. 92. Para amamentar o próprio filho, até a idade de 1 (um) ano, a ser-vidora lactante terá direito, durante a jornada de trabalho, a 01 (uma) ho-ra para amamentar no local de trabalho, que poderá ser parcelada em 02 (dois) períodos de 30'' (trinta minutos).\n"
+      },
+      "art-0093": {
+       "label": "Art. 93",
+       "kind": "article",
+       "text": "Art. 93. O servidor que adotar ou obtiver guarda judicial para fins de ado-ção de criança ou adolescente é aplicável o prazo do art. 91, caput.\n..................\n"
+      },
+      "art-0101": {
+       "label": "Art. 101",
+       "kind": "article",
+       "text": "Art. 101. ......................\n....................................\n§ 3º O servidor poderá requerer oportunamente o gozo da licença-prêmio ao superior imediato, por inteiro ou em parcelas não inferiores a 30 (trinta) dias.\n§ 4º A licença somente poderá ser interrompida por motivos de calamidade pública, comoção interna, convocação para júri, serviço militar ou eleitoral ou por motivo superior de interesse público.\n"
+      },
+      "art-0179": {
+       "label": "Art. 179",
+       "kind": "article",
+       "text": "Art. 179. ......................\n....................................\nXIII - participar de gerência ou administração de sociedade privada, perso-nificada ou não personificada, exercer o comércio, exceto na qualidade de acionista cotista ou comanditário;\n.................................…\n"
+      },
+      "art-0199": {
+       "label": "Art. 199",
+       "kind": "article",
+       "text": "Art. 199. Detectada a qualquer tempo a acumulação ilegal de cargos, em-pregos ou funções públicas, a autoridade a que se refere o art. 209 noti-ficará o servidor, por intermédio de sua chefia imediata, para apresentar opção no prazo improrrogável de dez dias, contados da data da ciência e, na hipótese de omissão, adotará procedimento sumário para a sua apu-ração e regularização imediata, cujo processo administrativo disciplinar se desenvolverá nas seguintes fases:\n- instauração, com a publicação do ato que constituir a comissão, a ser composta por dois servidores estáveis, e simultaneamente indicar a auto-ria e a materialidade da transgressão objeto da apuração;\n- instrução sumária, que compreende indiciação, defesa e relatório;\n- julgamento.\n§ 1º A indicação da autoria de que trata o inciso I dar-se-á pelo nome e matrícula do servidor, e a materialidade pela descrição dos cargos, empre-gos ou funções públicas em situação de acumulação ilegal, dos órgãos ou entidades de vinculação, das datas de ingresso, do horário de trabalho e do correspondente regime jurídico.\n§ 2º A comissão lavrará, até três dias após a publicação do ato que a cons-tituiu, termo de indiciação em que serão transcritas as informações de que trata o parágrafo anterior, bem como promoverá a citação pessoal do ser-vidor indiciado, ou por intermédio de sua chefia imediata, para, no prazo de cinco dias, apresentar defesa escrita, assegurando-se lhe vista do pro-cesso na repartição, observado o disposto nos arts. 227 e 230.\n§ 3º Apresentada a defesa, a comissão elaborará relatório conclusivo quanto à inocência ou à responsabilidade do servidor, em que resumirá as peças principais dos autos, opinará sobre a licitude da acumulação em exame, indicará o respectivo dispositivo legal e remeterá o processo à au-toridade instauradora, para julgamento.\n§ 4º No prazo de cinco dias, contados do recebimento do processo, a auto-ridade julgadora proferirá a sua decisão, aplicando-se, quando for o caso, o disposto no art. 206.\n§ 5º A opção pelo servidor até o último dia de prazo para defesa configura-rá sua boa-fé, hipótese em que se converterá automaticamente em pedido de exoneração do outro cargo.\n§ 6º Caracterizada a acumulação ilegal e provada a má-fé, aplicar-se-á a pena de demissão, destituição ou cassação de aposentadoria ou disponi-bilidade em relação aos cargos, empregos ou funções públicas em regime de acumulação ilegal, hipótese em que os órgãos ou entidades de vincu-lação serão comunicados.\n§ 7º O prazo para a conclusão do processo administrativo disciplinar sub-metido ao rito sumário não excederá trinta dias, contados da data de pu-blicação do ato que constituir a comissão, admitida a sua prorrogação por igual período, quando as circunstâncias o exigirem.\n....................................…\n"
+      },
+      "art-0266-a": {
+       "label": "Art. 266-A",
+       "kind": "article",
+       "text": "Art. 266-A. Fica facultado a Administração Pública Municipal a rescisão unilateral dos contratos temporários para as hipóteses de afastamento su-perior a 15 (quinze) dias, bem como por ocasião da concessão das licen-ças de que trata o Título IV, Capítulo I, Seção III, desta lei, que ultrapasse o prazo de 15 (quinze) dias, ressalvada a licença a gestante e adotante.\nArt. 2º Mantêm-se as demais cominações legais.\nArt. 3º Esta Lei Complementar entre em vigor na data de sua publicação.\nCâmara Municipal de Cáceres - MT, 15 de junho de 2020.\nWagner Sales Do Couto Vice-Presidente CÂMARA MUNICIPAL DE CÁCERES PORTARIA Nº 079/2020 \"Dispõe sobre a concessão de Licença-prêmio por assiduidade a ser-vidora JOSEANE ALVES DA SILVA LATORRACA, e dá outras provi-dências.\"\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso de suas prerrogativas legais e regimentais e de acordo com o Art. 101, da Lei Complementar nº 25 de 27 de novembro de 1997:\nConsiderando o que consta no referente Processo submetido ao Proto-colo sob nº 1277, de 01 de junho de 2020, desta Casa Legislativa.\nR E S O L V E:\nArt. 1º Conceder a Servidora JOSEANE ALVES DA SILVA LATORRA-CA, matrícula nº 134, ocupante do cargo de Auxiliar de Serviços Gerais da Câmara Municipal de Cáceres-MT, 30 (trinta) dias de Licença-prêmio por assiduidade, referente ao período de 2015/2020, a partir do dia 15 de junho de 2020, devendo retornar as suas atividades laborais no dia 15 de julho de 2020.\nArt. 2º Esta Portaria entra em vigor a partir de sua publicação.\nRegistrada e Publicada, Cumpra-se.\nCâmara Municipal de Cáceres-MT, 15 de junho de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 152, de 15 de junho de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02868",
+   "short": "Lei 2868/2020",
+   "title": "Lei nº 2.868, de 19 de maio de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/94",
+   "first_law": "lei-2020-02868",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-05-21",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/94/lei_no_2.868_de_19_de_maio_de_2020.pdf",
+     "sha256": "aaec275cd3fb39c34ce82b59cb07c1f45c7817fb15cff557f2fb7d0b208ecffb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.868, DE 19 DE MAIO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 2.613,90 (dois mil seiscentos e treze reais e noventa centa-vos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de projeto, categoria econômica, grupo de natureza de des-pesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade: 1.078 - CONSTRUCAO E/OU AMPLIACAO DE QUADRAS ES-COLARES Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (101) Receita de Impostos e de Transferências de Impostos -Educação 2.\n613,90\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n2o decorre da anulação parcial de dotação orçamentária, de acordo com o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, con-forme discriminação:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.075 - REFORMA, AMPLIACAO OU ADEQUACAO DE UNIDADES ESCOLARES - EF Natureza da Despe-sa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (101) Receita de Impostos e de Transferênci-as de Impostos - Educação 2.\n613,90\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 19 de maio de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.868, de 19 de maio de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02866",
+   "short": "Lei 2866/2020",
+   "title": "Lei nº 2.866, de 19 de maio de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/92",
+   "first_law": "lei-2020-02866",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-05-21",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/92/lei_no_2.866_de_19_de_maio_de_2020.pdf",
+     "sha256": "fff74028d53973d5aacbb03ec1e692a8719de193550be6706720e2f1df297f1d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.866, DE 19 DE MAIO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Saúde e dá outras providên-cias.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 523.506,00 (quinhentos e vinte três mil e quinhentos e seis re-ais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Saúde, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n301 - Atenção Básica Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n2.029 - MANUT. E ENC. C/ AS ATIVIDADES DAS UNIDA-DES BASICAS DE SAUDE - UBS Natureza da Despe-sa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (342) Transferência de Recursos do Sistema Único de Saúde - SUS -Estado 203.\n297,00 Órgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1009 - ASSISTENCIA SOCIAL Proj/Atividade:\n2.037 - MANUT. E ENC. DAS ATIVIDADES CEN-TRO DE ATENC. PSICO-SOCIAL CAPS I Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Con-sumo (342) Transferência de Recursos do Sistema Único de Saúde - SUS -Es-tado 78.\n000,00 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurí-dica (342) Transferência de Recursos do Sistema Único de Saúde - SUS -Es-tado 30.\n000,00 Órgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n2.146 - MANUT. E ENC. C/ AS ATIVIDADES DO CENTRO DE REAB. TIPO II Natureza da Despe-sa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (342) Transferência de Recursos do Sistema Único de Saúde - SUS -Estado 30.\n000,00 Órgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Ativida-de:\n2.221 - MANUT. C/ PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE HOSP. E AMB. E DO LABORATÓRIO MUNI-CIPAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Ma-terial de Con-sumo (342) Transferência de Recursos do Sistema Úni-co de Saúde - SUS -Estado 57.\n500,00 Órgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n303 - Suporte Profilático e Terapêutico Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n2.054 - MANUT. C/AS ATIVIDADES DA ASSISTÊNCIA FARMACÊUTICA BÁSICA Natureza da Despe-sa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (342) Transferência de Recursos do Sistema Único de Saúde - SUS -Estado 124.\n709,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 19 de maio de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PORTARIA Nº. 306 DE 15 DE MAIO DE 2020.\nA SECRETÁRIA MUNICIPAL DE EDUCAÇÃO no uso das atribuições que lhe confere a Lei nº. 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº. 098, de 24 de feve-reiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013, e:\nCONSIDERANDO o art. 67 de Lei 8.666, de 21 de junho de 1993, onde determina que a execução dos Contratos seja acompanhada e fiscalizada por um representante da Administração Pública;\nCONSIDERANDO o que consta no Processo submetido ao Memorando sob nº 15.924, de 14 de maio de 2020, RESOLVE:\nArt.1º Designar a servidora AMANDA LORRAYNE VIEIRA DE AGUIAR, em substituição à senhora CLARISSA SILVEIRA, como responsável pela fiscalização e controle do contrato relacionado abaixo, com efeitos desde 06 de maio de 2020.\nNº Con-trato Contratado Objeto Data Assi-natura Contrato Vigência COOPERATIVA AGROPECUÁRIA DE PRODUTO-RES DA AGRI-CULTURA FAMI-LIAR - COOPFA-MI A aquisição de Gêneros Alimentícios provenientes da Agricultura Familiar pa-ra compor o cardápio da alimentação escolar duran-te o ano letivo de 2020, pa-ra todos os alunos matri-culados na rede de ensi-no municipal e visando atender aLei nº 11.947/ 2009.\n23/04/20 12 me-ses\n§ 1º A servidora acima designada deverá acompanhar e fiscalizar a execu-ção do Contrato, bem como, registrar detalhadamente por escrito todas as ocorrências, encaminhá-las à Secretaria de Educação e determinar o que for necessário para a regularização.\n§ 2º Os casos em que excederem a competência da servidora responsável pela fiscalização, deverá ser repassado ao Gestor da Pasta, para a adoção das providências necessárias.\nArt.2º Esta Portaria entrará em vigor na data da sua publicação.\nPrefeitura Municipal de Cáceres, 15 de maio de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.866, de 19 de maio de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02864",
+   "short": "Lei 2864/2020",
+   "title": "Lei nº 2.864, de 13 de maio de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/97",
+   "first_law": "lei-2020-02864",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-05-15",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/97/lei_no_2.864_de_13_de_maio_de_2020.pdf",
+     "sha256": "671f4d8ac4fefefee89dee155c057d6546ed6dfb15f51cd6432745ccb1ec3912",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.864, DE 13 DE MAIO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 498.006,07 (quatrocentos e noventa e oito mil seis reais e sete centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n365 - Educação Infantil Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.274 - CONSTRUCAO, AMPLIACAO OU REFORMA DE UNI-DADES ESCOLARES - EDUCAÇÃO INFANTIL Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.52 Obras e Instalações (322) Transferências de Convênios ou Contra-tos de Repasse - Educação 498.\n006,07\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 13 de maio de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.864, de 13 de maio de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02861",
+   "short": "Lei 2861/2020",
+   "title": "Lei nº 2.861, de 5 de maio de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/89",
+   "first_law": "lei-2020-02861",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-05-08",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/89/lei_no_2.861_de_05_de_maio_de_2020.pdf",
+     "sha256": "1ddb827191951579ded1d5bc83f09004f5ecb410f6c6221d7866497e926050bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.861, DE 05 DE MAIO DE 2020 \"Dispõe sobre a obrigatoriedade do uso de máscaras como medida não farmacológica para evitar a disseminação do novo coronavírus (COVID-19) nos os estabelecimentos públicos e privados no âmbito do Município de Cáceres e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Enquanto vigente o estado de calamidade pública, declarado atra-vés do Decreto Estadual nº 424, de 25 de março de 2020, os estabeleci-mentos públicos e privados ficam obrigados a exigir o uso de máscara de proteção facial por seus funcionários, colaboradores e clientes, como con-dição de acesso e permanência às suas dependências.\nParágrafo único. À população em geral recomenda-se o uso preferencial de máscaras caseiras, que podem ser produzidas conforme orientações constantes na Nota Informativa nº 3/2020-CGGAP/SAPS/MS, disponível na página do Ministério da Saúde (www.saude.gob.br).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento à determinação do art. 1º ensejará aplicação de multa aos estabelecimentos comerciais:\nI - multa equivalente a R$ 80,00 (oitenta reais) por pessoa flagrada, na primeira infração;\nII - multa equivalente a R$ 160,00 (cento e sessenta reais) em caso de reincidência;\nIII - interdição do estabelecimento, enquanto perdurar a medida sanitária, no caso de cometimento da terceira infração;\nIV - cancelamento do alvará de funcionamento, no caso de descumpri-mento da interdição.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Compete à Vigilância Sanitária Municipal promover a fiscalização do cumprimento do disposto nesta Lei, bem como a aplicação das puni-ções cabíveis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os recursos provenientes da penalidade prevista no art. 2º desta Lei reverter-se-ão ao Fundo Municipal de Saúde, para o enfrentamento da COVID19.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 05 de maio de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO AVISO DE RESULTADO DE LICITAÇÃO - HOMOLOGAÇÃO PREGÃO ELETRÔNICO N° 19-2020 COM REGISTRO DE PREÇO POR MENOR PREÇO POR ITEM Interessada: Prefeitura Municipal de Cáceres - MT Objeto: Registro de preço para contratação de Serviços de inserção e re-moção de plotagens em veículos para Prefeitura de Cáceres, personali-zação de veículos nas laterais e traseiras em adesivo, impressão digital e recorte eletrônico, de acordo com as quantidades e especificações cons-tantes no Termo de Referência.\nEmpresa Vencedora:\nM. C. PEREIRA RIBEIRO - ME - CNPJ: 06.911.966/0001-67 - Valor To-tal de R$ 71.012,50 (setenta e um mil e doze reais e cinquenta centa-vos).\nObservação: Observação: A pasta contendo o Edital e seus anexos po-derão ser obtidos, na Prefeitura de Cáceres-MT, situada à Av. Brasil nº 119, CEP: 78210.906, ou baixadas no portal http://www.caceres.mt.gov/li-citacao/ e na plataforma https://www.comprasgovernamentaisll.org.br/.\nPrefeitura de Cáceres-MT, 07 de maio de 2020.\nDébhora Belussi PREGOEIRA OFICIAL Portaria nº 056/2020 SECRETARIA MUNICIPAL DE EDUCAÇÃO ADITIVO Nº 31 ADITIVO DE PRORROGAÇÃO DE CONTRATO TEMPORÁRIO ABRIL 2020/SME EMENTA: ADITIVO CONTRATUAL - PROCESSOS SELETIVO SIMPLIFICADO DE PROVAS E TÍTULOS N° 003/2019 Celebram as partes o presente Aditivo de Prorrogação do Contrato nº186 , firmado entre o Município de Cáceres, inscrito no CNPJ sob n° 03.214.145/ 0001-83, neste ato representado pela Secretária Municipal de Educação, LUZINETE JESUS DE OLIVEIRA TOLOMEU, ora denominada contratan-te, e senhor(a) LOURDES CARDOSO BATISTA denominado(a) contrata-do(a), no cargo de auxiliar de serviços gerais para exercer sua função E.M Tancredo Neves, em substituição a servidora Eva Margarete Estevão que está em readaptação de função, pelas Clausulas a seguir:\nArt. 1º) Fica o presente Contrato Temporário de Prestação de Serviço pror-rogado a partir de 06/05/2020 até 05/10/2020 e poderá extinguir com fun-damentos previsto na Lei 1931/2005.\nArt.2° O presente Aditivo Contratual poderá ser rescindido a qualquer tem-po por interesse da administração pública com fundamento na Lei 1931/ 2005, que dispõe sobre a contratação por tempo determinado para aten-der à necessidade temporária de excepcional interesse público.\nParágrafo único- Haverá a rescisão antecipada prevista nesta clausula em caso de concurso público, tão logo seja preenchida vaga por servidor efeti-vo regularmente aprovado aplicando-se na hipótese deste artigo as regras da Lei mencionada no caput.\nArt.3° Todas as demais cláusulas do Contrato Principal permanecerão em vigor, as quais haverão de ser interpretadas à luz das modificações intro-duzidas pelo presente aditivo.\nArt.4° Por estarem, assim, justas e contratadas, assinam o presente em vias de igual teor e forma, juntamente com as testemunhas abaixo.\nCáceres, 15 de Abril de 2020\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.861, de 5 de maio de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02860",
+   "short": "Lei 2860/2020",
+   "title": "Lei nº 2.860, de 24 de abril de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/88",
+   "first_law": "lei-2020-02860",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/88/lei_no_2.860_de_24_de_abril_de_2020.pdf",
+     "sha256": "7bf65a9a1e63f7225b8a85aa2492e970fdf363c239832ac7b96c567d16107f24",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.860, DE 24 DE ABRIL DE 2020 \"Autoriza a doação de um lote de terreno urbano integrante do Pa-trimônio Municipal ao ESTADO DE MATO GROSSO e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal, autorizado a doar uma àrea de terra, situada no perímetro urbano, desta cidade, ao ESTADO DE MA-TO GROSSO, inscrito no CNPJ: 03.507.415/0001-44, com área de 426,90 m², localizada na Avenida Marechal Castelo Branco, nº 1.120, Bairro São Miguel - Cáceres/MT, a ser desmembrada da Matrícula nº 8083, dentro dos seguintes limites e confrontações:Inicia-se a descrição deste períme-tro no vértice 1, de coordenadas N 8.222.81,032 e E 425.767,748 m; des-te segue confrontando com AV. MARECHAL CASTELO BRANCO, com azimutes e distâncias: 217º54'07\" e 15,40 m até o vértice 2, de coorde-nadas N 8.222.768,880 m e E 425.758,288 m; deste, segue confrontando com Glaubya Alvarenga de Freitas, com o seguinte azimute e distância:\n313º06'54\" e 29,83 m. até o vértice 3, de coordenadas N 8.22.789,266 M e E 425.736,514 m, deste, segue confrontando com Glaubya Alvarenga de Freitas, com o seguinte azimute e distância: 39º29'33\" e 13,51 m até o vértice 4, de coordenadas N 8.222.799,692 e E 425.745,106 m, deste se-gue confrontando com área da PREFEITURA MUNICIPAL DE CÁCERES, com o seguinte azimute e distância: 129º29'33\" e 29,34 m até o vértice 1, ponto inicial da descrição deste perímetro, conforme Memorial Descritivo, parte integrante desta Lei.\n§ 1º Todas as coordenadas descritas no caput estão georreferendadas ao Sistema Geodésico Brasileiro, de coordenadas N m e E m, e encontram-se representadas no Sistema UTM, referenciadas ao Meridiano Central 57º00', fuso -21, tendo como datum o SIRGAR2000. Todos os azimutes e distâncias, área e perímetro foram calculados no plano de projeção UTM.\n§ 2º Na área delimitada no caput encontra-se edificado um prédio em al-venaria que atualmente abriga a Agência Fazendária de Cáceres e a Ge-rência Regional de Serviços e Atendimento Oeste da Secretaria de Estado de Fazenda.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A área objeto da presente doação destina-se a sediar a Agência Fa-zendária de Cáceres, constituindo obrigações do donatário manter o funci-onamento da Agência Fazendária de Cáceres e modernizar suas instala-ções.\nParágrafo único. O não cumprimento das obrigações constantes deste artigo implicará na reversão ao patrimônio do Município da área e todas as benfeitorias que o donatário tiver realizado, sem que caiba qualquer inde-nização ou ressarcimento ao beneficiado pela doação de terreno.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A doação será efetivada mediante assinatura de Escritura Pública, pelas partes. Não efetivando a doação, a área permanecerá no patrimônio público municipal independentemente de indenização.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas correspondentes aos encargos financeiros cartoriais serão pagos pelo donatário ESTADO DE MATO GOSSO.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entra em vigor na data de sua publicação.\nCáceres/MT, 24 de abril de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.860, de 24 de abril de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02859",
+   "short": "Lei 2859/2020",
+   "title": "Lei nº 2.859, de 24 de abril de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/87",
+   "first_law": "lei-2020-02859",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/87/lei_no_2.859_de_24_de_abril_de_2020.pdf",
+     "sha256": "fc6320c97285ef65fb29f18367e4fcdc272f5ffad3e6a76eb24d6f0180702f16",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.859, DE 24 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Saúde e dá outras providên-cias.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 107.133,24 (cento e sete mil, cento e trinta e três reais e vinte quatro centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Saúde, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n301 - Atenção Básica Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n2.029 - MANUT. E ENC. C/ AS ATIVIDADES DAS UNIDADES BASICAS DE SAUDE - UBS Natureza da Des-pesa Fonte de Recursos Valor R$ 3.3.90.30 Materi-al de Consumo (346) Transferências Fundo a Fundo de Recur-sos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públi-cos de Saúde 83.\n633,24 3.3.90.36 Outros Serviços de Ter-ceiros - Pessoa Física (346) Transferências Fundo a Fundo de Recur-sos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públi-cos de Saúde 16.\n500,00 3.3.90.39 Outros Serviços de Ter-ceiros - Pessoa Jurídica (346) Transferências Fundo a Fundo de Recur-sos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públi-cos de Saúde 7.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 24 de abril de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.860, DE 24 DE ABRIL DE 2020 \"Autoriza a doação de um lote de terreno urbano integrante do Pa-trimônio Municipal ao ESTADO DE MATO GROSSO e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\nArt. 1º Fica o Poder Executivo Municipal, autorizado a doar uma àrea de terra, situada no perímetro urbano, desta cidade, ao ESTADO DE MA-TO GROSSO, inscrito no CNPJ: 03.507.415/0001-44, com área de 426,90 m², localizada na Avenida Marechal Castelo Branco, nº 1.120, Bairro São Miguel - Cáceres/MT, a ser desmembrada da Matrícula nº 8083, dentro dos seguintes limites e confrontações:Inicia-se a descrição deste períme-tro no vértice 1, de coordenadas N 8.222.81,032 e E 425.767,748 m; des-te segue confrontando com AV. MARECHAL CASTELO BRANCO, com azimutes e distâncias: 217º54'07\" e 15,40 m até o vértice 2, de coorde-nadas N 8.222.768,880 m e E 425.758,288 m; deste, segue confrontando com Glaubya Alvarenga de Freitas, com o seguinte azimute e distância:\n313º06'54\" e 29,83 m. até o vértice 3, de coordenadas N 8.22.789,266 M e E 425.736,514 m, deste, segue confrontando com Glaubya Alvarenga de Freitas, com o seguinte azimute e distância: 39º29'33\" e 13,51 m até o vértice 4, de coordenadas N 8.222.799,692 e E 425.745,106 m, deste se-gue confrontando com área da PREFEITURA MUNICIPAL DE CÁCERES, com o seguinte azimute e distância: 129º29'33\" e 29,34 m até o vértice 1, ponto inicial da descrição deste perímetro, conforme Memorial Descritivo, parte integrante desta Lei.\n§ 1º Todas as coordenadas descritas no caput estão georreferendadas ao Sistema Geodésico Brasileiro, de coordenadas N m e E m, e encontram-se representadas no Sistema UTM, referenciadas ao Meridiano Central 57º00', fuso -21, tendo como datum o SIRGAR2000. Todos os azimutes e distâncias, área e perímetro foram calculados no plano de projeção UTM.\n§ 2º Na área delimitada no caput encontra-se edificado um prédio em al-venaria que atualmente abriga a Agência Fazendária de Cáceres e a Ge-rência Regional de Serviços e Atendimento Oeste da Secretaria de Estado de Fazenda.\nArt. 2º A área objeto da presente doação destina-se a sediar a Agência Fa-zendária de Cáceres, constituindo obrigações do donatário manter o funci-onamento da Agência Fazendária de Cáceres e modernizar suas instala-ções.\nParágrafo único. O não cumprimento das obrigações constantes deste artigo implicará na reversão ao patrimônio do Município da área e todas as benfeitorias que o donatário tiver realizado, sem que caiba qualquer inde-nização ou ressarcimento ao beneficiado pela doação de terreno.\nArt. 3º A doação será efetivada mediante assinatura de Escritura Pública, pelas partes. Não efetivando a doação, a área permanecerá no patrimônio público municipal independentemente de indenização.\nArt. 4º As despesas correspondentes aos encargos financeiros cartoriais serão pagos pelo donatário ESTADO DE MATO GOSSO.\nArt. 5º Esta lei entra em vigor na data de sua publicação.\nCáceres/MT, 24 de abril de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.859, de 24 de abril de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02858",
+   "short": "Lei 2858/2020",
+   "title": "Lei nº 2.858, de 15 de abril de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/86",
+   "first_law": "lei-2020-02858",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-16",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/86/lei_no_2.858_de_15_de_abril_de_2020.pdf",
+     "sha256": "abf54fb77a2ed3a9d351239776dca247d85d5a8865d72d3c645af57fdf93d674",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.858, DE 15 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 206.984,56 (duzentos e seis mil, novecentos e oitenta e quatro reais e cinquenta e seis centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCA-ÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.061 - MANUT E ENC C/AS ATIVIDADES DO ENSI-NO FUNDAMENTAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Servi-ços de Terceiros - Pes-soa Jurídica (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE 154.\n759,56 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCA-ÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.066 - AQUIS MOBIL EQUIP E MAT PERMANENTE P/UNIDADE ESCOLARES-EF Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.52 Equipamen-tos e Material Perma-nente (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE 52.\n225,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 15 de abril de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres SECRETARIA MUNICIPAL DE EDUCAÇÃO ADITIVO Nº 128 ADITIVO DE ALTERAÇÃO DE CARGA HORÁRIA TEMPORÁRIA DE ABRIL 2020/SME EMENTA: ADITIVO DE ALTERAÇÃO DE CARGA HORÁRIA DE SERVIDORES EFETIVOS A SECRETÁRIA MUNICIPAL DE EDUCAÇÃO, no uso das suas atribui-ções que lhe confere a Lei nº 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013.\nRESOLVE:\nArt. 1º Adicionar a carga horária por prazo determinado em caráter de ex-cepcional interesse público, com ROSEMAR FATIMA DE LIMA CAMPOS, Licenciado em Pedagogia para exercer suas funções na EM Isabel Cam-pos acréscimo de 10horas/excedentes com efeito retroativo no período de 18/02/2020 a 18/04/2020, objetivando atender demanda apresentada pela instituição.\nCáceres, 09 de Abril de 2020\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.858, de 15 de abril de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02857",
+   "short": "Lei 2857/2020",
+   "title": "Lei nº 2.857, de 15 de abril de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/85",
+   "first_law": "lei-2020-02857",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-16",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/85/lei_no_2.857_de_15_de_abril_de_2020.pdf",
+     "sha256": "299bfc9b1462b0787f2708e3c8a359a9bb78218bca68caf35511fb5850950d88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.857, DE 15 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 102.556,09 (cento e dois mil, quinhentos e cinquenta e seis reais e nove centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n365 - Educação Infantil Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade: 2.075 - MANUT C AS ATIV PROG NAC ALIMENTACAO ES-COLAR - EDUCAÇÃO INFANTIL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Mate-rial de Consu-mo (315) Transferência de Recursos do Fundo Naci-onal do Desenvolvimento da Educação - FNDE 49.\n000,00 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade: 2.076 - MANUT C AS ATIV PROG NAC ALIMENTACAO ES-COLAR - ENSINO FUNDAMENTAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Mate-rial de Consu-mo (315) Transferência de Recursos do Fundo Naci-onal do Desenvolvimento da Educação - FNDE 53.\n556,09\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 15 de abril de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.858, DE 15 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 206.984,56 (duzentos e seis mil, novecentos e oitenta e quatro reais e cinquenta e seis centavos).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCA-ÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.061 - MANUT E ENC C/AS ATIVIDADES DO ENSI-NO FUNDAMENTAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Servi-ços de Terceiros - Pes-soa Jurídica (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE 154.\n759,56 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCA-ÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.066 - AQUIS MOBIL EQUIP E MAT PERMANENTE P/UNIDADE ESCOLARES-EF Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.52 Equipamen-tos e Material Perma-nente (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE 52.\n225,00\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\nArt. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 15 de abril de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres SECRETARIA MUNICIPAL DE EDUCAÇÃO ADITIVO Nº 128 ADITIVO DE ALTERAÇÃO DE CARGA HORÁRIA TEMPORÁRIA DE ABRIL 2020/SME EMENTA: ADITIVO DE ALTERAÇÃO DE CARGA HORÁRIA DE SERVIDORES EFETIVOS A SECRETÁRIA MUNICIPAL DE EDUCAÇÃO, no uso das suas atribui-ções que lhe confere a Lei nº 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013.\nRESOLVE:\nArt. 1º Adicionar a carga horária por prazo determinado em caráter de ex-cepcional interesse público, com ROSEMAR FATIMA DE LIMA CAMPOS, Licenciado em Pedagogia para exercer suas funções na EM Isabel Cam-pos acréscimo de 10horas/excedentes com efeito retroativo no período de 18/02/2020 a 18/04/2020, objetivando atender demanda apresentada pela instituição.\nCáceres, 09 de Abril de 2020\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.857, de 15 de abril de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02856",
+   "short": "Lei 2856/2020",
+   "title": "Lei nº 2.856, de 15 de abril de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/84",
+   "first_law": "lei-2020-02856",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-16",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/84/lei_no_2.856_de_15_de_abril_de_2020.pdf",
+     "sha256": "5a894f4de9c806fc21933f54f0ed997727f170669eb5f4d122f228418f7186c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.856, DE 15 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 13.617,36 (treze mil, seiscentos e dezessete reais e trinta e seis centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCA-ÇÃO Função:\n12 - Educação Subfunção:\n365 - Educação Infantil Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.251 - EXECUCAO DO PROGRAMA BRASIL CARI-NHOSO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Servi-ços de Terceiros - Pes-soa Jurídica (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE 13.\n617,36\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 15 de abril de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.856, de 15 de abril de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02855",
+   "short": "Lei 2855/2020",
+   "title": "Lei nº 2.855, de 15 de abril de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/83",
+   "first_law": "lei-2020-02855",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-16",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/83/lei_no_2.855_de_15_de_abril_de_2020.pdf",
+     "sha256": "5a894f4de9c806fc21933f54f0ed997727f170669eb5f4d122f228418f7186c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.855, DE 15 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 482.169,99 (quatrocentos e oitenta e dois mil, cento e sessen-ta e nove reais e noventa e nove centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n362 - Ensino Médio Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.073 - MANUT C/AS ATIVIDADES DO TRANSPORTE ESCOLAR - ENSINO MEDIO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (325) Demais Recursos Vincula-dos Destinados à Educação 482.\n169,99\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 15 de abril de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.856, DE 15 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 13.617,36 (treze mil, seiscentos e dezessete reais e trinta e seis centavos).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCA-ÇÃO Função:\n12 - Educação Subfunção:\n365 - Educação Infantil Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.251 - EXECUCAO DO PROGRAMA BRASIL CARI-NHOSO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Servi-ços de Terceiros - Pes-soa Jurídica (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE 13.\n617,36\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\nArt. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 15 de abril de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.855, de 15 de abril de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02854",
+   "short": "Lei 2854/2020",
+   "title": "Lei nº 2.854, de 15 de abril de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/82",
+   "first_law": "lei-2020-02854",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-16",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/82/lei_no_2.854_de_15_de_abril_de_2020.pdf",
+     "sha256": "9718e1c8721e22ba8f34873904dd0ce06b1050bc1b8ae597400b200056c9f73a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.854, DE 15 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 206.757,71 (duzentos e seis mil setecentos e cinquenta e sete reais e setenta e um centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.072 - MANUT E ENC C/AS ATIV DO TRANS-PORTE ESCOLAR - ENS FUNDAMENTAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (330) Recursos do Fundo de Transporte e Habitação - FETHAB 206.\n757,71\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 15 de abril de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.855, DE 15 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 482.169,99 (quatrocentos e oitenta e dois mil, cento e sessen-ta e nove reais e noventa e nove centavos).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n362 - Ensino Médio Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.073 - MANUT C/AS ATIVIDADES DO TRANSPORTE ESCOLAR - ENSINO MEDIO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (325) Demais Recursos Vincula-dos Destinados à Educação 482.\n169,99\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\nArt. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 15 de abril de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.856, DE 15 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 13.617,36 (treze mil, seiscentos e dezessete reais e trinta e seis centavos).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCA-ÇÃO Função:\n12 - Educação Subfunção:\n365 - Educação Infantil Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.251 - EXECUCAO DO PROGRAMA BRASIL CARI-NHOSO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Servi-ços de Terceiros - Pes-soa Jurídica (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE 13.\n617,36\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\nArt. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 15 de abril de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.854, de 15 de abril de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02850",
+   "short": "Lei 2850/2020",
+   "title": "Lei nº 2.850, de 7 de abril de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/78",
+   "first_law": "lei-2020-02850",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-08",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/78/lei_no_2.850_de_07_de_abril_de_2020.pdf",
+     "sha256": "4b645cc6e2c23a0baf663da7bffca02dcece18aab61e246f403fe614f5ca2a9a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.850, DE 07 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Infraestrutura e Logística e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 274.399,42 (duzentos e setenta e quatro mil trezentos e no-venta e nove reais e quarenta e dois centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Infraes-trutura e Logística, pela inclusão de categoria econômica, grupo de natu-reza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTI-CA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTI-CA Função:\n15 - Urbanismo Subfunção: 451 - Infraestrutura Urbana Programa: 1005 - MOBILIDADE URBANA E RURAL Proj/Ativi-dade:\n1.098 - CONSTRUCAO E RECUPERACAO DE PONTES NA ZONA RURAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (100) Recursos Ordinários 5.\n758,64 Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (133) Outras Transferências de Convênios ou Con-tratos de Repasse do Estado (não relacionados à educação/saúde/assistência social) 268.\n640,78\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n2o decorre da anulação parcial de dotação orçamentária, de acordo com o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, con-forme discriminação:\nÓrgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LO-GISTICA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTICA Função:\n15 - Urbanismo Subfunção:\n451 - Infraestrutura Urbana Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n2.078 - MANUT ENC E MELHORAMENTO DE VIAS E INFRA-ESTRUTUTA URBANA Natureza da Despe-sa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Ter-ceiros - Pessoa Jurídica (100) Recursos Ordinários 5.\n758,64 Órgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECECRETARIA MUNICIPAL DE TURISMO E CULTURA Função:\n23 - Comércio e Serviços Subfunção:\n695 - Turismo Programa:\n1006 - DESENVOLVIMENTO ECÔNOMICO Proj/Atividade:\n1.257 - ORGANIZAÇÃO DE EVENTOS Natureza da Despe-sa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços de Ter-ceiros - Pessoa Jurídica (133) Outras Transferências de Convênios ou Contratos de Repasse do Estado (não relaci-onados à educação/saúde/assistência social) 268.\n640,78\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, 07 de abril de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO ATO DE RATIFICAÇÃO - DISPENSA Nº 11/2020.\nInteressado: Secretaria Municipal de Saúde de Cáceres/MT Objeto: Dispensa de Licitação para aquisição de TENDAS, solicitado vai memorando 1doc nº 11.115/2020 para enfrentamento a pandemia COVID-19 no Município de Cáceres-MT. Fundamento: Artigo 24, da Lei Federal nº 8.666 de 21 de junho de 1993, alterações posteriores e também amparados nos princípios da finalidade pública e princípio da continuidade do serviço público.\nEmpresa: BASSIQUE - COMÉRCIO E SERVIÇOS DE LOCAÇÕES LT-DA, CNPJ: 09.643.592/0001-34 Valor Total: R$ 17.200,00 (Dezessete Mil e Duzentos Reais) Ratifico a Dispensa de Licitação em consonância com o Parecer Jurídico nos termos do Art. 24, da Lei Federal n° 8.666 /1993.\nPrefeitura Municipal de Cáceres, 07 de Abril de 2020 Silvana Maria de Souza Secretária Municipal de Saúde PORTARIA Nº. 213 DE 06 DE ABRIL DE 2020.\nA SECRETÁRIA MUNICIPAL DE ASSISTÊNCIA SOCIAL, no uso de su-as atribuições legais que lhe confere a Lei nº. 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o De-creto nº. 098, de 24 de fevereiro de 2011, e:\nCONSIDERANDO o DECRETO Nº. 091 DE 26 DE FEVEREIRO DE 2020, que Institui o Núcleo Municipal de Educação Permanente do Sistema Úni-co de Assistência Social - NUMEP/SUAS;\nCONSIDERANDO o que consta do processo sob. Memorando nº. 12.335, de 06 de abril de 2020, RESOLVE:\nArt. 1º Designar os servidores abaixo relacionados, para responderem pe-lo NUMEP/SUAS, vinculado à Secretaria Municipal de Assistência Social.\nI - COORDENADORA Camila Rangel Ortiz, Gerência de Gestão do Trabalho.\nII - MEMBROS Representantes da Proteção Social Especial Raul Camilo Guimarães Garcia, Coordenador da Proteção Especial.\nDenise Maria de Oliveira Carvalho, Gerência do CREAS.\nRepresentantes da Proteção Social Básica Elizete Venzon do Nascimento Marconi, Psicóloga do CRAS 1.\nLucilene Rodrigues da Silva, Gerência do CRAS 2.\nArt.2º Esta Portaria entra em vigor na data de sua publicação.\nPrefeitura Municipal de Cáceres, 06 de abril de 2020.\nELIANE BATISTA Secretária Municipal de Assistência Social SECRETARIA MUNICIPAL DE EDUCAÇÃO ADITIVO Nº 112 ADITIVO DE ALTERAÇÃO DE CARGA HORÁRIA TEMPORÁRIA DE MARÇO 2020/SME EMENTA: ADITIVO CONTRATUAL - PROCESSOS SELETIVO SIMPLIFICADO DE PROVAS E TÍTULOS N° 005/2019 A SECRETÁRIA MUNICIPAL DE EDUCAÇÃO, no uso das suas atribui-ções que lhe confere a Lei nº 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013.\nRESOLVE:\nArt. 1º Acrescentar a carga horária no contrato nº176 por prazo determina-do em caráter de excepcional interesse público, com vínculo previdenciá-rio ao Regime Geral de Previdência Social - INSS, ERENICE ROSIANA DOS SANTOS Licenciado(a) em Pedagogia na E.M Garces de 20horas/ semanais com efeito retroativo no período 16/03/2020 a 25/09/2020, ob-jetivando atender a demanda apresentada pela instituição.\nCáceres, 27 de Março de 2020\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.850, de 7 de abril de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02849",
+   "short": "Lei 2849/2020",
+   "title": "Lei nº 2.849, de 7 de abril de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/77",
+   "first_law": "lei-2020-02849",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-08",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/77/lei_no_2.849_de_07_de_abril_de_2020.pdf",
+     "sha256": "972cc13823a0a3bc0e305661143223f4be46090566308a08b8667df25de34715",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.849, DE 07 DE ABRIL DE 2020 \"Dispõe sobre autorização para abertura de Créditos Adicionais Su-plementares até o limite de 15% (quinze por cento) das despesas fi-xadas pela LOA - Lei Orçamentária Anual, no exercício de 2020 e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo, autorizado a abrir no corrente exercício fi-nanceiro, até o limite de 15% (quinze por cento) das despesas fixadas pe-la LOA - Lei Orçamentária Anual, Créditos Adicionais Suplementares para cobrir despesas orçamentárias do exercício de 2020, para atender todos os órgãos das Administrações Diretas e Indiretas, utilizando-se dos instru-mentos orçamentários da transposição, remanejamento e transferência de recursos de uma categoria de programação para outra ou de um órgão pa-ra outro, servindo como fonte de recursos os constantes do Art. 43 e res-pectivos parágrafos e incisos da Lei nº 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 07 de abril de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.849, de 7 de abril de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02848",
+   "short": "Lei 2848/2020",
+   "title": "Lei nº 2.848, de 31 de março de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/76",
+   "first_law": "lei-2020-02848",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-01",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/76/lei_no_2.848_de_31_de_marco_de_2020.pdf",
+     "sha256": "3e10b9d3ee61bd69dd8cefbaf9f4acd1d3ac92c6aebfb6752e82033b9cc51d5c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.848, DE 31 DE MARÇO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Saúde e dá outras providên-cias.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 393.812,00 (trezentos e noventa e três mil e oitocentos e doze reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Saúde, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1002 - QUALIDADE DE VIDA DA POPULA-ÇÃO Proj/Atividade:\n2.181 - REPASSE DO PAICI AO CONSÓRCIO IN-TERMUNICIPAL DE SAÚDE DO OESTE DE MATO GROSSO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.72.39 Outros Servi-ços de Terceiros, Pessoa Jurídica (342) Transferência de Recursos do Sistema Único de Saúde - SUS - Es-tado 118.\n143,60 Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.93 Indenizações e Restituições (342) Transferência de Recursos do Sistema Único de Saúde - SUS - Es-tado 275.\n668,40\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 31 de março de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.847, DE 31 DE MARÇO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Saúde e dá outras providên-cias.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 1.227.020,00 (um milhão duzentos e vinte sete mil e vinte re-ais).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Saúde, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n2.221 - MANUT. C/ PROCEDIMENTOS EM MÉDIA E ALTA COMPLEXIDADE HOSP. E AMB. E DO LABORATÓRIO MU-NICIPAL Natureza da Des-pesa Fonte de Recursos Valor R$ 3.3.90.30 Materi-al de Consumo (346) Transferências Fundo a Fundo de Recur-sos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públi-cos de Saúde 300.\n000,00 3.3.90.39 Outros Serviços de Ter-ceiros - Pessoa Jurídica (346) Transferências Fundo a Fundo de Recur-sos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públi-cos de Saúde 927.\n020,00\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\nArt. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 31 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.848, de 31 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02847",
+   "short": "Lei 2847/2020",
+   "title": "Lei nº 2.847, de 31 de março de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/75",
+   "first_law": "lei-2020-02847",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-01",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/75/lei_no_2.847_de_31_de_marco_de_2020.pdf",
+     "sha256": "e61ced949b8c7c95dc9a0dc9e7fc41f372c87bad657274713a71330b9053b505",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.847, DE 31 DE MARÇO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Saúde e dá outras providên-cias.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 1.227.020,00 (um milhão duzentos e vinte sete mil e vinte re-ais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Saúde, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n2.221 - MANUT. C/ PROCEDIMENTOS EM MÉDIA E ALTA COMPLEXIDADE HOSP. E AMB. E DO LABORATÓRIO MU-NICIPAL Natureza da Des-pesa Fonte de Recursos Valor R$ 3.3.90.30 Materi-al de Consumo (346) Transferências Fundo a Fundo de Recur-sos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públi-cos de Saúde 300.\n000,00 3.3.90.39 Outros Serviços de Ter-ceiros - Pessoa Jurídica (346) Transferências Fundo a Fundo de Recur-sos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públi-cos de Saúde 927.\n020,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 31 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.847, de 31 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02844",
+   "short": "Lei 2844/2020",
+   "title": "Lei nº 2.844, de 30 de março de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/72",
+   "first_law": "lei-2020-02844",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-01",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/72/lei_no_2.844_de_30_de_marco_de_2020.pdf",
+     "sha256": "761ba63e17f3a7763933b7fd3c20c5310488d68199a4b8e7fd624c08cb05f8cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.844, DE 30 DE MARÇO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Saúde e dá outras providên-cias.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 39.381,20 (trinta e nove mil trezentos e oitenta e um reais e vinte centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Saúde, pela inclusão de categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e te-rão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n2.181 - REPASSE DO PAICI AO CONSÓRCIO INTERMU-NICIPAL DE SAÚDE DO OESTE DE MATO GROSSO Natureza da Despe-sa Fonte de Recursos Valor R$ 3.3.90.93 Indeniza-ções e Restituições (142) Transferência de Recursos do Sistema Único de Saúde - SUS - Estado 39.\n381,20\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n2o decorre da anulação parcial de dotação orçamentária, de acordo com o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, con-forme discriminação:\nÓrgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n302 - Assistência Hospitalar e Ambulatorial Programa:\n1002 - QUALIDADE DE VIDA DA POPULA-ÇÃO Proj/Atividade:\n2.181 - REPASSE DO PAICI AO CONSÓRCIO IN-TERMUNICIPAL DE SAÚDE DO OESTE DE MATO GROSSO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.72.39 Outros Servi-ços de Terceiros, Pessoa Jurídica (142) Transferência de Recursos do Sistema Único de Saúde - SUS - Esta-do 39.\n381,20\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 30 de março de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.843, DE 30 DE MARÇO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Especi-al em favor da Secretaria Municipal de Assistência Social e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 467.000,00 (quatrocentos e sessenta e sete mil reais).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Assis-tência Social, pela inclusão de categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n12 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCI-AL Unidade:\n01 - SECRETARIA MUNICIPAL DE ASSISTÊN-CIA SOCIAL Função:\n08 - Assistência Social Subfunção:\n122 - Administração Geral Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n1.048 - CONSTRUCAO E/OU ADEQUACOES DA SE-DE DA SMAS Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Insta-lações (300) Recursos Ordinários 467.000,00\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior:\nArt. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 30 de março de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres SECRETARIA MUNICIPAL DE INFRAESTRUTURA E LOGÍSTICA EXTRATO DO 06° TERMO ADITIVO DE VALOR AO CONTRATO ADMINISTRATIVO N.º 178/2017-PGM ASSESSORIA TECNICA I Extrato do 06° Termo Aditivo de Valor ao Contrato Administrativo n.º 178/2017-PGM Contratante: Prefeitura Municipal de Cáceres-MT Contratada: HS CONSTRUÇÕES E SERVIÇOS LTDA EPP Objeto: Aditar o VALOR do Contrato Administrativo n° 178/2017 - PGM celebrado entre o Município de Cáceres através da Secretaria Municipal de Educação e a empresa HS CONSTRUÇÕES E SERVIÇOS LTDA EPP, para mais R$ 5.404,94 (cinco mil quatrocentos e quatro reais e noventa e quatro centavos).\nCáceres - MT,31 de março de 2020.\nLuzinete Jesus O. Tolomeu Secretaria Mun. de Educação SECRETARIA MUNICIPAL DE EDUCAÇÃO CONTRATO Nº 235/2020 - SMED POR PRAZO DETERMINADO PARA ATENDER A NECESSIDADE TEMPORÁRIA DE EXCEPCIONAL INTERESSE PÚBLICO PROCESSO SELETIVO SIMPLIFICADO 005/2019 O Município de Cáceres, inscrito no CNPJ sob n.º 03. 214. 145/0001-83, neste ato, representado pela Secretária Municipal de Educação, LUZINETE JESUS DE OLIVEIRA TOLOMEU, de ora em diante denominada simplesmente Contratante, e o (a) senhor (a), IRENI OLIVIA BIOLLADO, brasileiro (a) residente e domiciliado (a) na Rua Madre Tereza, s/n°, Residencial Bem Viver, Bairro Junco, no Município de Cáceres-MT, portador (a) do RG Nº 1565855-4 SSP-MT e CPF n.º 010.574.251-17 , daqui por diante denominada Contratada, com fulcro no artigo 37, IX da Constituição Federal, Inciso VIII\n"
+      },
+      "art-0096": {
+       "label": "Artigo 96",
+       "kind": "article",
+       "text": "Artigo 96 da Lei Orgânica Municipal e Lei n.º 1.931, de 15 de abril de 2005, resolvem de comum acordo firmar o presente Contrato por Prazo Determi-nado, conforme as cláusulas e condições seguintes:\nDO OBJETO Cláusula 1ª O Objeto do presente Contrato consiste na contratação, por prazo determinado em caráter de excepcional interesse público do (a) senhor (a) IRENI OLIVIA BIOLLADO, no cargo de Professor (a) Licenciado (a) em Pedagogia, para exercer suas funções na Escola Municipal Garcês, na turma creche I, Vespertino, com carga horária de trabalho de 20 (VINTE) horas semanais, sala improvisada, aberta em 03/03/2020, dada a demanda da rede, garantindo o direito dos 200 (duzentos) dias letivos conforme o calendário escolar.\nDO PRAZO Cláusula 2ª A referida Contratação por prazo determinado tem início em 03 de Março de 2020 e término em 16 de Dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.844, de 30 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02843",
+   "short": "Lei 2843/2020",
+   "title": "Lei nº 2.843, de 30 de março de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/71",
+   "first_law": "lei-2020-02843",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-04-01",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/71/lei_no_2.843_de_30_de_marco_de_2020.pdf",
+     "sha256": "b83347c96c339f9b90095d81f38bbafdb917f93275f17e5c651d60bb92b31860",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.843, DE 30 DE MARÇO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Especi-al em favor da Secretaria Municipal de Assistência Social e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 467.000,00 (quatrocentos e sessenta e sete mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Assis-tência Social, pela inclusão de categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n12 - SEC. MUNICIPAL DE ASSISTÊNCIA SOCI-AL Unidade:\n01 - SECRETARIA MUNICIPAL DE ASSISTÊN-CIA SOCIAL Função:\n08 - Assistência Social Subfunção:\n122 - Administração Geral Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n1.048 - CONSTRUCAO E/OU ADEQUACOES DA SE-DE DA SMAS Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Insta-lações (300) Recursos Ordinários 467.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior:\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 30 de março de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres SECRETARIA MUNICIPAL DE INFRAESTRUTURA E LOGÍSTICA EXTRATO DO 06° TERMO ADITIVO DE VALOR AO CONTRATO ADMINISTRATIVO N.º 178/2017-PGM ASSESSORIA TECNICA I Extrato do 06° Termo Aditivo de Valor ao Contrato Administrativo n.º 178/2017-PGM Contratante: Prefeitura Municipal de Cáceres-MT Contratada: HS CONSTRUÇÕES E SERVIÇOS LTDA EPP Objeto: Aditar o VALOR do Contrato Administrativo n° 178/2017 - PGM celebrado entre o Município de Cáceres através da Secretaria Municipal de Educação e a empresa HS CONSTRUÇÕES E SERVIÇOS LTDA EPP, para mais R$ 5.404,94 (cinco mil quatrocentos e quatro reais e noventa e quatro centavos).\nCáceres - MT,31 de março de 2020.\nLuzinete Jesus O. Tolomeu Secretaria Mun. de Educação SECRETARIA MUNICIPAL DE EDUCAÇÃO CONTRATO Nº 235/2020 - SMED POR PRAZO DETERMINADO PARA ATENDER A NECESSIDADE TEMPORÁRIA DE EXCEPCIONAL INTERESSE PÚBLICO PROCESSO SELETIVO SIMPLIFICADO 005/2019 O Município de Cáceres, inscrito no CNPJ sob n.º 03. 214. 145/0001-83, neste ato, representado pela Secretária Municipal de Educação, LUZINETE JESUS DE OLIVEIRA TOLOMEU, de ora em diante denominada simplesmente Contratante, e o (a) senhor (a), IRENI OLIVIA BIOLLADO, brasileiro (a) residente e domiciliado (a) na Rua Madre Tereza, s/n°, Residencial Bem Viver, Bairro Junco, no Município de Cáceres-MT, portador (a) do RG Nº 1565855-4 SSP-MT e CPF n.º 010.574.251-17 , daqui por diante denominada Contratada, com fulcro no artigo 37, IX da Constituição Federal, Inciso VIII\n"
+      },
+      "art-0096": {
+       "label": "Artigo 96",
+       "kind": "article",
+       "text": "Artigo 96 da Lei Orgânica Municipal e Lei n.º 1.931, de 15 de abril de 2005, resolvem de comum acordo firmar o presente Contrato por Prazo Determi-nado, conforme as cláusulas e condições seguintes:\nDO OBJETO Cláusula 1ª O Objeto do presente Contrato consiste na contratação, por prazo determinado em caráter de excepcional interesse público do (a) senhor (a) IRENI OLIVIA BIOLLADO, no cargo de Professor (a) Licenciado (a) em Pedagogia, para exercer suas funções na Escola Municipal Garcês, na turma creche I, Vespertino, com carga horária de trabalho de 20 (VINTE) horas semanais, sala improvisada, aberta em 03/03/2020, dada a demanda da rede, garantindo o direito dos 200 (duzentos) dias letivos conforme o calendário escolar.\nDO PRAZO Cláusula 2ª A referida Contratação por prazo determinado tem início em 03 de Março de 2020 e término em 16 de Dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.843, de 30 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02842",
+   "short": "Lei 2842/2020",
+   "title": "Lei nº 2.842, de 18 de março de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/70",
+   "first_law": "lei-2020-02842",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-20",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/70/lei_no_2.842_de_18_de_marco_de_2020.pdf",
+     "sha256": "6a37ee81fecd6f23970e7935ea02e7e7968b4f01c058b9a8c16a8af11157e41a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.842, DE 18 DE MARÇO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Especi-al em favor da Secretaria Municipal de Turismo e Cultura e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 1.500.000,00 (um milhão e quinhentos mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Turismo e Cultura, pela inclusão de categoria econômica, grupo de natureza de des-pesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTU-RA Unidade:\n01 - SECECRETARIA MUNICIPAL DE TURISMO E CULTURA Função:\n13 - Cultura Subfunção:\n391 - Patrimônio Histórico, Artístico e Arqueológi-co Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n1.138 - REQUALIFICACAO DE AREAS URBANAS TOMBADAS Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Ins-talações (300) Recursos Ordinários 1.500.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, 18 de março de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.841, DE 18 DE MARÇO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 50.000,00 (cinquenta reais).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.075 - REFORMA, AMPLIACAO OU ADEQUACAO DE UNIDADES ESCOLARES - EF Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (325) Demais Recursos Vinculados Destina-dos à Educação 50.\n000,00\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\nArt. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, 18 de março de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.840, DE 18 DE MARÇO DE 2020 \"Dispõe sobre a denominação de Creche Municipal, localizada no Bairro Guanabara, que se denominará IRENE COELHO CRUZ e dá ou-tras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei.\nArt. 1º A Creche Municipal que já existe no Bairro Guanabara, nesta cida-de de Cáceres/MT, passará a denominar-se: \"CRECHE MUNICIPAL IRE-NE COELHO CRUZ\".\nArt. 2º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, 18 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.842, de 18 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02841",
+   "short": "Lei 2841/2020",
+   "title": "Lei nº 2.841, de 18 de março de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/69",
+   "first_law": "lei-2020-02841",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-20",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/69/lei_no_2.841_de_18_de_marco_de_2020.pdf",
+     "sha256": "73d08b896a9f531b8220a5fc61d25775ee075e22d5ace174b08d9efac9426753",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.841, DE 18 DE MARÇO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 50.000,00 (cinquenta reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.075 - REFORMA, AMPLIACAO OU ADEQUACAO DE UNIDADES ESCOLARES - EF Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (325) Demais Recursos Vinculados Destina-dos à Educação 50.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, 18 de março de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.840, DE 18 DE MARÇO DE 2020 \"Dispõe sobre a denominação de Creche Municipal, localizada no Bairro Guanabara, que se denominará IRENE COELHO CRUZ e dá ou-tras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei.\nArt. 1º A Creche Municipal que já existe no Bairro Guanabara, nesta cida-de de Cáceres/MT, passará a denominar-se: \"CRECHE MUNICIPAL IRE-NE COELHO CRUZ\".\nArt. 2º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres/MT, 18 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.841, de 18 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2020-00151",
+   "short": "LC 151/2020",
+   "title": "Lei Complementar nº 151, de 18 de março de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/67",
+   "first_law": "lc-2020-00151",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-20",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/67/lei_complementar_no_151_de_18_de_marco_de_2020.pdf",
+     "sha256": "4db45fd2ab9213d9a357531b6002e96fe0c5f426afd2725d43a82b0952b525be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 151, DE 18 DE MARÇO DE 2020 \"Institui o Código de Ética aplicável aos servidores públicos da Pre-feitura Municipal de Cáceres e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES PRELIMINARES\n## Seção I Da Identidade Institucional, Abrangência e Aplicabilidade\nArt. 1º Este Código de Ética estabelece os princípios e normas de conduta ética aplicável aos servidores públicos da Prefeitura Municipal de Cáceres, de suas autarquias, fundações públicas e sociedades de economia mista, sem prejuízo da observância dos demais deveres e proibições legais e re-gulamentares.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os efeitos deste Código de Ética fica instituído que o servidor público é todo aquele que exerce, ainda que transitoriamente ou sem re-muneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nos termos na Administração Pública Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Prefeitura Municipal de Cáceres valoriza a reflexão ética como forma de aprimorar comportamentos e atitudes, considerando seus ser-vidores como legítimos representantes da Administração Pública e reconhecendo-os como seus agentes éticos por excelência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os preceitos éticos da Gestão Pública Municipal têm sua base nos elementos que compõem a sua filosofia organizacional, sendo eles:\nI - Negócio: Políticas públicas; II - Missão: Garantir políticas públicas efeti-vas com ética e honestidade, promovendo o desenvolvimento sustentável, visando à qualidade de vida dos munícipes; III - Visão: Ser um município reconhecido em excelência na qualidade de vida; IV - Valores, são eles: a) Compromisso: agir com responsabilidade e celeridade visando resultados de qualidade na execução das politicas públicas; b) Honestidade: agir com integridade, seriedade, decência e imparcialidade na administração públi-ca; c) Ética: agir com moralidade, eficiência, dignidade e zelo em todos os atos praticados; d) Respeito: agir com atenção, consideração, profissiona-lismo e sem discriminação nas relações interpessoais; e) Transparência:\nagir de forma que a sociedade possa apreciar com clareza todos os atos da Administração Pública. Seção II Da Função e Dos Objetivos\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º São duas as funções deste Código de Ética:\nI - A primeira, e precedente, é a função educacional preventiva, que tem por finalidade a informação e publicidade sobre a primazia ética da Admi-nistração Pública Municipal;\nII - A segunda função, subordinada à primeira, é a coercitiva, que disci-plina os desacertos procedimentais que porventura sejam praticados em desacordo com o que regulamenta este Código de Ética.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º São objetivos deste Código de Ética:\nI - Disseminar valores éticos, de lisura e de justiça impressos na postura estratégica da estrutura institucional da Administração Pública Municipal; II - Promover o esforço conjunto em prol do fortalecimento da função públi-ca, através de diretrizes que seguem padrões sociais e éticos, que incluem a moralidade em seus processos de trabalho e no alcance de resultados;\nIII - Corroborar para a construção de um ambiente de cooperação e res-peito mútuo entre as pessoas; IV - Gerar reflexos positivos para a socie-dade na medida em que assegura transparência e publicidade à atividade administrativa, com processos céleres e previsíveis, com fundamento nos princípios da segurança jurídica e da confiança legítima; V - Assegurar que o tratamento dispensado à população seja realizado com justiça soci-al, respeitando a pluralidade e diversidade sociocultural, política e religio-sa; VI - Fortalecer os meios para que qualquer cidadão apresente denún-cias relativas à prática de atos em desacordo com os princípios e normas de conduta ética expressos neste Código; VII - Orientar a Administração Pública Municipal para práticas de gestão que fortalecem a motivação, sa-tisfação e comprometimento dos servidores públicos. CAPÍTULO II DOS PRINCÍPIOS E NORMAS DE CONDUTA ÉTICA\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## Seção I Dos Princípios Fundamentais\nArt. 7º No exercício do cargo e/ou função pública e em conformidade com os padrões éticos de conduta que lhe são inerentes, deverão ser observa-dos os seguintes princípios fundamentais:\nI - Supremacia do interesse público: elemento justificador da própria exis-tência da Administração Pública Municipal, destinado à consecução da justiça social e do bem comum; II - Preservação e defesa do patrimônio público e da probidade administrativa, de forma a assegurar a lisura na adequada gestão da coisa pública; III - Imparcialidade: devem abster-se de manifestar suas preferências pessoais em suas atividades de trabalho, desempenhando suas funções de forma imparcial e profissional; IV - Me-ritocracia: para a liderança, é preciso evitar o favoritismo, ou seja, basear suas decisões de promoção em resultados correspondentes às expectati-vas e necessidade do bem comum; V - Isonomia: os atos da Administra-ção Pública Municipal devem estar comprometidos com o interesse geral e a concreção do bem comum; VI - Qualidade, eficiência e equidade dos serviços públicos: a qualidade de vida dos cidadãos aumenta por via da maior rapidez, conveniência e eficiência na prestação dos serviços públi-cos; VII - Tratar com urbanidade as pessoas: bom atendimento e qualida-de dos serviços prestados, com altivez, gerando cordialidade, gentileza e educação como obrigaçã de fazer o dever ético, rotineiramente nas atri-buições e funções do cargo que desempenha; VIII - Competência e de-senvolvimento profissional: o servidor público deve buscar conjuntamente com a Administração Pública Municipal a excelência no exercício de suas atividades, mantendo-se atualizado quanto aos conhecimentos e informa-ções necessários. Seção II Dos Direitos\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Constituem direitos dos servidores públicos municipais a serem ga-rantidos pela Administração Pública Municipal:\nI - Ampla autonomia no exercício do seu trabalho, não sendo obrigado a prestar serviços profissionais incompatíveis com as suas atribuições, car-gos ou funções; II - Desagravo público por ofensa que atinja a sua honra profissional; III - Direito de participar de espaços de diálogo e decisão, seja em entidades da categoria, instâncias de controle social ou qualquer outro fórum que possibilite o exercício da cidadania, a qualidade de vida no tra-balho e a valorização profissional; IV - Direito a garantia e defesa de suas atribuições e prerrogativas, conforme estabelecido nas legislações da Ad-ministração Pública, da profissão e nos princípios firmados neste Código de Ética; V - É direito recusar-se a exercer sua função onde as condições de trabalho não sejam adequadas, dignas e justas ou possam prejudicar indivíduos, coletividades ou a si próprio, comunicando oficialmente sua de-cisão ao chefe imediato; VI - Direito de denunciar, nas instâncias compe-tentes, atos que caracterizem agressão física ou oral, injúria, calúnia, di-famação, invasão de privacidade, assédio moral e físico, humilhação, inti-midação, perseguição, discriminação por gênero, raça, cor, religião, con-dição física e, exclusão, isolamento por qualquer motivo no ambiente do trabalho, contra si, ou qualquer outro servidor; VII - É direito realizar su-as atribuições profissionais sem interferências de pessoas não habilitadas para tais práticas; VIII - É direito ter acesso à oportunidade de crescimen-to intelectual, por meio de processo de capacitação-treinamento, com vis-tas ao seu desenvolvimento profissional; IX - É direito propor sugestões e ideias à chefia imediata, visando à melhoria do trabalho. Seção III Dos Deveres\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Constitui dever da Administração Pública Municipal:\nI - Prezar pela integridade pública, com alinhamento consistente e aderên-cia aos valores, princípios e normas éticas compartilhadas para a defesa e priorização do interesse público; II - Oferecer a todos os servidores pú-blicos municipais treinamentos anuais que incluam temas relacionados à ética e a integridade pública, com certificação, registro e encaminhamento direto para a Comissão de Avaliação e Desempenho do servidor público municipal; III - Dar ciência a todo servidor público municipal, quando da posse, do respectivo Código de Ética.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 Constituem deveres dos servidores públicos municipais:\nI - Resguardar, em sua conduta pessoal, a integridade, a honra e a dig-nidade de sua função pública, agindo em harmonia com os compromissos éticos assumidos neste Código e os valores institucionais; II - Buscar o melhor resultado nas atividades da Administração Pública Municipal, man-tendo sempre uma atitude transparente, de respeito e colaboração com os colegas de trabalho; III - Exercer suas funções e autoridade com espírito empreendedor, sempre buscando superar desafios; IV - Exercer a profis-são com zelo, diligência, honestidade e capacidade técnica, observada to-da a legislação vigente, em especial aos Princípios da Administração Pú-blica, sem prejuízo da dignidade e independência profissional; V - Guar-dar sigilo sobre o que souber em razão da função pública, ressalvados os casos previstos em lei; VI - Inteirar-se de todas as circunstâncias, fatos e evidências conclusivas antes de emitir documentos administrativos sobre qualquer caso; VII - Manifestar, a qualquer tempo, para a chefia imediata a existência de impedimento legal para o exercício do cargo e/ou função pública; VIII - Tratar autoridades, colegas de trabalho, superiores, subor-dinados e demais pessoas com quem se relacionar em função do cargo, com urbanidade, cortesia, respeito, educação e consideração; IX - Evitar atos administrativos ou estabelecimento de prazos que não tenham segu-rança do seu cumprimento; X - Não usar cargo, função, atividade, facilida-des, posição e influência com o fim de obter qualquer favorecimento para si ou para outrem; XI - É dever ter ciência dos seus direitos e deveres, mantendo-se atualizado quanto às legislações pertinentes ao exercício da função pública; XII - É dever assumir responsabilidade por suas ações praticadas em discordância aos preceitos éticos, ainda que estas tenham sido solicitadas por terceiros; XIII - É dever manter o indivíduo e coletivida-de sob sua responsabilidade, ou o respectivo representante legal, informa-dos quanto aos objetivos, procedimentos, benefícios e riscos, quando hou-ver, de suas condutas profissionais; XIV - É dever conjunto, do servidor e da Administração Pública Municipal, fornecer informações e disponibilizar os meios necessários para a continuidade das ações pela equipe, em ca-so de afastamento dos servidores das suas atividades profissionais; XV - É dever participar dos treinamentos anuais oferecidos pela Administração Pública Municipal que incluam temas relacionados à ética e a integridade pública, em que serão utilizados como critérios em avaliações realizadas pela Comissão de Avaliação e Desempenho do servidor público municipal.\nXVI Seção IV Das Vedações\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Aos servidores públicos municipais é condenável à prática de qualquer ato que atente contra a honra e a dignidade de sua função públi-ca, os compromissos éticos assumidos neste Código de Ética, sendo-lhe vedado, ainda:\nI - Praticar ou compactuar, por ação ou omissão, direta ou indiretamente, ato contrário à ética e ao interesse público municipal; II - Discriminar cole-gas de trabalho, superiores, subordinados e demais pessoas com quem se relacionar em função do trabalho, em razão de preconceito ou distinção de raça, sexo, orientação sexual, nacionalidade, cor, idade, religião, tendên-cia política, posição social ou quaisquer outras formas de discriminação; III - Adotar qualquer conduta que interfira no desempenho do trabalho ou que crie ambiente hostil, ofensivo ou com intimidação, tais como ações tenden-ciosas geradas por simpatias, antipatias ou interesses de ordem pessoal, sobretudo e especialmente o assédio sexual de qualquer natureza ou o assédio moral, no sentido de desqualificar outros, por meio de palavras, gestos ou atitudes que ofendam a autoestima, a segurança, o profissio-nalismo ou a imagem; IV - Atribuir a outrem erro próprio; V - Apresentar como de sua autoria ideias ou trabalhos de outrem; VI - Utilizar, para fins privados, servidores públicos municipais, bens ou serviços exclusivos da Administração Pública Municipal; VII - Usar do cargo, emprego ou função, facilidades, amizades, influências ou de informação privilegiada, visando à obtenção de quaisquer favores, benesses ou vantagens indevidas para si, para outros indivíduos, grupos de interesses ou entidades públicas ou privadas; VIII - Fazer ou extrair cópias de relatórios ou de quaisquer ou-tros documentos pertencentes ao Município, para utilização em fins estra-nhos aos seus objetivos ou à execução dos trabalhos a seu encargo; IX - Divulgar ou facilitar a divulgação, por qualquer meio, de informações sigi-losas obtidas por qualquer forma em razão do cargo, emprego ou função;\nX - Apresentar-se embriagado ou sob efeito de quaisquer drogas ilegais no ambiente de trabalho ou, fora dele, em situações que comprometam a imagem pessoal e, por via reflexa, a institucional; XI - Utilizar sistemas e canais de comunicação da Administração Pública Municipal, dolosamente, para a propagação e divulgação de trotes, boatos, pornografia, propagan-da comercial, religiosa ou político-partidária; XII - Manifestar-se em nome da Administração Pública Municipal quando não autorizado e habilitado para tal; XIII - Ser conivente com erro ou infração a este Código de Éti-ca ou ao Código de Ética de sua profissão; XIV - Usar de artifícios para procrastinar ou dificultar o exercício regular de direito por qualquer pessoa, causando-lhe dano moral ou material; XV - Deixar de utilizar os avanços técnicos e científicos ao seu alcance ou do seu conhecimento para atendi-mento ao público; XVI - Permitir que perseguições, simpatias, antipatias, caprichos, paixões ou interesses de ordem pessoal interfiram no trato com o público, com os jurisdicionados administrativos ou com colegas; XVII - Exercer atividade profissional aética ou ligar o seu nome a empreendimen-tos de cunho duvidoso; XVIII - Praticar atos de fraudes e/ou corrupção, inclusive transnacional, de qualquer natureza ou espécie. CAPÍTULO III DA COMISSÃO MUNICIPAL DE ÉTICA PÚBLICA\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## Seção I Das Atribuições Gerais e Composição\nArt. 12 Fica criada a Comissão Municipal de Ética Pública - COMEP, de caráter normativo e deliberativo, vinculado a Secretaria Municipal de Ad-ministração, competindo-lhe zelar pelo cumprimento dos princípios éticos explicitados neste Código de Ética e, ainda:\nI - Articular ações com vistas a estabelecer e efetivar procedimentos de incentivo e incremento ao desempenho institucional na gestão da Ética; II - Receber denúncias relativas a atos praticados por integrantes da Admi-nistração Pública Municipal que importem infração às normas deste Códi-go e apurar os fatos em diligências e oitivas, se necessárias; III - Elaborar normas, quando necessário, visando à fiel aplicação dos preceitos deste Código; IV - Receber sugestões de aprimoramento deste Código, sendo facultado o seu acolhimento pela Comissão; V - Responder consultas de autoridades e demais servidores públicos municipais relativos à matéria regulada por este Código, deliberando sobre os casos omissos; VI - Dar ampla divulgação ao Código;\nVII - Elaborar o seu regimento interno e submeter à apreciação do colegi-ado;\nVIII - Manter banco de dados das atividades desenvolvidas e sanções apli-cadas.\nParágrafo único. A COMEP poderá requisitar, por iniciativa própria, no âmbito da Administração Pública Municipal, os documentos necessários à apuração de condutas em desacordo com as normas vigentes, relativas às questões Éticas.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 A COMEP será formada por 03 (três) membros titulares e 03 (três) membros suplentes, para exercício de mandato de 02 (dois) anos, não ad-mitida recondução dos mesmos pelo período de 04 (quatro) anos conse-cutivos, sendo eles:\nI - 1 representante e seu suplente do segmento de um dos órgãos de as-sessoramento estratégico da Prefeitura; II - 1 representante e seu suplen-te do segmento de um dos órgãos instrumental da Prefeitura; III - 1 re-presentante e seu suplente do segmento de um dos órgãos de natureza finalística da Prefeitura.\n§ 1º É vedada a nomeação de um representante e/ou suplente de servidor lotado na Controladoria Geral do Município.\n§ 2º A indicação para composição inicial da COMEP pelos órgãos (incisos I, II e III) da Prefeitura deve ser definido entre o próprio segmento e, obri-gatoriamente, manter a alternância do mandato até que todos os demais dos órgãos tenham participado.\n§ 3º O Presidente da COMEP será eleito pelos pares na primeira reunião.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Os membros da Comissão devem possuir os seguintes requisitos:\nI. Ser servidor público municipal efetivo e ativo;\nII. Não ter tido, nos últimos 05 (cinco) anos, instaurado Processo Adminis-trativo Disciplinar (PAD), nem qualquer outra advertência e/ou punição na Administração Público Municipal;\nIII. Ter nível superior de escolaridade;\nIV. Ter ciência prévia de 05 (cinco) dias sobre a sua indicação.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Os representantes da COMEP deverão ser instituídos por decreto municipal.\nParágrafo único. Para recomposição dos membros da Comissão, deverá ser observada a antecedência mínima de 30 (trinta) dias para nomeação e publicação do novo decreto.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Os membros da Comissão não receberão qualquer remuneração e os trabalhos nele desenvolvidos serão considerados prestação de rele-vante serviço público:\nI - Devendo ser dispensado da jornada de trabalho habitual para atuação na COMEP, conforme plano de ação pré-estabelecido e comunicando a chefia imediata previamente; II - É obrigatório instituir um registro de frequência especial durante as atividades dos servidores da COMEP.\nParágrafo único. A Secretaria Municipal de Administração, através de sua Coordenadoria de Gestão de Pessoas, realizará anotação na Ficha Fun-cional dos Membros da Comissão de Ética, que somarão pontos positivos para todos os membros, individualmente, quando da Avaliação de Desem-penho Profissional dos servidores públicos municipais;\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Quando o assunto a ser apreciado envolver parentes consanguí-neos ascendentes, descendentes, colaterais até o 3º grau ou parentes por afinidade de integrantes da Comissão de Ética, este ficará impedido de participar do processo.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "## Seção II Do Funcionamento\nArt. 18. A COMEP reunir-se-ão ordinariamente mensalmente e, extraordi-nariamente, quando convocada por seu Presidente;\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. A reunião será dirigida pelo seu Presidente e, para sua abertura e deliberação, é necessária à presença de todos os seus representantes titulares ou suplentes em substituição;\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. As reuniões seguirão a seguinte metodologia de trabalho:\nI - Abertura dos trabalhos pelo Presidente;\nII - Verificação de presença de membros titulares ou suplentes em substi-tuição;\nIII - Votação e assinatura da Ata da reunião anterior;\nIV - Comunicações breves e solicitações de inclusões à pauta;\nV - Leitura e despacho do expediente;\nVI - Ordem do dia, incluindo leitura, discussão e conclusão dos pareceres;\nVII - Organização da pauta da próxima reunião;\nVIII - Encerramento da reunião.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. A COMEP terá o prazo de 30 (trinta) dias para a emissão de pare-cer conclusivo, podendo ser prorrogado por igual período.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. O parecer será apresentado até a primeira reunião subsequente ao término do prazo.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Perderá o mandato o membro que apresentar 02 (duas) faltas con-secutivas ou 03 (três) alternadas sem justificativa, nas sessões ordinárias e extraordinárias, no período de 12 (doze) meses.\nParágrafo único: Será advertido por escrito o membro que praticar a con-duta prevista no caput.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. As despesas materiais, espaço físico e necessidades operacionais serão direcionados à Secretaria Municipal de Administração.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "## Seção III Das Competências Específicas do Presidente\nArt. 25. Compete ao Presidente na qualidade de autoridade administrativa superior da COMEP:\nI - Presidir as sessões e os trabalhos da COMEP; II - Convocar reuniões extraordinárias, quando necessárias; III - Fixar pauta para as reuniões e aprovar a ordem de cada sessão; IV - Participar, quando julgar neces-sário, dos trabalhos, projetos e ações da Administração Pública Municipal pertinente à matéria desse Código de Ética; V - Formular consultas ou pro-mover conferências, por iniciativa própria ou dos membros, sobre matéria de interesse da COMEP; VI - Representar a COMEP ou delegar a repre-sentação; VII - Mobilizar os meios e os recursos indispensáveis ao pleno e eficaz funcionamento da COMEP. CAPÍTULO IV DAS INFRAÇÕES E PENALIDADES\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. A ocorrência da infração, a sua autoria e responsabilidade e as circunstâncias a ela relacionadas serão apuradas em processo administra-tivo instaurado pela COMEP.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Constitui infração ético-disciplinar a ação ou omissão, ainda que sob a forma de participação ou conivência, que implique em desobediência ou inobservância de qualquer modo às disposições deste Código.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. As denúncias devem ser protocoladas no canal da Ouvidoria Pú-blica Municipal.\nParagrafo único: Em se tratando de denuncias em desfavor dos servido-res lotados na Ouvidoria, as mesmas deverão ser protocoladas junto ao Controlador Geral do Município.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29 Os trabalhos da COMEP que envolver apuração de condutas em desacordo com as normas vigentes devem ser desenvolvidos com celeri-dade e observância dos seguintes princípios:\nI - Proteção à honra e à imagem da pessoa denunciada; II - Proteção à identidade do denunciante, que deverá ser mantida sob reserva, se este assim o desejar; III - Independência, autonomia e imparcialidade dos seus membros na apuração dos fatos, com as garantias asseguradas nas legis-lações em vigor; IV - Sigilo dos trabalhos.\n§ 1º A qualquer pessoa, cuja ação estiver sendo objeto de apuração, é as-segurado o direito de saber o que lhe está sendo imputado, de conhecer o teor da apuração e de ter vista da documentação, na presença de no mí-nimo 2/3 dos integrantes da Comissão, após notificação da existência do procedimento para apuração.\n§ 2º O direito assegurado no parágrafo anterior inclui o de obter cópia dos documentos correlatos.\n§ 3º A COMEP poderá promover as diligencias que forem necessárias, a fim de buscar mais informações para o caso.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. É irrecusável ao servidor quando da convocação para prestar in-formações requeridas pela COMEP.\nParágrafo único. A recusa ensejará a abertura de Processo Administra-tivo Disciplinar - PAD, nos termos da Lei Complementar nº 25, de 27/11/ 1997 e suas alterações posteriores.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Em concluso o trabalho de apuração da COMEP, àqueles que in-fringirem as disposições e preceitos deste Código serão aplicadas penali-dades, sendo elas:\nI - Advertência verbal, podendo acontecer apenas uma única vez; II - Ad-vertência por escrito, e em caso de recidiva na mesma matéria ou acumulo de 03 (três) de matérias alternadas, o caso será encaminhado para aber-tura de PAD. Parágrafo único. As Advertências Verbais serão aplicadas pela COMEP, com a presença do Denunciado e dos demais membros da Comissão, em que se fará registro da mesma, em forma de Ata, onde to-dos os presentes assinarão conjuntamente. CAPÍTULO V DAS DECISÕES E RECURSOS\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Manter-se-á o controle das decisões para evitar entendimentos di-vergentes dos casos já apurados.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. Das decisões finais da COMEP caberá recurso, que deverão ser enviados pelos denunciados no prazo de 15 (quinze) dias, a contar de seu recebimento, primeiramente para a COMEP, onde, logo após, os enviará imediatamente para o superior hierárquico do servidor denunciado, para julgamento.\nI - Após apreciação do recurso, mencionado no caput, que poderá ser pelo acolhimento ou não, o mesmo deverá ser enviado a COMEP, em que, de-verá dar ciência ao Servidor do resultado, e também, para publicação no jornal oficial do Município e encaminhamento de todo o processo para a Secretaria Municipal de Administração, para lançamento na ficha funcional e arquivo em sua pasta pessoal.\nII - Decorrido o prazo, sem manifestação do Denunciado, a COMEP lavra-rá no processo Certidão de Decorrência de Prazo, dará ciência ao Ser-vidor, publicará extrato e encaminhará todo o processo para a Secretaria Municipal de Administração, para lançamento em sua ficha funcional, e ar-quivo em sua pasta pessoal.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DAS DISPOSIÇÕES FINAIS\nArt. 34. As publicações realizadas pela COMEP deverão ser feitas em for-ma de extrato.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. A função pública deve ser tida como exercício profissional, portan-to, se integra na vida particular de cada servidor público, assim os fatos e atos verificados na conduta do dia-a-dia em sua vida privada, poderão acrescer ou diminuir o seu bom conceito na vida funcional.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. A Administração Pública Municipal repudia a pratica da denúncia vazia, irresponsável, conspiratória ou vingativa, mas valoriza a denúncia quando a pessoa denunciante tiver conhecimento de fatos, dados ou situ-ações irregulares envolvendo os servidores públicos municipais.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. O Código de Ética deverá ser regulamentado por Decreto Munici-pal, em até 30 (trinta) dias, após a sua aprovação.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. O presente Código de Ética entrará em vigor em toda Administra-ção Pública Municipal a partir de sua publicação.\nCáceres/MT, 18 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 151, de 18 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2020-00149",
+   "short": "LC 149/2020",
+   "title": "Lei Complementar nº 149, de 15 de janeiro de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/65",
+   "first_law": "lc-2020-00149",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-01-16",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/65/lei_complementar_no_149_de_15_de_janeiro_de_2020.pdf",
+     "sha256": "735530ce8eaff07a6931ad9bafa0fb64ca6b9140f6aaf9d497a39b9010fb8baf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 149, DE 15 DE JANEIRO DE 2020 \"Dispõe sobre a alteração do Regime de Jornada de Trabalho dos ocupantes do cargo efetivo de vigia da Câmara Municipal de Cáceres, previsto na Lei Complementar nº 111/2017 e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, inciso XXV, dispositivos todos da Lei Orgânica do Município, e eu sanciono, a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Esta Lei estabelece a possibilidade de adesão ao novo Regime de Jornada de Trabalho dos ocupantes de cargo efetivo de Vigia da Câmara Municipal de Cáceres que poderá ser alterado peloregime de 12x36, sen-do 12 (doze) horas de trabalho por 36 (trinta e seis) horas de descanso imediatamente posteriores as horas trabalhadas, devendo ser observados ou indenizados os intervalos para repouso e alimentação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Serão abrangidos exclusivamente por esta Lei os Servidores ocu-pantes do Cargo Efetivo de Vigia da Câmara Municipal de Cáceres.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As escalas de trabalho ficarão sob responsabilidade da Chefia Ime-diata.\nParágrafo único. A escala de trabalho dos servidores submetidos à jorna-da de trabalho mencionada no caput deverá ser confeccionada de modo que o servidor possa gozar, no mínimo, de um domingo de folga por mês.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Por conveniência ou particularidade do serviço a escala de trabalho poderá ser parcialmente ou em sua totalidade noturna atendendo as ne-cessidades da Câmara Municipal de Cáceres.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Aos servidores abrangidos por esta Lei será assegurado o paga-mento de adicional noturno, conforme legislação vigente.\n§ 1º Considera-se noturno, para os efeitos deste artigo, o trabalho execu-tado entre as 22 (vinte e duas) horas de um dia e as 05 (cinco) horas do dia seguinte.\n§ 2º A hora do trabalho noturno será computada como de 52 (cinquenta e dois) minutos e 30 (trinta) segundos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O regime de escala 12x36 é a forma de implementação do sistema de compensação de horários, no âmbito da Câmara Municipal de Cáceres.\n§ 1º No sistema de escala de 12x36 horas, consideram-se compensados os repousos semanais remunerados e todos os dias de ponto facultativo no serviço público municipal.\n§ 2º Neste sistema ocorre a compensação do excesso trabalhado em um dia com a redução em outro e, por esta razão, a jornada poderá exceder a oito horas diárias ou quarenta semanais, sem com isso ensejar horas ex-traordinárias.\n§ 3º A jornada disposta no caput seguirá o regime de compensação não podendo ultrapassar o máximo de 200 (duzentas) horas mensais.\n§ 4º O trabalho excedente a sua escala de 12 horas, deverá ser remunera-do com acréscimo de 50% (cinquenta por cento) em dias normais, e 100% (cem por cento) nos domingos e feridos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Durante a carga horária de trabalho de 12(doze) horas, o servidor terá direito a 1 (uma) hora de intervalo para repouso e alimentação.\nParágrafo único. Na hipótese do trabalhador não usufruir integralmente desse intervalo, será devido a remuneração dessa hora com acréscimo no mínimo de 50% (cinquenta por cento) sobre o valor da remuneração da hora normal de trabalho, sendo que a prestação habitual dessas horas ex-tras não descaracteriza o regime de jornada 12x36.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A opção de jornada prevista nesta Lei dependerá da vontade a ser externada pelo requerimento do servidor atualmente lotado na vaga de vi-gia, constituindo-se regra de transição permanente do antigo Regime de Trabalho de 40 (quarenta) horas semanais para o novo Regime de Jorna-da 12x36 horas, sendo 12 (doze) horas de trabalho por 36 (trinta e seis) horas de descanso imediatamente posteriores as 12 (doze) horas traba-lhadas.\n§ 1º Após o processo de solicitação de alteração do Regime de Jornada de Trabalho mediante os critérios fixados, deverá ser publicado ato admi-nistrativo especificando o novo Regime de Jornada de Trabalho que o op-tante passou a exercer.\n§ 2º Apósa publicação do ato administrativo especificando o novo Regime de Jornada de Trabalho que o optante passou a exercer, fica vedado o re-torno ao Regime de Jornada de Trabalho anterior.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições contrárias.\nCáceres/MT, 15 de janeiro de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres SECRETARIA MUNICIPAL DE EDUCAÇÃO ADITIVO Nº 432 ADITIVO DE ALTERAÇÃO DE CARGA HORÁRIA TEMPORÁRIA DE DEZEMBRO 2019/SME EMENTA: ADITIVO CONTRATUAL - PROCESSOS SELETIVO SIMPLIFICADO DE PROVAS E TÍTULOS N° 001/2019 A SECRETÁRIA MUNICIPAL DE EDUCAÇÃO, no uso das suas atribui-ções que lhe confere a Lei nº 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013.\nRESOLVE:\nArt. 1º Acrescentar a carga horária no contrato nº 299, por prazo determi-nado em caráter de excepcional interesse público, com vínculo previden-ciário ao Regime Geral de Previdência Social - INSS, de VANILZA CAR-VALHO DE MELO, Licenciada em Pedagogia para exercer suas funções na E.M Santo Antônio do Caramujo, acréscimo de 20 horas/semanais no período de 02/12/2019, em substituição a professora Tereza Cristina de Oliveira Costa que estava de atestado médico Cáceres, 02 de Dezembro de 2019\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 149, de 15 de janeiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
