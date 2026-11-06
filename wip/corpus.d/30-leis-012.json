@@ -1,0 +1,833 @@
+{
+ "country": {
+  "code": "BR-MT-CACERES",
+  "name": "Cáceres",
+  "slug": "brazil-caceres-city",
+  "lang": "pt",
+  "tz": "America/Cuiaba",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cáceres (SAPL)",
+   "email": "sapl@caceres.mt.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cáceres, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caceres.mt.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "13 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2021-02918": {
+   "label": "Lei nº 2.918, de 5 de fevereiro de 2021",
+   "title": "\"Dispõe sobre a autorização para abertura de Crédito Adicional Especial, em favor do Gabinete do Prefeito e da Secretaria Municipal de Agricultura e Desenvolvimento Econômico dá outras providência.\"",
+   "kind": "law",
+   "enacted": "2021-02-05",
+   "published": "2021-02-09",
+   "url": "https://sapl.caceres.mt.leg.br/norma/306",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02917": {
+   "label": "Lei nº 2.917, de 30 de dezembro de 2020",
+   "title": "\"Altera o nome de Rua Corredor, do bairro Garcez para a Rua Natalina Faria de Arruda e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2020-12-30",
+   "published": "2020-12-31",
+   "url": "https://sapl.caceres.mt.leg.br/norma/177",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2020-00157": {
+   "label": "Lei Complementar nº 157, de 24 de dezembro de 2020",
+   "title": "\"Altera o Código Tributário Municipal Lei nº 148, de 26 de dezembro de 2019, em virtude da edição da Lei nº 175, de 23 de setembro de 2020 que altera e regulamenta o ISSQN referente os planos de saúde e operações de cartões de crédito e débito.\"",
+   "kind": "law",
+   "enacted": "2020-12-24",
+   "published": "2020-12-28",
+   "url": "https://sapl.caceres.mt.leg.br/norma/182",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02912": {
+   "label": "Lei nº 2.912, de 16 de dezembro de 2020",
+   "title": "\"Dispõe sobre a autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Turismo e Cultura e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2020-12-16",
+   "published": "2020-12-17",
+   "url": "https://sapl.caceres.mt.leg.br/norma/120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2020-00156": {
+   "label": "Lei Complementar nº 156, de 16 de dezembro de 2020",
+   "title": "\"Altera o art. 195, da Lei Complementar nº 143, de 12 de julho de 2019, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2020-12-16",
+   "published": "2020-12-17",
+   "url": "https://sapl.caceres.mt.leg.br/norma/118",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02910": {
+   "label": "Lei nº 2.910, de 14 de dezembro de 2020",
+   "title": "\"Dispõe sobre a inclusão da festa da Associação de Produtores Rurais da Piraputanga (Apropira), no Calendário Oficial de eventos do Município de Cáceres - Mato Grosso.\"",
+   "kind": "law",
+   "enacted": "2020-12-14",
+   "published": "2020-12-17",
+   "url": "https://sapl.caceres.mt.leg.br/norma/121",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02908": {
+   "label": "Lei nº 2.908, de 2 de dezembro de 2020",
+   "title": "\"Altera o art. 1º, da Lei nº 2840, de 18 de março de 2020, que dispõe sobre a denominação da Creche Municipal, localizada no Bairro Guanabara.\"",
+   "kind": "law",
+   "enacted": "2020-12-02",
+   "published": "2020-12-09",
+   "url": "https://sapl.caceres.mt.leg.br/norma/106",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02907": {
+   "label": "Lei nº 2.907, de 24 de novembro de 2020",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Assuntos Estratégicos e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-11-24",
+   "published": "2020-12-09",
+   "url": "https://sapl.caceres.mt.leg.br/norma/102",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02896": {
+   "label": "Lei nº 2.896, de 9 de setembro de 2020",
+   "title": "\"Altera o art 1, da Lei n 2807, de 03 de dezembro de 2019, bem como autoriza celebração de Termo de Execução Descentralizada e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2020-09-09",
+   "published": "2020-09-11",
+   "url": "https://sapl.caceres.mt.leg.br/norma/57",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02895": {
+   "label": "Lei nº 2.895, de 8 de setembro de 2020",
+   "title": "\"Dispõe sobre a denominação do Laboratório Municipal de Cáceres, que se denominará \"Erivelton Luciano Silva Martins\".",
+   "kind": "law",
+   "enacted": "2020-09-08",
+   "published": "2020-09-11",
+   "url": "https://sapl.caceres.mt.leg.br/norma/56",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02889": {
+   "label": "Lei nº 2.889, de 13 de agosto de 2020",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Infraestrutura e Logística e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2020-08-13",
+   "published": "2020-08-14",
+   "url": "https://sapl.caceres.mt.leg.br/norma/113",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02887": {
+   "label": "Lei nº 2.887, de 13 de agosto de 2020",
+   "title": "Autoriza o Poder Executivo Municipal a firmar Convênio com a Universidade Federal de Mato Grosso - Fundação UNISELVA e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-08-13",
+   "published": "2020-08-14",
+   "url": "https://sapl.caceres.mt.leg.br/norma/111",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-02877": {
+   "label": "Lei nº 2.877, de 14 de julho de 2020",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação.\"",
+   "kind": "law",
+   "enacted": "2020-07-14",
+   "published": "2020-07-16",
+   "url": "https://sapl.caceres.mt.leg.br/norma/35",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2021-02918",
+   "short": "Lei 2918/2021",
+   "title": "Lei nº 2.918, de 5 de fevereiro de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/306",
+   "first_law": "lei-2021-02918",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-02-09",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/306/lei_no_2.918_de_05_de_fevereiro_de_2021.pdf",
+     "sha256": "41709dbca93a12b19e066b11c3ec16079d5e3e1a96e2e65cd26dae7faaffe83c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.918, DE 05 DE FEVEREIRO DE 2021 \"Dispõe sobre a autorização para abertura de Crédito Adicional Especial, em favor do Gabinete do Prefeito e da Secretaria Municipal de Agri-cultura e Desenvolvimento Econômico dá outras providência.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica aberto, ao Orçamento vigente, Crédito Adicional Especial no valor de R$57.800,00 (cinquenta e sete mil e oitocentos reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Crédito preconizado no art. 1º desta Lei destinar-se-á a cobrir despesas do Gabinete do Prefeito e da Secretaria Municipal de Agricultura e Desenvolvimento Econômico, pela inclusão de categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elemento de despesa, fonte de recursos e terão as seguintes características funcionais-programáticas e financeiras:\nÓrgão:\n02 - GABINETE DO PREFEITO Unidade:\n01 - GABINETE DO PREFEITO Função:\n04 - Administração Subfunção:\n122 - Administração Geral Programa:\n1007 - Gestão de Excelência Proj/Atividade:\n2.006 - Manut. e Encargos com as atividades do Gabinete do Prefeito Natureza da Despesa Fonte de Recursos Valor R$ 3.1.91.13.00 Obrigações Patronais 0.1.00 Recursos Ordinários 6.300,00 Órgão:\n11 - SEC. MUN. DE AGRICULTURA E DESENVOLVIMENTO ECONÔMICO Unidade:\n01 - SEC. MUN. DE AGRICULTURA E DESENVOLVIMENTO ECONÔMICO Função:\n20 - Agricultura Subfunção:\n122 - Administração Geral Programa:\n1006 - Desenvolvimento Econômico Proj/Atividade:\n2.089 - Manut. e Encargos com as atividades da Secretaria de Agricultura e Desenvolvimento Econômico Natureza da Despesa Fonte de Recursos Valor R$ 3.1.91.13.00 Obrigações Patronais 0.1.00 Recursos Ordinários 51.500,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 2o decorrem das anulações parciais de dotação orçamentária, consoante o que dispõe o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, conforme discriminação:\nÓrgão:\n02 - GABINETE DO PREFEITO Unidade:\n01 - GABINETE DO PREFEITO Função:\n04 - Administração Subfunção:\n122 - Administração Geral Programa:\n1007 - Gestão de Excelência Proj/Atividade:\n2.006 - Man. e Encargos com as atividades do Gabinete do Prefeito Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.13.00 Obrigações Patronais 0.1.00 Recursos Ordinários 6.300,00 Órgão:\n11 - SEC. MUN. DE AGRICULTURA E DESENVOLVIMENTO ECONÔMICO Unidade:\n01 - SEC. MUN. DE AGRICULTURA E DESENVOLVIMENTO ECONÔMICO Função:\n20 - Agricultura Subfunção:\n122 - Administração Geral Programa:\n1006 - Desenvolvimento Econômico Proj/Atividade:\n2.089 - Manut. e Encargos com as atividades da Secretaria de Agricultura e Desenvolvimento Econômico Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.94.00 Indenizações e Restituições Trabalhis-tas 0.1.00 Recursos Ordinári-os 51.500,00\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão da categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elemento de despesa e fonte de recursos, contida nesta Lei, o Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, em 05 de fevereiro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.918, de 5 de fevereiro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02917",
+   "short": "Lei 2917/2020",
+   "title": "Lei nº 2.917, de 30 de dezembro de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/177",
+   "first_law": "lei-2020-02917",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-31",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/177/lei_no_2.917_de_30_de_dezembro_de_2020.pdf",
+     "sha256": "bafb7f826ffd11486c35be2034f6a41170e87a6fa314f30136c8077d3ca6525d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.917, DE 30 DE DEZEMBRO DE 2020 \"Altera o nome da Rua Corredor, do bairro Garcez, para Rua Natalina Faria de Arruda e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Passa a denominar-se Rua NATALINA FARIA DE ARRUDA, a rua atualmente denominada \"CORREDOR\", do Bairro Garcez, nesta cidade de Cáceres-MT.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Revogadas as disposições em contrário.\nCáceres/MT, em 30 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.917, de 30 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2020-00157",
+   "short": "LC 157/2020",
+   "title": "Lei Complementar nº 157, de 24 de dezembro de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/182",
+   "first_law": "lc-2020-00157",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-28",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/182/lei_complementar_no_157_de_24_de_dezembro_de_2020.pdf",
+     "sha256": "b7a7e77301a9cf95ed43c9206d76f9ca9a4859edcf32d3b8d780a498c33f3abd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 157, DE 24 DE DEZEMBRO DE 2020 \"Altera o Código Tributário Municipal Lei nº 148, de 26 de dezembro de 2019, em virtude da edição da Lei nº 175, de 23 de setembro de 2020 que altera e regulamenta o ISSQN referente os planos de saúde e operações de cartões de crédito e débito.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 70, da Lei Complementar nº 148, de 26 de dezembro de 2019, que institui o Código Tributário do Município de Cáceres, passa a vi-gorar com as seguintes alterações e acrescido dos §§ 8º ao 12:\n\"Art. 70..........................................................................................................\n..........\n......................................................................................................................\n................\n(...)\nXXIII - do domicílio do tomador do serviço do subitem 15.09.\n(...)\n§ 4º Na hipótese de descumprimento do disposto no caput ou no parágrafo primeiro, ambos do artigo 8-A da Lei Complementar 116 de 31 de junho de 2003, o imposto será devido no local do estabelecimento do tomador ou intermediário do serviço ou, na falta de estabelecimento, onde ele estiver domiciliado.\n§ 5º Ressalvadas as exceções e especificações estabelecidas nos §§ 6º a 12 deste artigo, considera-se tomador dos serviços referidos nos inci-sos XXI, XXII e XXIII do caput deste artigo o contratante do serviço e, no caso de negócio jurídico que envolva estipulação em favor de unidade da pessoa jurídica contratante, a unidade em favor da qual o serviço foi esti-pulado, sendo irrelevantes para caracterizá-la as denominações de sede, filial, agência, posto de atendimento, sucursal, escritório de representação ou contato ou quaisquer outras que venham a ser utilizadas.\n§ 6º No caso dos serviços de planos de saúde ou de medicina e congê-neres, referidos nos subitens 4.22 e 4.23 da lista de serviços anexa a esta Lei Complementar, o tomador do serviço é a pessoa física beneficiária vin-culada à operadora por meio de convênio ou contrato de plano de saúde individual, familiar, coletivo empresarial ou coletivo por adesão.\n§ 7º Nos casos em que houver dependentes vinculados ao titular do plano, será considerado apenas o domicílio do titular para fins do disposto no § 6º deste artigo.\n§ 8º No caso dos serviços de administração de cartão de crédito ou débito e congêneres, referidos no subitem 15.01 da lista de serviços anexa a esta Lei Complementar, prestados diretamente aos portadores de cartões de crédito ou débito e congêneres, o tomador é o primeiro titular do cartão.\n§ 9º O local do estabelecimento credenciado é considerado o domicílio do tomador dos demais serviços referidos no subitem 15.01 da lista de ser-viços anexa a esta Lei Complementar relativos às transferências realiza-das por meio de cartão de crédito ou débito, ou a eles conexos, que sejam prestados ao tomador, direta ou indiretamente, por:\nI - bandeiras;\nII - credenciadoras; ou\nIII - emissoras de cartões de crédito e débito.\n§ 10. No caso dos serviços de administração de carteira de valores mo-biliários e dos serviços de administração e gestão de fundos e clubes de investimento, referidos no subitem 15.01 da lista de serviços anexa a esta Lei Complementar, o tomador é o cotista.\n§ 11. No caso dos serviços de administração de consórcios, o tomador de serviço é o consorciado.\n§ 12. No caso dos serviços de arrendamento mercantil, o tomador do ser-viço é o arrendatário, pessoa física ou a unidade beneficiária da pessoa jurídica, domiciliado no País, e, no caso de arrendatário não domiciliado no País, o tomador é o beneficiário do serviço no País.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Lei Complementar nº 148, de 26 de dezembro de 2019, que ins-titui o Código Tributário do Município de Cáceres, passa a vigorar com as seguintes inclusões de artigos:\n"
+      },
+      "art-0070-a": {
+       "label": "Art. 70 - A",
+       "kind": "article",
+       "text": "Art. 70 - A. O ISSQN incidente sobre os serviços previstos nos subitens 4.\n22, 4.23, 5.09, 15.01 e 15.09 da lista de serviços anexa à Lei Complemen-tar nº 148 de 26 de dezembro de 2019; altera dispositivos da referida Lei Complementar; prevê regra de transição para a partilha do produto da ar-recadação do ISSQN entre o Município do local do estabelecimento pres-tador e o Município do domicílio do tomador relativamente aos serviços de que trata, cujo período de apuração esteja compreendido entre a data de publicação desta Lei Complementar e o último dia do exercício financeiro de 2022; e dá outras providências.\n"
+      },
+      "art-0070-b": {
+       "label": "Art. 70 - B",
+       "kind": "article",
+       "text": "Art. 70 - B. O ISSQN devido em razão dos serviços referidos no art. 70 - A será apurado pelo contribuinte e declarado por meio de sistema eletrônico de padrão unificado em todo o território nacional.\n§ 1º O sistema eletrônico de padrão unificado de que trata o caput será de-senvolvido pelo contribuinte, individualmente ou em conjunto com outros contribuintes sujeitos às disposições desta Lei Complementar, e seguira leiautes e padrões definidos pelo Comitê Gestor das Obrigações Acessó-rias do ISSQN (CGOA), nos termos do art. 9 e 10 da Lei Complementar nº 175 de 23 de setembro de 2020.\n§ 2º O contribuinte devera franquear aos Municípios e ao Distrito Federal acesso mensal e gratuito ao sistema eletrônico de padrão unificado utiliza-do para cumprimento da obrigação acessória padronizada.\n§ 3º Quando o sistema eletrônico de padrão unificado for desenvolvido em conjunto por mais de um contribuinte, cada contribuinte acessara o siste-ma exclusivamente em relação às suas próprias informações.\n§ 4º Os Municípios e o Distrito Federal acessarão o sistema eletrônico de padrão unificado dos contribuintes exclusivamente em relação às informa-ções de suas respectivas competências.\n"
+      },
+      "art-0070-c": {
+       "label": "Art. 70 - C",
+       "kind": "article",
+       "text": "Art. 70 - C. O contribuinte do ISSQN declarará as informações objeto da obrigação acessória de que trata esta Lei Complementar de forma padro-nizada, exclusivamente por meio do sistema eletrônico de que trata o art.\n70 - B, até o 25º (vigésimo quinto) dia do mês seguinte ao de ocorrência dos fatos geradores.\nParágrafo único. A falta da declaração, na forma do caput, das informa-ções relativas a determinado Município ou ao Distrito Federal sujeitará o contribuinte às disposições da respectiva legislação.\n"
+      },
+      "art-0070-d": {
+       "label": "Art. 70 - D",
+       "kind": "article",
+       "text": "Art. 70 - D. Cabe ao Município fornecer as seguintes informações di-retamente no sistema eletrônico do contribuinte, conforme definições do CGOA:\nI - alíquotas, conforme o período de vigência, aplicadas aos serviços refe-ridos no art. 70-A desta Lei Complementar;\nII - arquivos da legislação vigente no Município que versem sobre os ser-viços referidos no art. 70-A desta Lei Complementar;\nIII - dados do domicílio bancário para recebimento do ISSQN.\n§ 1º Os Municípios e o Distrito Federal terão até o último dia do mês sub-sequente ao da disponibilização do sistema de cadastro para fornecer as informações de que trata o caput, sem prejuízo do recebimento do impos-to devido retroativo a janeiro de 2021.\n§ 2º Na hipótese de atualização, pelos Municípios e pelo Distrito Federal, das informações de que trata o caput, essas somente produzirão efeitos no período de competência mensal seguinte ao de sua inserção no siste-ma, observado o disposto no art. 150, inciso III, alíneas \"b\" e \"c\", da Cons-tituição Federal, no que se refere à base de cálculo e à alíquota, bem como ao previsto no § 1º deste artigo.\n§ 3º É de responsabilidade dos Municípios e do Distrito Federal a higidez dos dados que esses prestarem no sistema previsto no caput, sendo ve-dada a imposição de penalidades ao contribuinte em caso de omissão, de inconsistência ou de inexatidão de tais dados.\n"
+      },
+      "art-0070-e": {
+       "label": "Art. 70 - E",
+       "kind": "article",
+       "text": "Art. 70 - E. Ressalvadas as hipóteses previstas nesta Lei Complementar, é vedada aos Municípios e ao Distrito Federal a imposição a contribuintes não estabelecidos em seu território de qualquer outra obrigação acessória com relação aos serviços referidos no art. 70 - A, inclusive a exigência de inscrição nos cadastros municipais e distritais ou de licenças e alvarás de abertura de estabelecimentos nos respectivos Municípios e no Distrito Fe-deral.\n"
+      },
+      "art-0070-f": {
+       "label": "Art. 70 - F",
+       "kind": "article",
+       "text": "Art. 70 - F. A emissão, pelo contribuinte, de notas fiscais de serviços re-feridos no art. 70 - A pode ser exigida, nos termos da legislação de cada Município e do Distrito Federal, exceto para os serviços descritos nos su-bitens 15.01 e 15.09, que são dispensados da emissão de notas fiscais.\n"
+      },
+      "art-0070-g": {
+       "label": "Art. 70 - G",
+       "kind": "article",
+       "text": "Art. 70 - G. O ISSQN de que trata esta Lei Complementar será pago até o 15º (décimo quinto) dia do mês subsequente ao de ocorrência dos fatos geradores, exclusivamente por meio de transferência bancária, no âmbito do Sistema de Pagamentos Brasileiro (SPB), ao domicílio bancário infor-mado pelos Municípios e pelo Distrito Federal, nos termos do inciso III do art. 70 - D.\n§ 1º Quando não houver expediente bancário no 15º (décimo quinto) dia do mês subsequente ao de ocorrência dos fatos geradores, o vencimento do ISSQN será antecipado para o 1º (primeiro) dia anterior com expedien-te bancário.\n§ 2º O comprovante da transferência bancária emitido segundo as regras do SPB é documento hábil para comprovar o pagamento do ISSQN.\n"
+      },
+      "art-0070-h": {
+       "label": "Art. 70 - H",
+       "kind": "article",
+       "text": "Art. 70 - H. É vedada a atribuição, a terceira pessoa, de responsabilidade pelo crédito tributário relativa aos serviços referidos no art. 70 - A desta Lei Complementar, permanecendo a responsabilidade exclusiva do contri-buinte.\n"
+      },
+      "art-0070-i": {
+       "label": "Art. 70 - I",
+       "kind": "article",
+       "text": "Art. 70 - I. Em relação às competências de janeiro, fevereiro e março de 2021, é assegurada ao contribuinte a possibilidade de recolher o ISSQN e de declarar as informações objeto da obrigação acessória de que trata o art. 70 - B desta Lei Complementar até o 15º (décimo quinto) dia do mês de abril de 2021, sem a imposição de nenhuma penalidade.\nParágrafo único. O ISSQN de que trata o caput será atualizado pela taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, a partir do 1º (primeiro) dia do mês subsequente ao mês de seu vencimento normal até o mês anterior ao do pagamento, e pela ta-xa de 1% (um por cento) no mês de pagamento.\n"
+      },
+      "art-0070-j": {
+       "label": "Art. 70 - J",
+       "kind": "article",
+       "text": "Art. 70 - J. Oproduto da arrecadação do ISSQN relativo aos serviços des-critos nos subitens 4.22, 4.23, 5.09, 15.01 e 15.09 da lista de serviços ane-xa à Lei Complementar nº 148 de 26 de dezembro de 2019, cujo perío-do de apuração esteja compreendido entre a data de publicação desta Lei Complementar e o último dia do exercício financeiro de 2022 será partilha-do entre o Município do local do estabelecimento prestador e o Município do domicílio do tomador desses serviços, da seguinte forma:\nI - relativamente aos períodos de apuração ocorridos no exercício de 2021, 33,5% (trinta e três inteiros e cinco décimos por cento) do produto da arre-cadação pertencerão ao Município do local do estabelecimento prestador do serviço, e 66,5% (sessenta e seis inteiros e cinco décimos por cento), ao Município do domicílio do tomador;\nII - relativamente aos períodos de apuração ocorridos no exercício de 2022, 15% (quinze por cento) do produto da arrecadação pertencerão ao Município do local do estabelecimento prestador do serviço, e 85% (oiten-ta e cinco por cento), ao Município do domicílio do tomador;\nIII - relativamente aos períodos de apuração ocorridos a partir do exercício de 2023, 100% (cem por cento) do produto da arrecadação pertencerão ao Município do domicílio do tomador.\n§ 1º Na ausência de convênio, ajuste ou protocolo firmado entre os Mu-nicípios interessados ou entre esses e o CGOA para regulamentação do disposto no caput deste artigo, o Município do domicílio do tomador do serviço deverá transferir ao Município do local do estabelecimento presta-dor a parcela do imposto que lhe cabe até o 5º (quinto) dia útil seguinte ao seu recolhimento.\n§ 2º O Município do domicílio do tomador do serviço poderá atribuir às ins-tituições financeiras arrecadadoras a obrigação de reter e de transferir ao Município do estabelecimento prestador do serviço os valores correspon-dentes à respectiva participação no produto da arrecadação do ISSQN.\nArt. 3º O §2º, do art. 74, da Lei Complementar nº 148, de 26 de dezembro de 2019, passa a vigorar com as seguintes inclusões:\n\"Art.74..........................................................................................................\n......................................................................................................................\n......\n(...)\n§2º.................................................................................................................\n....\nIII - A pessoa jurídica tomadora ou intermediária de serviços, ainda que imune ou isenta, na hipótese prevista no §4º do art. 70 desta Lei Comple-mentar.\nIV - As pessoas referidas nos incisos II ou III do § 9º do art. 70 desta Lei Complementar, pelo imposto devido pelas pessoas a que se refere o inci-so I do mesmo parágrafo, em decorrência dos serviços prestados na forma do subitem 15.01 da lista de serviços anexa a esta Lei Complementar.\nArt. 4º A Tabela II - TABELA PARA COBRANÇA DO IMPOSTO SOBRE SERVIÇOS DE QUALQUER NATUREZA (ISSQN) passa a vigorar confor-me tabela anexa a presente Lei Complementar.\nArt. 5º Esta Lei Complementar entrará em vigor a partir de sua publicação.\nCáceres/MT, em 24 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 157, de 24 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02912",
+   "short": "Lei 2912/2020",
+   "title": "Lei nº 2.912, de 16 de dezembro de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/120",
+   "first_law": "lei-2020-02912",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-17",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/120/lei_no_2.912_de_16_de_dezembro_de_2020.pdf",
+     "sha256": "e7a5fbe653a11f409b6499c13c2b6f8926d2bd733b717a0d0a4c25b7ea57451b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.912, DE 16 DE DEZEMBRO DE 2020 \"Dispõe sobre a autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Turismo e Cultura e dá ou-tras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica aberto, ao Orçamento vigente, Crédito Adicional Especial no valor de R$ 741,55 (setecentos e quarenta e um reais e cinquenta e cinco centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Crédito preconizado no art. 1º desta Lei destinar-se-á a cobrir despesas da Secretaria Municipal de Turismo e Cultura, pelas inclusões de projeto, categoria econômica, grupo de natureza de despesa, modali-dade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECRETARIA MUNICIPAL DE TURISMO E CULTU-RA Função:\n23 - Comércio e Serviços Subfunção:\n695 - Turismo Programa:\n1006 - DESENVOLVIMENTO ECÔNOMICO Proj/Ativida-de:\n1.176 - APOIO E PROMOCAO DO TURISMO, ECOTURISMO, FEIRAS E EVENTOS Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.93.00 Indenizações e Restituições 0.3.24 - 110 Transferências de Convênios - Ou-tros (não relacionados à Educação/Saúde/Assist.\nSocial) 741,40 3.3.90.93.00 Indenizações e Restituições 0.1.24 - 111 Transferências de Convênios - Ou-tros (não relacionados à Educação/Saúde/Assist.\nSocial) - remuneração de depósitos.\n0,15\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n2o decorre da anulação parcial de dotação orçamentária, de acordo com o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964 bem como superávit financeiro apurado em balanço patrimonial do exercí-cio anterior:\nÓrgão:\n04 - SEC. MUNICIPAL DE ADMINISTRAÇÃO Unidade:\n01 - SECRETARIA MUNICIPAL DE ADMINISTRA-ÇÃO Função:\n24 - Comunicações Subfunção:\n721 - Comunicações Postais Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n2.019 - MAN C/ AS ATIVIDADES DA AGÊNCIA DE COR-REIOS COMUNITÁRIA Natureza da Despe-sa Fonte de Recursos Valor R$ 4.4.90.52.00 Equipamentos e Material Perma-nente 0.1.24 - 111 Transferências de Convênios - Ou-tros (não relacionados à Educação/Saúde/As-sist. Social) - remuneração de depósitos.\n0,15\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, em 16 de dezembro de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres DECRETO Nº692, DE 15/12/2020.\nAbre Crédito Adicional Suplementar e da outras providências.\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE ESTADO DE MA-TO GROSSO, no uso e gozo de suas legais atribuições e de acordo com a Lei N.º 2.827/2019.\nDECRETA\nArt. 1º - Fica aberto o Crédito Adicional Suplementar nos termos do item III, parágrafo primeiro do Art. 43 da Lei n.º 4.320 de 17 de março de 1964, no valor de R$100.000,00 distribuídos as seguintes dotações:\n01 01 01 CÂMARA MUNICIPAL 10 01.031.1001.2001.0000 MANUT. E ENC. COM A CAMARA MUNICI-PAL 100.000,00 3.1.90.94.00 INDENIZAÇÕES E RESTITUIÇÕES TRABALHISTAS F.R.\nGrupo: 1.00\nArt. 2º - Para cumprimento do artigo anterior e de acordo com o art. 43, parágrafo 1º inciso III da Lei Federal nº 4.320/64 ficam parcialmente anu-ladas as seguintes dotações orçamentárias:\n01 01 01 CÂMARA MUNICIPAL 6 01.031.1001.2001.0000MANUT. E ENC. COM A CAMARA MUNICIPAL -100.000,00 3.1.90.11.00 VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL F.R. Grupo: 1.00\nArt. 3º - Este decreto entrará em vigor na data de sua publicação.\nArt. 4° - Revogam-se as disposições em contrário.\nPREFEITURA MUNICIPAL DE CÁCERES-MT, 15 DE DEZEMBRO DE 2020.\nFRANCIS MARIS CRUZ Prefeito de Cáceres AGUAS DO PANTANAL EXTRATO PUBLICAÇÃO DO CONTRATO N° 52/2020 - SSAAP O Serviço de Saneamento Ambiental Aguas do Pantanal, pessoa jurídica de direito público interno, inscrita no CNPJ 22.794.608/0001-78, comunica:\nCONTRATO ADMINISTRATIVO Nº 52/2020 SSAAP CONTRATANTE: SERVIÇO DE SANEAMENTO AMBIENTAL AGUAS DO PANTANAL CONTRATADA: LIDER ENGENHARIA E GESTÃO DE CIDADES LTDA - ME OBJETO: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS TÉCNICOS PARA REVISÃO E ATUALIZA-ÇÃO DO PLANO MUNICIPAL DE SANEAMENTO BÁSICO (PMSB) E ELABORAÇÃO DO PLANO MUNICIPAL DE GESTÃO INTEGRADA DE RESÍDUOS SÓLIDOS (PMGIRS) DO MUNICÍPIO DE CÁCERES/MT, nas fases e especificações detalhadas no Termo de Referência e nos compo-nentes que o integram (ANEXO I DO EDITAL DA TOMADA DE PREÇOS N° 03/2020).\nVALOR TOTAL: R$ 95.680,00 (Noventa e cinco mil seiscentos e oiten-ta reais) VIGÊNCIA: 12 (DOZE) MESES.\nPRAZO DE EXECUÇÃO: 240 (DUZENTOS E QUARENTA) DIAS COR-RIDOS.\nFicha/Ór-gão/Unida-de Funcional-Programática Natureza da Despesa Fonte de Re-cursos 43.04.18 17.512.\n1011.2211 3.3.90.39 - Outros Serviços e Terceiros - Pessoa Jurídica 100 - Recur-sos Próprios Cáceres - MT, 16 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.912, de 16 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2020-00156",
+   "short": "LC 156/2020",
+   "title": "Lei Complementar nº 156, de 16 de dezembro de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/118",
+   "first_law": "lc-2020-00156",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-17",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/118/lei_complementar_no_156_de_16_de_dezembro_de_2020.pdf",
+     "sha256": "2e7e9164df0cabc336075a9fbebdff82e3f0bf819a2cafae561fa1291156d43b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 156, DE 16 DE DEZEMBRO DE 2020 \"Altera o art. 195, da Lei Complementar nº 143, de 12 de julho de 2019, e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar n° 143, de 12 de julho de 2019, passa a vigo-rar com as seguintes alterações e acréscimos:\n\"Art. 195. Sem prejuízo dos aportes mensais previstos no art. 95 desta lei, bem como das avaliações atuarias anuais, ficam mantidos os aportes adicionais, para fins de cobertura do déficit técnico, a serem efetuados na forma desta lei.\n§ 1º Os aportes serão repassados ao PREVI-CÁCERES até o último dia de cada mês, conforme previsão constante da Portaria MF nº 464/2018.\n§ 2º Na hipótese de os aportes previstos neste artigo não serem repassa-dos nas datas e condições fixadas, serão aplicadas as disposições esta-belecidas no art.102 desta lei.\n§ 3º Os valores dos aportes anuais a que se refere o caput deste artigo deverão ser equivalentes aos dispostos em planilhas atualizadas anual-mente, considerando a atualização monetária equivalente à meta atuarial de investimento do RPPS, da data de referência da referida Planilha até a data de realização do aporte.\n§ 4º A planilha de atualização dos Aportes Anuais definidos no Estudo Atu-arial do exercício corrente, segue anexo à esta lei e dela é parte integrante, os quais entrarão em vigor a partir da publicação da presente, retroagindo seus efeitos a partir de 01/janeiro/2020.\n§ 5º O Relatório Técnico de Avaliação Atuarial 2020, que dispõe sobre os resultados da Previdência do Município de Cáceres, é parte integrante desta lei.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPrefeitura Municipal de Cáceres - MT, 16 de dezembro de 2020.\nFRANCIS MARIS CRUZ PREFEITO MUNICIPAL PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.910, DE 14 DE DEZEMBRO DE 2020 \"Dispõe sobre a inclusão da festa da Associação de Produtores Ru-rais da Piraputanga (Apropira), no Calendário Oficial de eventos do Município de Cáceres - Mato Grosso.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu san-ciono a presente Lei.\nArt. 1º Fica instituído e incluso o dia 15 de setembro no Calendário Oficial de eventos do Município de Cáceres - Mato Grosso, o dia da festa da As-sociação de Produtores Rurais da Piraputanga (Apropira).\nArt. 2º O Poder Executivo Municipal regulamentará, no que couber a pre-sente Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Revogam-se as disposições em contrário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, em 14 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 156, de 16 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02910",
+   "short": "Lei 2910/2020",
+   "title": "Lei nº 2.910, de 14 de dezembro de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/121",
+   "first_law": "lei-2020-02910",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-17",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/121/lei_no_2.910_de_14_de_dezembro_de_2020.pdf",
+     "sha256": "a697cea0c2dc6de6d51af34b831dfc387ea21770749e98cb84bbcd5ac330c7df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.910, DE 14 DE DEZEMBRO DE 2020 \"Dispõe sobre a inclusão da festa da Associação de Produtores Ru-rais da Piraputanga (Apropira), no Calendário Oficial de eventos do Município de Cáceres - Mato Grosso.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu san-ciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído e incluso o dia 15 de setembro no Calendário Oficial de eventos do Município de Cáceres - Mato Grosso, o dia da festa da As-sociação de Produtores Rurais da Piraputanga (Apropira).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo Municipal regulamentará, no que couber a pre-sente Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Revogam-se as disposições em contrário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, em 14 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.910, de 14 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02908",
+   "short": "Lei 2908/2020",
+   "title": "Lei nº 2.908, de 2 de dezembro de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/106",
+   "first_law": "lei-2020-02908",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/106/lei_no_2.908_de_02_de_dezembro_de_2020.pdf",
+     "sha256": "2fd7ca599b3fb3723ec1b3b0b14c0445476efee658f15f2bb2e0949b8ef6787a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.908, DE 02 DE DEZEMBRO DE 2020 \"Altera o art. 1º, da Lei nº 2.840, de 18 de março de 2020, que dispõe sobre a denominação da Creche Municipal localizada no Bairro Gua-nabara.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 1º, da Lei nº 2.840, de 18 de março de 2020,passa a vigorar com a seguinte redação:\n\"Art. 1º A Creche Municipal que já existe no Bairro Guanabara, nesta ci-dade de Cáceres/MT, passará a denominar-se: ESCOLA MUNICIPAL DE EDUCAÇÃO INFANTIL: \"IRENE COELHO CRUZ\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, em 02 de dezembro de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.907, DE 24 DE NOVEMBRO DE 2020 \"Dispõe sobre a autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal Especial de Assuntos Estratégi-cos e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\nArt. 1° Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$136.000,00 (cento e trinta e seis mil reais).\nArt. 2° O Crédito preconizado no art. 1º desta Lei destinar-se-á a cobrir despesas da Secretaria Municipal Especial de Assuntos Estratégicos, pe-las inclusões de projeto, categoria econômica, grupo de natureza de des-pesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n03 - SEC. MUNICIPAL ESPECIAL DE ASSUNTOS ES-TRATÉGICOS Unidade:\n01 - SEC. MUNICIPAL ESPECIAL DE ASSUNTOS ES-TRATÉGICOS Função:\n04 - Administração Subfunção:\n182 - Defesa Civil Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n1.284 - RECONSTRUÇÃO DE IMOVEIS ATINGIDOS POR DE-SASTRES NATURAIS Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.51.00 Obras e Instala-ções 0.1.24 Transferências de Convênios - Outros (não relacionados à Educação/Saúde/Assist.\nSocial) 136.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n2º decorre da anulação parcial de dotação orçamentária, de acordo com o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, con-forme discriminação:\nÓrgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECECRETARIA MUNICIPAL DE TURISMO E CULTURA Função:\n13 - Cultura Subfunção:\n391 - Patrimônio Histórico, Artístico e Arqueológico Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n1.138 - REQUALIFICACAO DE AREAS URBANAS TOMBA-DAS Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.51.00 Obras e Instala-ções 0.1.24 Transferências de Convênios - Outros (não relacionados à Educação/Saúde/Assist.\nSocial) 136.\n000,00\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, em 24 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.908, de 2 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02907",
+   "short": "Lei 2907/2020",
+   "title": "Lei nº 2.907, de 24 de novembro de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/102",
+   "first_law": "lei-2020-02907",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/102/lei_no_2.907_de_24_de_novembro_de_2020.pdf",
+     "sha256": "66016043aa157993952b05df461849ac6e07b55d04ae766fa6c36255d5f6ea4b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.907, DE 24 DE NOVEMBRO DE 2020 \"Dispõe sobre a autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal Especial de Assuntos Estratégi-cos e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$136.000,00 (cento e trinta e seis mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Crédito preconizado no art. 1º desta Lei destinar-se-á a cobrir despesas da Secretaria Municipal Especial de Assuntos Estratégicos, pe-las inclusões de projeto, categoria econômica, grupo de natureza de des-pesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n03 - SEC. MUNICIPAL ESPECIAL DE ASSUNTOS ES-TRATÉGICOS Unidade:\n01 - SEC. MUNICIPAL ESPECIAL DE ASSUNTOS ES-TRATÉGICOS Função:\n04 - Administração Subfunção:\n182 - Defesa Civil Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n1.284 - RECONSTRUÇÃO DE IMOVEIS ATINGIDOS POR DE-SASTRES NATURAIS Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.51.00 Obras e Instala-ções 0.1.24 Transferências de Convênios - Outros (não relacionados à Educação/Saúde/Assist.\nSocial) 136.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n2º decorre da anulação parcial de dotação orçamentária, de acordo com o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, con-forme discriminação:\nÓrgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECECRETARIA MUNICIPAL DE TURISMO E CULTURA Função:\n13 - Cultura Subfunção:\n391 - Patrimônio Histórico, Artístico e Arqueológico Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n1.138 - REQUALIFICACAO DE AREAS URBANAS TOMBA-DAS Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.51.00 Obras e Instala-ções 0.1.24 Transferências de Convênios - Outros (não relacionados à Educação/Saúde/Assist.\nSocial) 136.\n000,00\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, em 24 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.907, de 24 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02896",
+   "short": "Lei 2896/2020",
+   "title": "Lei nº 2.896, de 9 de setembro de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/57",
+   "first_law": "lei-2020-02896",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-09-11",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/57/lei_no_2.896_de_09_de_setembro_de_2020.pdf",
+     "sha256": "9352f4d06a291a1818fc4420d8ed87b30e23b63a0649ed795ce5089749758160",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.896, DE 09 DE SETEMBRO DE 2020 \"Altera o art. 1º, da Lei nº 2.807, de 03 de dezembro de 2019, bem co-mo autoriza a celebração de Termo de Execução Descentralizada e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 1º, da Lei nº 2.807, de 03 de dezembro de 2019,passa a vi-gorar com a seguinte redação:\nArt. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto à CAIXA ECONÔMICA FEDERAL, até o valor de R$ 129.744.665,41 (cento e vinte e nove milhões, setecentos e quarenta e quatro mil, seiscen-tos e sessenta e cinco reais e quarenta e um centavos), no âmbito do pro-grama de financiamento AVANÇAR CIDADES, consoante INSTRUÇÃO NORMATIVA Nº 22, DE 3 DE AGOSTO DE 2018, nos termos da Reso-lução CMN nº 4.589, de 29.06.2017, e suas alterações, com participação do Município, a título de contrapartida, no valor de R$ 6.828.666,62 (seis milhões, oitocentos e vinte e oito mil, seiscentos e sessenta e seis reais e sessenta e dois centavos), destinados à efetivação do Projeto Executivo de Esgotamento Sanitário em todo Município de Cáceres, com construção de rede coletora e reator de tratamento, observada a legislação vigente, em especial as disposições da Lei Complementar n° 101, de 04 de maio de 2000.\nParágrafo único. Os recursos provenientes da operação de crédito auto-rizada serão obrigatoriamente aplicados na execução dos empreendimen-tos previstos no caput deste artigo, sendo vedada a aplicação de tais re-cursos em despesas correntes, em consonância com o § 1º do art. 35 da Lei Complementar Federal nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Autoriza o Poder Executivo Municipal a realizar Termo de Execução Descentralizada com o Serviço de Saneamento Ambiental Aguas do Pan-tanal, pessoa jurídica de direito público interno, inscrita no CNPJ 22.794.\n608/0001-78, com a finalidade de promover a efetivação do Projeto Execu-tivo de Esgotamento Sanitário em todo Município de Cáceres, com cons-trução de rede coletora e reator de tratamento, que será financiado por meio da contratação da operação de crédito com a CAIXA ECONÔMICA FEDERAL, com autorização dada pela Lei nº 2.807, de 03 de dezembro de 2019 e por meio de recursos próprios.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O Serviço de Saneamento Ambiental Aguas do Pantanal fica auto-rizado a realizar pagamentos relacionados aos encargos e taxas adminis-trativas vinculadas a operação de crédito autorizada pela Lei nº 2.807, de 03 de dezembro de 2019, que tenha por objeto a concretização do Projeto Executivo de Esgotamento Sanitário em todo Município de Cáceres, e que sejam indispensáveis para liberação do financiamento.\n"
+      },
+      "art-0003-a": {
+       "label": "Art. 3º- A",
+       "kind": "article",
+       "text": "Art. 3º- A. As autorizações previstas respectivamente nos artigos 2º e 3º, desta lei, só poderão ser realizadas mediante autorização e anuência ex-pressa da Caixa Econômica Federal, sob pena de total nulidade do Termo de Execução Descentralizada, sem prejuízo da apuração da responsabili-dade do agente público a que tiver dado causa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° As despesas decorrentes da execução da presente lei correrão por conta de dotações orçamentárias específicas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, em 09 de setembro de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.895, DE 08 DE SETEMBRO DE 2020 Dispõe sobre a denominação do Laboratório Municipal de Cáceres, que se denominará \"Erivelton Luciano Silva Martins\".\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu san-ciono a presente Lei.\nArt. 1º O Laboratório Municipal de Cáceres, localizado na Av. São João (Trancredo Neves) nº 600, no prédio do antigo hospital Bom Samaritano em Cáceres/MT, passará a denominar-se \"Erivelton Luciano Silva Mar-tins\".\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres-MT, em 08 de setembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.896, de 9 de setembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02895",
+   "short": "Lei 2895/2020",
+   "title": "Lei nº 2.895, de 8 de setembro de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/56",
+   "first_law": "lei-2020-02895",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-09-11",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/56/lei_no_2.895_de_08_de_setembro_de_2020.pdf",
+     "sha256": "9352f4d06a291a1818fc4420d8ed87b30e23b63a0649ed795ce5089749758160",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.895, DE 08 DE SETEMBRO DE 2020 Dispõe sobre a denominação do Laboratório Municipal de Cáceres, que se denominará \"Erivelton Luciano Silva Martins\".\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu san-ciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Laboratório Municipal de Cáceres, localizado na Av. São João (Trancredo Neves) nº 600, no prédio do antigo hospital Bom Samaritano em Cáceres/MT, passará a denominar-se \"Erivelton Luciano Silva Mar-tins\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCáceres-MT, em 08 de setembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.895, de 8 de setembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02889",
+   "short": "Lei 2889/2020",
+   "title": "Lei nº 2.889, de 13 de agosto de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/113",
+   "first_law": "lei-2020-02889",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-08-14",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/113/lei_no_2.889_de_13_de_agosto_de_2020.pdf",
+     "sha256": "ec8acf8461d4f53a6f2d5213289e00693eed1f2dfa50b6ec55dd895a5da40845",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.889, DE 13 DE AGOSTO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Infraestrutura e Logística e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 31.423,86 (trinta e um mil quatrocentos e vinte três reais e oi-tenta e seis centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Infraes-trutura e Logística, pela inclusão de categoria econômica, grupo de natu-reza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTI-CA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGIS-TICA Função:\n15 - Urbanismo Subfunção:\n451 - Infraestrutura Urbana Programa:\n1005 - MOBILIDADE URBANA E RURAL Proj/Ativida-de:\n1.215 - ELAB PROJ EXECUTIVOS DE ENGENHARIA E ARQUI-TETURA NAS AREAS DE INFRAESTRUTURA URBANA Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.93 In-denizações e Restituições (324) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) 13.\n368,83 4.4.90.93 In-denizações e Restituições (124) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) 17.\n609,52 4.4.90.93 In-denizações e Restituições (124) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) - remuneração 445,51\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com a anulação parcial de dotação orçamentária, de acor-do com o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964 bem como do superávit financeiro apurado em balanço patrimonial do exercício anterior:\nÓrgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTI-CA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTI-CA Função:\n17 - Saneamento Subfunção: 5111 - Saneamento Básico Rural Programa: 1003 - SERVIÇOS PUBLICOS PARA SOCIEDADE Proj/Ativi-dade:\n1.267 - IMPLANTAÇÃO DE REDE DE DISTRIBUIÇÃO DE AGUA (RURAL) Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (124) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) 17.\n609,52 4.4.90.51 Obras e Instalações (124) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) - remuneração 445,51\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, em 13 de agosto de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.889, de 13 de agosto de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02887",
+   "short": "Lei 2887/2020",
+   "title": "Lei nº 2.887, de 13 de agosto de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/111",
+   "first_law": "lei-2020-02887",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-08-14",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/111/lei_no_2.887_de_13_de_agosto_de_2020.pdf",
+     "sha256": "f4f81a38a207d72b306c5ec047083df9e032e38e7a9c345290f4ff759a4fbdf4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.887, DE 13 DE AGOSTO DE 2020 \"Autoriza o Poder Executivo Municipal a firmar Convênio com Uni-versidade Federal de Mato Grosso - UFMT e a Fundação de Apoio e Desenvolvimento da Universidade Federal de Mato Grosso-Fundação UNISELVA e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Poder Executivo Municipal a celebrar convênio, nos ter-mos da Lei 8.666/93, com a Universidade Federal de Mato Grosso - UFMT, CNPJ nº 04.845.150/0001-57 e com a Fundação de Apoio e Desenvolvi-mento da Universidade Federal de Mato Grosso - Fundação UNISELVA, com a concessão de auxílio financeiro no valor de R$ 372.716,94 (trezen-tos e setenta e dois mil, setecentos e dezesseis reais e noventa e quatro centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A contribuição, referida no art. 1º, tem por objetivo auxiliar na imple-mentação do Diagnóstico de Enquadramento Previdenciário e Adequação à Proposta do eSocial, que será desenvolvido em quatro etapas, com a elaboração de quatro Produtos no período de 12 meses:\nI. Produto 1 - Estudo de Viabilidade e Identificação da Atividade Prepon-derante; II. Produto 2 - Análise do Auto Reenquadramento da Atividade Preponderante; III. Produto 3 - Diagnóstico do Enquadramento Previden-ciário e Revisão da Tabela de Rubricas, com Foco no Equacionamento e na Identificação de Oportunidades de Crédito; IV. Produto 4 - Disponibili-zação do Software Validador do eSocial, com Implantação e Treinamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O convênio a ser celebrado deverá ser instituído com o respectivo Plano de trabalho, e, ainda, prever as obrigações comuns e específicas de cada um, descrevendo, expressamente, os deveres e obrigações das par-tes, visando regulamentar as ações desta Parceria.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O representante legal da Fundação de Apoio e Desenvolvimento da Universidade Federal de Mato Grosso-Fundação UNISELVA, deverá pres-tar contas mensalmente dos recursos recebidos, condicionando o paga-mento da parcela a receber a apresentação de contas da parcela já rece-bida.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Fundação de Apoio e Desenvolvimento da Universidade Federal de Mato Grosso-Fundação UNISELVA, assume o compromisso de restituir ao Município o valor concedido, atualizado monetariamente desde a data do recebimento acrescido dos juros legais, na forma da legislação aplicá-vel aos débitos para com a fazenda Municipal, nos seguintes casos:\nI - quando não for executado o objeto da avença;\nII - quando não for apresentada, no prazo exigido a prestação de contas;\nIII - quando os recursos forem utilizados em finalidade diversa da estabe-lecida.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º É reservado ao Município o direito de acompanhar e avaliar a exe-cução dos serviços, fiscalizar \"in loco\" a utilização dos recursos e solicitar outras informações até 5 (cinco) anos contados da aprovação de contas, pelo TCE, das contas do Município de Cáceres correspondente ao ano de prestação de contas do auxílio.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes com a execução da presente Lei correrão à conta de dotações próprias, suplementadas, se necessário, ou por cré-ditos especiais.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° Fica o Poder Executivo autorizado a abrir, se necessário, no cor-rente exercício financeiro, crédito especial para atendimento das despesas de que trata a presente Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, em 13 de agosto de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.889, DE 13 DE AGOSTO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Infraestrutura e Logística e dá outras providências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROS-SO: no uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 31.423,86 (trinta e um mil quatrocentos e vinte três reais e oi-tenta e seis centavos).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Infraes-trutura e Logística, pela inclusão de categoria econômica, grupo de natu-reza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTI-CA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGIS-TICA Função:\n15 - Urbanismo Subfunção:\n451 - Infraestrutura Urbana Programa:\n1005 - MOBILIDADE URBANA E RURAL Proj/Ativida-de:\n1.215 - ELAB PROJ EXECUTIVOS DE ENGENHARIA E ARQUI-TETURA NAS AREAS DE INFRAESTRUTURA URBANA Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.93 In-denizações e Restituições (324) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) 13.\n368,83 4.4.90.93 In-denizações e Restituições (124) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) 17.\n609,52 4.4.90.93 In-denizações e Restituições (124) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) - remuneração 445,51\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com a anulação parcial de dotação orçamentária, de acor-do com o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964 bem como do superávit financeiro apurado em balanço patrimonial do exercício anterior:\nÓrgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTI-CA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTI-CA Função:\n17 - Saneamento Subfunção: 5111 - Saneamento Básico Rural Programa: 1003 - SERVIÇOS PUBLICOS PARA SOCIEDADE Proj/Ativi-dade:\n1.267 - IMPLANTAÇÃO DE REDE DE DISTRIBUIÇÃO DE AGUA (RURAL) Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (124) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) 17.\n609,52 4.4.90.51 Obras e Instalações (124) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) - remuneração 445,51\nArt. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, em 13 de agosto de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.887, de 13 de agosto de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-02877",
+   "short": "Lei 2877/2020",
+   "title": "Lei nº 2.877, de 14 de julho de 2020",
+   "url": "https://sapl.caceres.mt.leg.br/norma/35",
+   "first_law": "lei-2020-02877",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-07-16",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2020/35/lei_no_2.877_de_14_de_julho_de_2020.pdf",
+     "sha256": "9d4f9294c1da4b4233eb60418ae55f9e00e5ac27f9d06d4e7c225bd3c7d7b5cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.877, DE 14 DE JULHO DE 2020 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 36.843,90 (trinta e seis mil oitocentos e quarenta e três reais e noventa centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCA-ÇÃO Função:\n12 - Educação Subfunção:\n362 - Ensino Médio Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.073 - MANUT C/AS ATIVIDADES DO TRANSPOR-TE ESCOLAR - ENSINO MEDIO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Servi-ços de Terceiros - Pes-soa Jurídica (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE 8.\n400,00 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCA-ÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.072 - MANUT E ENC C/AS ATIV DO TRANSPORTE ESCOLAR - ENS FUNDAMENTAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Servi-ços de Terceiros - Pes-soa Jurídica (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE 24.\n890,90 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCA-ÇÃO Função:\n12 - Educação Subfunção:\n365 - Educação Infantil Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.145 - MANUT C/AS ATIVIDADES DO TRANSPOR-TE ESCOLAR - EDUCACAO INFANTIL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Servi-ços de Terceiros - Pes-soa Jurídica (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE 3.\n553,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A inclusão de Projeto Atividade, Categoria Econômica, Grupo e Mo-dalidade de Aplicação, contida nesta Lei, o Crédito Adicional Especial pas-sa a integrar a Lei nº 2.827, de 26 de dezembro de 2019-LOA/2020, Lei nº 2.820, de 24 de dezembro de 2019-LDO/2020 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 14 de julho de 2020.\nFRANCIS MARIS CRUZ Prefeito Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO DECRETO Nº 377 DE 14 DE JULHO DE 2020.\nO PREFEITO MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o Artigo 74, Inciso VIII da Lei Orgânica Municipal e a SECRETÁRIA MUNICIPAL DE EDUCAÇÃO, no uso das atribuições que lhe confere a Lei nº. 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº. 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153, de 01 de abril de 2013, e:\nCONSIDERANDO o que consta no Processo submetido ao Memorando sob nº 19329, de 18 de junho de 2020;\nR E S O L V E M:\nArt.1º Conceder à senhora IGNIS MARCIELLE VIEIRA SOBRAL MACE-DO, lotada na Secretaria Municipal de Educação, 180 (cento e oitenta) di-as de Licença Maternidade, sob o Regime estatutário Lei Complementar 25 de 27 de novembro de 1997, pelo período de 11 de junho de 2020 a 07 de dezembro de 2020.\nArt.2º Este Decreto entrará em vigor na data da sua publicação.\nPrefeitura Municipal de Cáceres, 14 de julho de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.877, de 14 de julho de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
