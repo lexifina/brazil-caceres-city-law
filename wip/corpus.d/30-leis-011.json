@@ -1,0 +1,1492 @@
+{
+ "country": {
+  "code": "BR-MT-CACERES",
+  "name": "Cáceres",
+  "slug": "brazil-caceres-city",
+  "lang": "pt",
+  "tz": "America/Cuiaba",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cáceres (SAPL)",
+   "email": "sapl@caceres.mt.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cáceres, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caceres.mt.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Cáceres, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caceres.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "24 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2021-02968": {
+   "label": "Lei nº 2.968, de 20 de julho de 2021",
+   "title": "\"Autoriza o Poder Executivo Municipal a regularizar construções irregulares e clandestinas e dá outras providências. \"",
+   "kind": "law",
+   "enacted": "2021-07-20",
+   "published": "2021-07-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/308",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02967": {
+   "label": "Lei nº 2.967, de 9 de julho de 2021",
+   "title": "\"Constitui a Semana de Aproximação e Relacionamento com outros Países, principalmente integração das cidades gêmeas. \"",
+   "kind": "law",
+   "enacted": "2021-07-09",
+   "published": "2021-07-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/310",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02964": {
+   "label": "Lei nº 2.964, de 30 de junho de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal Planejamento e dá outras providências. \"",
+   "kind": "law",
+   "enacted": "2021-06-30",
+   "published": "2021-07-02",
+   "url": "https://sapl.caceres.mt.leg.br/norma/290",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02963": {
+   "label": "Lei nº 2.963, de 29 de junho de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Infraestrutura e Logística e dá outras providências. \"",
+   "kind": "law",
+   "enacted": "2021-06-29",
+   "published": "2021-07-02",
+   "url": "https://sapl.caceres.mt.leg.br/norma/291",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02962": {
+   "label": "Lei nº 2.962, de 29 de junho de 2021",
+   "title": "\"Inclui no Calendário Oficial do Município o Dia Municipal de Tereza de Benguela e da Mulher Negra Cacerense\", a ser comemorado anualmente no dia 25 de julho. \"",
+   "kind": "law",
+   "enacted": "2021-06-29",
+   "published": "2021-07-02",
+   "url": "https://sapl.caceres.mt.leg.br/norma/295",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02961": {
+   "label": "Lei nº 2.961, de 28 de junho de 2021",
+   "title": "\"Institui o dia das Comunidades Terapêuticas, no Município de Cáceres, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-06-28",
+   "published": "2021-06-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/292",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02959": {
+   "label": "Lei nº 2.959, de 17 de junho de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-06-17",
+   "published": "2021-06-22",
+   "url": "https://sapl.caceres.mt.leg.br/norma/303",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02957": {
+   "label": "Lei nº 2.957, de 14 de junho de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Fazenda e dá outras providências. \"",
+   "kind": "law",
+   "enacted": "2021-06-14",
+   "published": "2021-06-22",
+   "url": "https://sapl.caceres.mt.leg.br/norma/301",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02956": {
+   "label": "Lei nº 2.956, de 7 de junho de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação e dá outras providências. \"",
+   "kind": "law",
+   "enacted": "2021-06-07",
+   "published": "2021-06-08",
+   "url": "https://sapl.caceres.mt.leg.br/norma/324",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02953": {
+   "label": "Lei nº 2.953, de 25 de maio de 2021",
+   "title": "\"Institui o Projeto Espaço Cultural e Artesanal na Praça da Feira e dá outras providências. \"",
+   "kind": "law",
+   "enacted": "2021-05-25",
+   "published": "2021-05-26",
+   "url": "https://sapl.caceres.mt.leg.br/norma/298",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02951": {
+   "label": "Lei nº 2.951, de 10 de maio de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-05-10",
+   "published": "2021-05-17",
+   "url": "https://sapl.caceres.mt.leg.br/norma/293",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02950": {
+   "label": "Lei nº 2.950, de 7 de maio de 2021",
+   "title": "\"Estabelece as igrejas, os templos religiosos de qualquer culto e as Comunidades Missionárias como atividade essencial, no âmbito do Município de Cáceres/MT, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-05-07",
+   "published": "2021-05-17",
+   "url": "https://sapl.caceres.mt.leg.br/norma/296",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02949": {
+   "label": "Lei nº 2.949, de 4 de maio de 2021",
+   "title": "\"Institui o DIA MUNICIPAL DA PARTEIRA E CONTRA VIOLÊNCIA OBSTÉTRICA - DONA MARGARIDA, no município de Cáceres e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-05-04",
+   "published": "2021-05-05",
+   "url": "https://sapl.caceres.mt.leg.br/norma/216",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02946": {
+   "label": "Lei nº 2.946, de 23 de abril de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Infraestrutura e Logística e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-04-23",
+   "published": "2021-04-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/215",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02945": {
+   "label": "Lei nº 2.945, de 12 de abril de 2021",
+   "title": "LEI Nº 2.945, DE 12 DE ABRIL DE 2021 \"Dispõe sobre a denominação da Praça da Feira, localizada na Rua Padre Cassimiro com a travessa da Rua Costa Marques, Centro, em Cáceres-MT, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-04-12",
+   "published": "2021-04-29",
+   "url": "https://sapl.caceres.mt.leg.br/norma/218",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02943": {
+   "label": "Lei nº 2.943, de 29 de março de 2021",
+   "title": "Projeto de Lei n° 026 de 18 de março de 2021, que Dispõe sobre a criação de Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - CACS/FUNDEB, do Município de Cáceres-MT.",
+   "kind": "law",
+   "enacted": "2021-03-29",
+   "published": "2021-03-30",
+   "url": "https://sapl.caceres.mt.leg.br/norma/205",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02935": {
+   "label": "Lei nº 2.935, de 24 de março de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-03-24",
+   "published": "2021-03-25",
+   "url": "https://sapl.caceres.mt.leg.br/norma/210",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02933": {
+   "label": "Lei nº 2.933, de 16 de março de 2021",
+   "title": "Projeto de Lei n° 017, de 08 de março de 2021, que Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Saúde e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-03-16",
+   "published": "2021-03-17",
+   "url": "https://sapl.caceres.mt.leg.br/norma/198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02929": {
+   "label": "Lei nº 2.929, de 12 de março de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-03-12",
+   "published": "2021-03-15",
+   "url": "https://sapl.caceres.mt.leg.br/norma/297",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02928": {
+   "label": "Lei nº 2.928, de 11 de março de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-03-11",
+   "published": "2021-03-15",
+   "url": "https://sapl.caceres.mt.leg.br/norma/294",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02927": {
+   "label": "Lei nº 2.927, de 11 de março de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Turismo e Cultura e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-03-11",
+   "published": "2021-03-15",
+   "url": "https://sapl.caceres.mt.leg.br/norma/213",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02926": {
+   "label": "Lei nº 2.926, de 11 de março de 2021",
+   "title": "Projeto de Lei n° 012, de 25 de fevereiro de 2021, que Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Infraestrutura e Logística e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-03-11",
+   "published": "2021-03-15",
+   "url": "https://sapl.caceres.mt.leg.br/norma/197",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-02924": {
+   "label": "Lei nº 2.924, de 11 de março de 2021",
+   "title": "\"Dispõe sobre autorização para abertura de Crédito Adicional Especial em favor da Secretaria Municipal de Educação e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-03-11",
+   "published": "2021-03-15",
+   "url": "https://sapl.caceres.mt.leg.br/norma/191",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2021-00158": {
+   "label": "Lei Complementar nº 158, de 11 de março de 2021",
+   "title": "\"Altera o art. 28, da Lei Complementar nº 47, de 29 de setembro de 2003, que dispõe sobre o plano de carreira dos profissionais da educação municipal de Cáceres, seus respectivos cargos, salários e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2021-03-11",
+   "published": "2021-03-15",
+   "url": "https://sapl.caceres.mt.leg.br/norma/190",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2021-02968",
+   "short": "Lei 2968/2021",
+   "title": "Lei nº 2.968, de 20 de julho de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/308",
+   "first_law": "lei-2021-02968",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/308/lei_no_2.968_de_20_de_julho_de_2021.pdf",
+     "sha256": "06fc21c4f0694e17c0e1899135abf64e4f7dd27e35f3f16d0716aab886ecbfdf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.968, DE 20 DE JULHO DE 2021 \"Autoriza o Poder Executivo Municipal a regularizar construções irre-gulares e clandestinas e dá outras providências. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DA REGULARIZAÇÃO DAS CONSTRUÇÕES CONSOLIDADAS, EM ÁREAS URBANAS\nArt. 1º Fica o Poder Executivo autorizado a regularizar as construções ir-regulares e clandestinas, edificadas em desacordo com os limites urbanís-ticos estabelecidos no Plano Diretor de Desenvolvimento Urbano do Muni-cípio de Cáceres-MT e a Lei Complementar nº 19, de 21 de dezembro de 1995 - Código de Obras e Posturas do Município de Cáceres-MT.\n§ 1º Para efeitos do que trata o caput deste artigo, considera-se:\na) construção irregular: aquela cuja licença foi expedida pelo Poder Públi-co Municipal, porém executada total ou parcialmente em desacordo com o projeto aprovado;\nb) construção clandestina: aquela executada sem prévia autorização do Poder Público Municipal, ou seja, sem projeto aprovado e sem a corres-pondente licença;\nc) construção clandestina parcial: aquela correspondente a ampliação de construção legalmente autorizada, porém, sem licença do Poder Público Municipal.\n§ 2º Os interessados em promover a regularização de suas obras deverão providenciar o protocolo do requerimento de que trata o art. 6º desta Lei, com toda a documentação exigida.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São passíveis de regularização, somente as construções concluí-das, anteriores a data de publicação dessa lei, que apresentarem irregu-laridades em acordo com as legislações vigentes, nos seguintes parâme-tros:\nI - Em edificações residenciais Unifamiliares e Multifamiliares:\na) Recuos;\nb) Afastamentos;\nc) Percentual de Ocupação\nd) Área da superfície para abertura destinada a iluminação e ventilação;\ne) Áreas secundárias;\nf) Pé-direito com tolerância de 5% (cinco por cento) na medida prevista na Lei Complementar nº 19, de 21 de dezembro de 1995 - Código de Obras e Posturas do Município de Cáceres-MT;\nII - Quanto às edificações de uso comercial e de serviços com atendimento ao público, isoladas ou pertencentes à ocupação de uso misto (residencial e comercial), e as edificações de uso institucionais privadas, além das irre-gularidades nos parâmetros do inciso I, serão passíveis de regularização com irregularidades quanto ao número de sanitários destinados à pessoa com deficiência, desde que comprovada a existência da edificação anteri-or ao Decreto nº 5.296, de 02 de dezembro de 2004.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As construções edificadas em faixas de afastamento frontal, em caso de obras de melhoria da via pública, conforme ato do poder público municipal, estarão sujeitas a demolição sem qualquer direito à indeniza-ção, mesmo que quitada a multa correspondente a regularização da devi-da área.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Não serão passíveis de regularização, para os efeitos desta Lei, as construções que:\nI - estejam localizadas em logradouros ou terrenos públicos ou que avan-cem sobre eles;\nII - estejam localizadas em faixas não edificáveis junto a lagos, rios, córre-gos, fundo de vale, faixas de escoamento de águas pluviais, galerias, ca-nalizações e linhas de transmissão de energia de alta tensão, bem como nas vias públicas municipais que contenham essa restrição;\nIII - estejam localizadas em logradouros ou terrenos públicos ou que avan-cem sobre eles, exceto as saliências estruturais, ou decorativas, isoladas, de até 20 (vinte) cm sobre o passeio, as projeções de sacadas e pavimen-tos superiores até o limite de 50% (cinquenta por cento), com máximo de 1,50 (um virgula cinquenta) metros sobre passeios públicos;\nIV - a edificação se situar no alinhamento predial, onde não apresentar ca-lhas e condutores que serão canalizados por baixo do passeio até a sarje-ta;\nV - tiverem águas servidas de qualquer natureza despejadas diretamente sobre logradouro público;\nVI - não estarem dotada de fossa séptica e sumidouro ou ligação com a rede de esgoto existente ligada a uma estação de tratamento e em funcio-namento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Todas as obras irregulares que, por suas características construti-vas, não apresentarem segurança em sua estrutura e condições de habi-tabilidade, não serão regularizadas e nem poderão receber obras de am-pliação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A regularização das construções de que cuida esta Lei, dependerá de apresentação pelo proprietário, compromissário comprador ou cessio-nário do imóvel dos seguintes documentos:\nI - requerimento do interessado;\nII - cópia da Notificação emitida por fiscal de obras, posturas e defesa do consumidor do Município se for o caso;\nIII - comprovante de que a construção foi iniciada e/ou concluída anteri-ormente à publicação desta lei ou laudo da Gerência de Fiscalização de Obras, Posturas e Ambiental do Município;\nIV - declaração do interessado, responsabilizando-se sob as penas da Lei, pela veracidade das informações prestadas;\nV - dados das medidas e área do imóvel, tais como:\na) Certidão de Inteiro atualizada ou;\nb) Termo de Averbação expedido pelo Prefeitura ou;\nc) Contrato de Compra e Venda do imóvel com as firmas reconhecidas devidamente acompanhado de memorial descritivo do lote aprovado pela Prefeitura;\nd) Boletim Cadastral (BIC) em nome do requerente.\nVI - anotação ou Registro de Responsabilidade Técnica referente à regu-larização da obra, com laudo técnico, informando as condições da edifica-ção;\nVII - documentos pessoais do proprietário;\nVIII - Laudo de Vistoria e Levantamento arquitetônico contendo:\na) Planta de situação;\nb) Planta de localização, constando, no mínimo, as cotas da situação real da edificação sobre o lote e o sistema de tratamento de esgoto;\nc) Planta baixa de todos os pavimentos da edificação;\nd) Para todas as edificações, 02 (dois) cortes, passando por locais que melhor identifiquem toda a edificação;\ne) Planta de áreas com legendas, indicando as áreas de regularização por meio desta Lei;\nf) Fachada;\ng) Planta de cobertura;\nh) Para edificações comerciais, o requerente deverá apresentar o Alvará de Prevenção de Combate contra Incêndio e Pânico emitido pelo Corpo de Bombeiro Militar do Estado de Mato Grosso.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os processos e as notificações para regularização de edificação em andamento na Secretaria Municipal de Fazenda na data da publicação desta Lei poderão ser analisados segundo os parâmetros estabelecidos nesta Lei, desde que haja manifestação expressa do interessado, além da apresentação dos documentos previstos no art. 6º desta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Para todos os casos de regularização previstos nesta Lei deverá constar no selo de identificação de cada prancha: \"REGULARIZAÇÃO DE OBRA, CONFORME A LEI MUNICIPAL Nº ...\".\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A regularização da edificação não dispensa o interessado do cum-primento das demais exigências previstas no Plano Diretor de Desenvolvi-mento Urbano e Rural do Município de Cáceres quanto à atividade exerci-da no imóvel.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A regularização de que trata esta Lei não implica o reconhecimen-to, pelo Poder Público Municipal, do direito de propriedade.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Setor competente para análise de projetos é a Gerência de Fis-calização de Obras, Posturas e Ambiental da Secretaria de Municipal e Fazenda através de seus Fiscais de Obras, Posturas e Defesa do Consu-midor.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A Secretaria Municipal de Fazenda poderá solicitar documentação complementar, desde que seja necessária para elucidar algum aspecto re-ferente à obra em regularização.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Dos tributos a recolher:\na) taxa de análise para aprovação de projeto de acordo com a tabela VII da Lei Complementar nº 148/2019.\nb) taxa de licença para execução de obras, conforme parágrafo único, do art. 194, da Lei Complementar nº 148/2019;\nc) taxa de serviços de vistoria ou emissão de laudo técnico.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Ficam convalidados todos os atos anteriores praticados pela Ad-ministração Pública em matéria de regularização de obras até a publica-ção desta lei.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA REGULARIZAÇÃO DE TERRENOS COM CONSTRUÇÕES CONSO-LIDADAS, EM ÁREAS URBANAS\nArt. 15. Os terrenos que estejam em áreas urbanas e com edificações con-cluídas e consolidadas, anteriores a data de publicação dessa lei, será per-mitido sua regularização, com necessidade ou não de desmembramento;\ndesde que respeitem área mínima de 125m² (cento e vinte e cinco metros quadrados) e frente mínima de 5 (cinco) metros, conforme art. 4, inciso II, da Lei Federal nº 6.766/79.\nParágrafo único. Para os fins desta Lei, considera-se área urbana:\nI - incluída no perímetro urbano ou em zona urbana pelo plano diretor ou por lei municipal específica;\nII - com sistema viário implantado;\nIII - organizada em quadras e lotes predominantemente edificados;\nIV - de uso predominantemente urbano, caracterizado pela existência de edificações residenciais, comerciais, industriais, institucionais, mistas ou voltadas à prestação de serviços; e\nV - com a presença de, no mínimo, 03 (três) dos seguintes equipamentos de infraestrutura urbana implantados:\na) drenagem de águas pluviais;\nb) esgotamento sanitário;\nc) abastecimento de água potável;\nd) distribuição de energia elétrica; e\ne) limpeza urbana, coleta e manejo de resíduos sólidos.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Todas as obras e desmembramentos realizados posteriormente à publicação dessa lei, em desacordo com o Código de Obras e Posturas do Município de Cáceres-MT, serão considerados irregulares e não serão passíveis de regularização enquanto permanecerem irregulares.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 20 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.968, de 20 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02967",
+   "short": "Lei 2967/2021",
+   "title": "Lei nº 2.967, de 9 de julho de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/310",
+   "first_law": "lei-2021-02967",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/310/lei_no_2.967_de_09_de_julho_de_2021.pdf",
+     "sha256": "085178b396d6ec500da2778d46cffb26fb04fab13d133bea53ca1cdee852c635",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.967, DE 09 DE JULHO DE 2021 \"Constitui a Semana de Aproximação e Relacionamento com outros Países, principalmente integração das cidades gêmeas. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inci-so VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecida a Semana de Aproximação e Relacionamento com outro Países, a ser realizada anualmente na segunda semana de ju-lho.\nParágrafo único. A semana estabelecida por esta Lei será para aplicação de eventos voltados à aproximação e relacionamento com outros Países com a participação das representações diplomáticas, dos Poderes consti-tuídos do Estado e das entidades representativas da indústria, comércio, turismo e cultura, objetivando um maior intercâmbio econômico e cultural.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 09 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.967, de 9 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02964",
+   "short": "Lei 2964/2021",
+   "title": "Lei nº 2.964, de 30 de junho de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/290",
+   "first_law": "lei-2021-02964",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-02",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/290/lei_no_2.964_de_30_de_junho_de_2021.pdf",
+     "sha256": "88cfe3bc98b8da9a359e26c88520e16ae90585fb90986e00debf685bfb010717",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.964, DE 30 DE JUNHO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal Planejamento e dá outras provi-dências. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 110.150,00 (cento e dez mil cento e cinquenta reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Planeja-mento, pela inclusão de categoria econômica, grupo de natureza de des-pesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n10 - SEC. MUNICIPAL DE PLANEJA-MENTO Unidade:\n01 - SECRETARIA MUNICIPAL DE PLA-NEJAMENTO Função:\n04 - Administração Subfunção:\n127 - Ordenamento Territorial Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n2.248 - MAN. E ENC. C/AS ATIVIDADES DA REGULARIZAÇÃO FUNDIÁRIA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vanta-gens Fixas - Pessoal Civil (100) Recursos Ordinários 45.000,00 3.1.90.13 Obrigações Patronais (100) Recursos Ordinários 20.000,00 3.1.90.94 Indenizações e Resti-tuições Trabalhistas (100) Recursos Ordinários 7.000,00 3.1.91.13 Obrigações Patronais (100) Recursos Ordinários 3.000,00 3.3.90.30 Material de Consumo (100) Recursos Ordinários 15.000,00 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (100) Recursos Ordinários 10.000,00 3.3.90.47 Obrigações Tributárias e Contributivas (100) Recursos Ordinários 150,00 4.4.90.52 Equipamentos e Mate-rial Permanente (100) Recursos Ordinários 10.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n2º decorrem das anulações parciais de dotação orçamentária, consoante o que dispõe o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, conforme discriminação:\nÓrgão:\n16 - SEC. MUNICIPAL DE FAZEN-DA Unidade:\n01 - SECRETARIA MUNICIPAL DE FAZENDA Função:\n04 - Administração Subfunção:\n129 - Administração de Receitas Programa:\n1008 - EQUILIBRIO FISCAL Proj/Atividade:\n2.182 - MANUT.E ENC. COM AS ATIVI-DADES DA SMFAZ Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vantagens Fixas - Pessoal Civil (100) Recursos Ordiná-rios 41.\n040,00 3.1.90.13 Obrigações Patronais (100) Recursos Ordiná-rios 19.\n300,00 3.3.90.30 Material de Consumo (100) Recursos Ordiná-rios 15.\n000,00 3.3.90.39 Outros Serviços de Tercei-ros - Pessoa Jurídica (100) Recursos Ordiná-rios 3.000,00 Órgão:\n10 - SEC. MUNICIPAL DE PLANEJAMENTO Unidade:\n01 - SECRETARIA MUNICIPAL DE PLANEJA-MENTO Função:\n04 - Administração Subfunção:\n121 - Planejamento e Orçamento Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n1.260 - AMPLIAÇÃO, REFORMA E CONSTRUÇÃO DA SEDE Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Insta-lações (100) Recursos Ordinários 31.810,00\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 30 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.964, de 30 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02963",
+   "short": "Lei 2963/2021",
+   "title": "Lei nº 2.963, de 29 de junho de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/291",
+   "first_law": "lei-2021-02963",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-02",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/291/lei_no_2.963_de_29_de_junho_de_2021.pdf",
+     "sha256": "88cfe3bc98b8da9a359e26c88520e16ae90585fb90986e00debf685bfb010717",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.963, DE 29 DE JUNHO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Infraestrutura e Logística e dá outras providências. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 700.000,00 (setecentos mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas pela inclusão de Programa, categoria econômica, grupo de natureza de despe-sa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTICA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTICA Função:\n15 - Urbanismo Subfunção:\n122 - Administração Geral Programa:\n1003 - SERVIÇOS PUBLICOS PARA SOCIEDA-DE Proj/Atividade:\n1.088 - AMPL. REF. E/OU ADEQUACOES DA SEDE/ UNIDADES Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Ins-talações (300) Recursos Ordinários 700.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1º serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 29 de junho de 2021.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.964, DE 30 DE JUNHO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal Planejamento e dá outras provi-dências. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 110.150,00 (cento e dez mil cento e cinquenta reais).\nArt. 2º O crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Planeja-mento, pela inclusão de categoria econômica, grupo de natureza de des-pesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n10 - SEC. MUNICIPAL DE PLANEJA-MENTO Unidade:\n01 - SECRETARIA MUNICIPAL DE PLA-NEJAMENTO Função:\n04 - Administração Subfunção:\n127 - Ordenamento Territorial Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n2.248 - MAN. E ENC. C/AS ATIVIDADES DA REGULARIZAÇÃO FUNDIÁRIA Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vanta-gens Fixas - Pessoal Civil (100) Recursos Ordinários 45.000,00 3.1.90.13 Obrigações Patronais (100) Recursos Ordinários 20.000,00 3.1.90.94 Indenizações e Resti-tuições Trabalhistas (100) Recursos Ordinários 7.000,00 3.1.91.13 Obrigações Patronais (100) Recursos Ordinários 3.000,00 3.3.90.30 Material de Consumo (100) Recursos Ordinários 15.000,00 3.3.90.39 Outros Serviços de Terceiros - Pessoa Jurídica (100) Recursos Ordinários 10.000,00 3.3.90.47 Obrigações Tributárias e Contributivas (100) Recursos Ordinários 150,00 4.4.90.52 Equipamentos e Mate-rial Permanente (100) Recursos Ordinários 10.000,00\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art.\n2º decorrem das anulações parciais de dotação orçamentária, consoante o que dispõe o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, conforme discriminação:\nÓrgão:\n16 - SEC. MUNICIPAL DE FAZEN-DA Unidade:\n01 - SECRETARIA MUNICIPAL DE FAZENDA Função:\n04 - Administração Subfunção:\n129 - Administração de Receitas Programa:\n1008 - EQUILIBRIO FISCAL Proj/Atividade:\n2.182 - MANUT.E ENC. COM AS ATIVI-DADES DA SMFAZ Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vantagens Fixas - Pessoal Civil (100) Recursos Ordiná-rios 41.\n040,00 3.1.90.13 Obrigações Patronais (100) Recursos Ordiná-rios 19.\n300,00 3.3.90.30 Material de Consumo (100) Recursos Ordiná-rios 15.\n000,00 3.3.90.39 Outros Serviços de Tercei-ros - Pessoa Jurídica (100) Recursos Ordiná-rios 3.000,00 Órgão:\n10 - SEC. MUNICIPAL DE PLANEJAMENTO Unidade:\n01 - SECRETARIA MUNICIPAL DE PLANEJA-MENTO Função:\n04 - Administração Subfunção:\n121 - Planejamento e Orçamento Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n1.260 - AMPLIAÇÃO, REFORMA E CONSTRUÇÃO DA SEDE Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Insta-lações (100) Recursos Ordinários 31.810,00\nArt. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 30 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.963, de 29 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02962",
+   "short": "Lei 2962/2021",
+   "title": "Lei nº 2.962, de 29 de junho de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/295",
+   "first_law": "lei-2021-02962",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-02",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/295/lei_no_2.962_de_29_de_junho_de_2021.pdf",
+     "sha256": "6edf55394b3b0f7c0997970699b76dbbcd7e9459971ca1e2eced8237e6e85a06",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.962, DE 29 DE JUNHO DE 2021 \"Inclui no Calendário Oficial do Município o Dia Municipal de Tereza de Benguela e da Mulher Negra Cacerense\", a ser comemorado anu-almente no dia 25 de julho. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inci-so VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído, no Calendário Oficial do Município, a seguinte data comemorativa: \"Dia Municipal de Tereza de Benguela e da Mulher Negra Cacerense\", a ser comemorado no dia 25 de julho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Institui ações de discussão e debate na sociedade a fim de debate com a sociedade cacerense o tema mulheres negras.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 29 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.962, de 29 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02961",
+   "short": "Lei 2961/2021",
+   "title": "Lei nº 2.961, de 28 de junho de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/292",
+   "first_law": "lei-2021-02961",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/292/lei_no_2.961_de_28_de_junho_de_2021.pdf",
+     "sha256": "8240f5afe4032193af6b254c0d267b2e29753a333f2371d7c775ca74c3f93250",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.961, DE 28 DE JUNHO DE 2021 \"Institui o dia das Comunidades Terapêuticas, no Município de Cáce-res, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inci-so VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o dia das Comunidades Terapêuticas, a ser come-morado anualmente no dia 11 de setembro.\nParágrafo único. O dia instituído no caput deste artigo constará no Calen-dário Oficial do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 28 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.961, de 28 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02959",
+   "short": "Lei 2959/2021",
+   "title": "Lei nº 2.959, de 17 de junho de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/303",
+   "first_law": "lei-2021-02959",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-22",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/303/lei_no_2.959_de_17_de_junho_de_2021.pdf",
+     "sha256": "285b0058a51c639b0d78fa6ac39df8d7b3ea65df8d89ce584c496e3e08b69df7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.959, DE 17 DE JUNHO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 621.300,81 (seiscentos e vinte um mil, trezentos reais e oiten-ta e um centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas da Se-cretaria Municipal de Educação, pela inclusão de Programa, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, ele-mentos de despesas, fonte de recursos e terão as seguintes característi-cas financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.066 - AQUIS MOBIL EQUIP E MAT PERMANENTE P/UNI-DADE ESCOLARES-EF Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.52 Equi-pamentos e Ma-terial Permanen-te (315) Transferência de Recursos do Fundo Na-cional do Desenvolvimento da Educação - FN-DE - 49000 Transferência do Salário Educação 100.\n000,00 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.061 - MANUT E ENC C/AS ATIVIDADES DO ENSINO FUNDAMENTAL Natureza da Despe-sa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE - 49000 Transferência do Salário Educa-ção 50.\n000,00 3.3.90.39 Outros Serviços de Ter-ceiros - Pessoa Jurídica (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE - 49000 Transferência do Salário Educa-ção 250.\n000,00 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção: 365 - Educação Infantil Programa: 1004 - EDUCAÇÃO MUNICIPAL Proj/Ativi-dade:\n1.073 - AQ BRINQ. E MAT PEDAGOGICOS PARA UNIDADES - EDUCAÇÃO INFANTIL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE - 49000 Transferência do Salário Educação 166.\n802,19 3.3.90.30 Material de Consumo (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE - 49000 Transferência do Salário Educação - rendimento de apli-cação 4.\n498,62 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção: 365 - Educação Infantil Programa: 1004 - EDUCAÇÃO MUNICIPAL Proj/Ativi-dade:\n2.064 - MANUT C/AS ATIVIDADES DA EDUCAÇÃO INFANTIL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (315) Transferência de Recursos do Fundo Nacional do Desenvolvimento da Educação - FNDE - 49000 Transferência do Salário Educação 50.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 17 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.959, de 17 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02957",
+   "short": "Lei 2957/2021",
+   "title": "Lei nº 2.957, de 14 de junho de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/301",
+   "first_law": "lei-2021-02957",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-22",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/301/lei_no_2.957_de_14_de_junho_de_2021.pdf",
+     "sha256": "f53f30799b131213c0b935e63ea5bcd2c90a1651e3873b7551f46d1234d3cf3e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.957, DE 14 DE JUNHO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Fazenda e dá outras provi-dências. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 119.361,50 (cento e dezenove mil trezentos e sessenta e um reais e cinquenta centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas da Secretaria Municipal de Fazenda, pela inclusão de Programa, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, ele-mentos de despesas, fonte de recursos e terão as seguintes característi-cas financeiras e funcional-programáticas:\nÓrgão:\n16 - SEC. MUNICIPAL DE FAZENDA Unidade:\n01 - SECRETARIA MUNICIPAL DE FAZENDA Função:\n15 - Urbanismo Subfunção:\n453 - Transportes Coletivos Urbanos Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n2.241 - MANUTENÇÃO E ENCARGOS DAS ATIVIDADES DO SISTEMA MUNICIPAL DE TRANSITO Natureza da Despe-sa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (336) Recursos Vinculados ao Trânsito 118.\n916,33 3.3.90.30 Material de Consumo (336) Recursos Vinculados ao Trânsito - ren-dimento de aplicação 445,17\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 14 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.957, de 14 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02956",
+   "short": "Lei 2956/2021",
+   "title": "Lei nº 2.956, de 7 de junho de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/324",
+   "first_law": "lei-2021-02956",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-08",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/324/lei_no_2.956_de_07_de_junho_de_2021.pdf",
+     "sha256": "b7835c4b137d50d4da9d52346821e525d3ae57be3fe918c71b2050dd4a2f9ec9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.956, DE 07 DE JUNHO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 402.710,62 (quatrocentos e dois mil setecentos e dez reais e sessenta e dois centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei cobrirá despesas da Secretaria Municipal de Educação, pela inclusão de Programa, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, ele-mentos de despesas, fonte de recursos e terão as seguintes característi-cas financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Ativida-de:\n2.072 - MANUT E ENC C/AS ATIV DO TRANSPORTE ESCOLAR - ENS FUNDAMENTAL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Servi-ços de Ter-(315) Transferência de Recursos do Fundo Nacio-nal do Desenvolvimento da Educação - FNDE - 271.\n385,43 ceiros - Pes-soa Jurídica 52000 Transferências referentes ao Programa Nacional de Apoio ao Transporte Escolar - PNATE 3.3.90.39 Outros Servi-ços de Ter-ceiros - Pes-soa Jurídica (315) Transferência de Recursos do Fundo Nacio-nal do Desenvolvimento da Educação - FNDE - 52000 Transferências referentes ao Programa Nacional de Apoio ao Transporte Escolar - PNATE - rendimento de aplicação 644,57 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n362 - Ensino Médio Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Ativida-de:\n2.073 - MANUT C/AS ATIVIDADES DO TRANSPORTE ESCO-LAR - ENSINO MEDIO Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Ou-tros Serviços de Terceiros - Pessoa Jurídi-ca (315) Transferência de Recursos do Fundo Naci-onal do Desenvolvimento da Educação - FNDE - 52000 Transferências referentes ao Programa Nacio-nal de Apoio ao Transporte Escolar - PNATE 91.\n820,00 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n365 - Educação Infantil Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Ativida-de:\n2.145 - MANUT C/AS ATIVIDADES DO TRANSPORTE ESCO-LAR - EDUCACAO INFANTIL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.39 Ou-tros Serviços de Terceiros - Pessoa Jurídi-ca (315) Transferência de Recursos do Fundo Naci-onal do Desenvolvimento da Educação - FNDE - 52000 Transferências referentes ao Programa Nacio-nal de Apoio ao Transporte Escolar - PNATE 38.\n860,62\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n1oserão cobertos com o superávit financeiro apurado em balanço patrimo-nial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 07 de junho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.956, de 7 de junho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02953",
+   "short": "Lei 2953/2021",
+   "title": "Lei nº 2.953, de 25 de maio de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/298",
+   "first_law": "lei-2021-02953",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-26",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/298/lei_no_2.953_de_25_de_maio_de_2021.pdf",
+     "sha256": "f9892212a5d82dc3c8d801a023303a7ac4d130b4739af3faa0606dcd021b79c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.953, DE 25 DE MAIO DE 2021 \"Institui o Projeto Espaço Cultural e Artesanal na Praça da Feira e dá outras providências. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inci-so VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos art. 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Espaço Cultural e Artesanal na Praça da Feira, desti-nado:\nI - à apresentação de espetáculos e musicais;\nII - à exposição e venda de produtos alimentícios, artesanais e de objetos artísticos; e\nIII - à outras manifestações artísticas e culturais visando proporcionar a melhoria dos meios de acesso à cultura no município, nos termos do art.\n23, inciso V e do art. 25, ambos da Constituição Federal.\nParágrafo único. As atividades culturais descritas no art. 1º, serão reali-zadas de forma gratuita, sem nenhum ônus aos participantes e organiza-dores.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 25 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.953, de 25 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02951",
+   "short": "Lei 2951/2021",
+   "title": "Lei nº 2.951, de 10 de maio de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/293",
+   "first_law": "lei-2021-02951",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-17",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/293/lei_no_2.951_de_10_de_maio_de_2021.pdf",
+     "sha256": "f12a540a27044aa2d28a23cfdd63c39262376640fa779c118e96749d8984728f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.951, DE 10 DE MAIO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Saúde e dá outras providên-cias.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 43.602,00 (quarenta e três mil e seiscentos e dois reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas da Secretaria Municipal de Saúde, pela inclusão de Programa, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, ele-mentos de despesas, fonte de recursos e terão as seguintes característi-cas financeiras e funcional-programáticas:\nÓrgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n301 - Atenção Básica Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade: 2.030 - MANUT. E ENC. C/ AS ATIVIDADES DO PROG. AGEN-TES COMUNITÁRIOS Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.04 Con-tratação Por Tempo Deter-minado (346) Transferências Fundo a Fundo de Recur-sos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públicos de Saúde 43.\n602,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 10 de maio de 2021.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO DECRETO Nº. 427 DE 11 DE MAIO DE 2021.\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO, no uso das atribuições que lhe confere o art. 74, inciso VIII, da Lei Orgâni-ca Municipal;\nCONSIDERANDO o que consta no Processo submetido ao Memorando nº 39142, de 30 de dezembro de 2020;\nRESOLVE:\nArt. 1º Fica inutilizada a numeração da Portaria nº 002, de 05 de janeiro de 2021.\nParágrafo único. A Portaria citado não foi usado para nenhum fim ou pes-soa, não havendo assim nenhum prejuízo para esta municipalidade.\nArt. 2º Este Decreto entrará em vigor na data da sua publicação.\nPrefeitura Municipal de Cáceres, 11 de maio de 2021.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.950, DE 07 DE MAIO DE 2021 \"Estabelece as igrejas, os templos religiosos de qualquer culto e as Comunidades Missionárias como atividade essencial, no âmbito do Município de Cáceres/MT, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inci-so VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\nArt. 1º Esta Lei estabelece que as igrejas, os templos religiosos de qual-quer culto e as Comunidades Missionárias sejam reconhecidas, nos ter-mos da legislação vigente, como atividades essenciais, para efeitos de po-líticas públicas, em especial nos períodos de calamidade pública no Muni-cípio de Cáceres/MT, sendo vedada a determinação de fechamento total de tais locais.\nParágrafo único. Poderá ser realizada a limitação do número de pessoas presentes em tais locais, de acordo com a gravidade da situação e desde que por decisão devidamente fundamentada da autoridade competente, devendo ser mantida a possibilidade de atendimento presencial em tais lo-cais.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 07 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.951, de 10 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02950",
+   "short": "Lei 2950/2021",
+   "title": "Lei nº 2.950, de 7 de maio de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/296",
+   "first_law": "lei-2021-02950",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-17",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/296/lei_no_2.950_de_07_de_maio_de_2021.pdf",
+     "sha256": "e75e4fc8db891074a6e3b35dc7e1296569ad9326b14fe67df48221a6e66a97bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.950, DE 07 DE MAIO DE 2021 \"Estabelece as igrejas, os templos religiosos de qualquer culto e as Comunidades Missionárias como atividade essencial, no âmbito do Município de Cáceres/MT, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inci-so VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei estabelece que as igrejas, os templos religiosos de qual-quer culto e as Comunidades Missionárias sejam reconhecidas, nos ter-mos da legislação vigente, como atividades essenciais, para efeitos de po-líticas públicas, em especial nos períodos de calamidade pública no Muni-cípio de Cáceres/MT, sendo vedada a determinação de fechamento total de tais locais.\nParágrafo único. Poderá ser realizada a limitação do número de pessoas presentes em tais locais, de acordo com a gravidade da situação e desde que por decisão devidamente fundamentada da autoridade competente, devendo ser mantida a possibilidade de atendimento presencial em tais lo-cais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCáceres-MT, 07 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.950, de 7 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02949",
+   "short": "Lei 2949/2021",
+   "title": "Lei nº 2.949, de 4 de maio de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/216",
+   "first_law": "lei-2021-02949",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-05",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/216/lei_no_2.949_de_04_de_maio_de_2021.pdf",
+     "sha256": "29b69b4e0d4c04c0883db3c23e06287d94acb096d48182c1e61d8b6c7038f045",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.949, DE 04 DE MAIO DE 2021 \"Institui o DIA MUNICIPAL DA PARTEIRA E CONTRA VIOLÊNCIA OBSTÉTRICA - DONA MARGARIDA, no município de Cáceres e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído o DIA MUNICIPAL DA PARTEIRA E CONTRA VI-OLÊNCIA OBSTÉTRICA - DONA MARGARIDA, que será comemorado, anualmente, no dia 05 de maio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"DIA MUNICIPAL DA PARTEIRA E CONTRA VIOLÊNCIA OBS-TÉTRICA - DONA MARGARIDA\" passa a integrar o calendário oficial de datas do Município e Eventos do Município de Cáceres.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante o \"DIA MUNICIPAL DA PARTEIRA E CONTRA VIOLÊN-CIA OBSTÉTRICA - DONA MARGARIDA\", será dada especial atenção da Prefeitura Municipal de Cáceres para a data.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará a presente Lei, no que couber, por decreto.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 04 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.949, de 4 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02946",
+   "short": "Lei 2946/2021",
+   "title": "Lei nº 2.946, de 23 de abril de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/215",
+   "first_law": "lei-2021-02946",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-04-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/215/lei_no_2.946_de_23_de_abril_de_2021.pdf",
+     "sha256": "44b1495fee272c4f2f567c2a26d3d93d482f8e734c3c34790162bcd5d15ca0c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.946, DE 23 DE ABRIL DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Infraestrutura e Logística e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 3.662.777,58 (três milhões, seiscentos e sessenta e dois mil, setecentos e setenta e sete reais e cinquenta e oito centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei cobrirá despesas da Se-cretaria Municipal de Infraestrutura e Logística, pela inclusão de Progra-ma, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LO-GISTICA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LO-GISTICA Função:\n15 - Urbanismo Subfunção:\n451 - Infraestrutura Urbana Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n2.078 - MANUT ENC E MELHORAMENTO DE VIAS E INFRA-ESTRUTUTA URBANA Natureza da Des-pesa Fonte de Recursos Valor R$ 3.3.90.30 Mate-rial de Consumo (300) Recursos Ordinários 271.\n278,46 3.3.90.30 Mate-rial de Consumo (300) Recursos Ordinários - rendimento de apli-cação 9.\n098,59 3.3.90.30 Mate-rial de Consumo (316) Contribuição de Intervenção do Domínio Econômico - CIDE 47.\n657,50 3.3.90.30 Mate-rial de Consumo (316) Contribuição de Intervenção do Domínio Econômico - CIDE - rendimento de aplicação 184,27 Órgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTU-RA E LOGISTICA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRU-TURA E LOGISTICA Função:\n15 - Urbanismo Subfunção:\n452 - Serviços Urbanos Programa:\n1005 - MOBILIDADE URBANA E RURAL Proj/Atividade:\n1.097 - AQ VEICULOS MAQ E EQUIP RODOVIA-RIOS DE TERRA PLANAGEM Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.52 Equipamentos e Material Permanente (300) Recursos Ordinários 483.801,90 Órgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTICA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTICA Função:\n15 - Urbanismo Subfunção:\n452 - Serviços Urbanos Programa:\n1007 - GESTAO DE EXCELENCIA Proj/Atividade:\n2.080 - MANUTENCAO E ENCARGOS C/AS ATIVIDA-DES DE ILUMINACAO PUBLICA Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (317) Contribuição para o Custeio dos Serviços de Iluminação Pública - COSIP 499.\n992,99 3.3.90.30 Material de Consumo (317) Contribuição para o Custeio dos Serviços de Iluminação Pública - COSIP - rendimento de aplicação 7,01 3.3.90.39 Outros Ser-viços de Terceiros - Pessoa Jurídica (317) Contribuição para o Custeio dos Serviços de Iluminação Pública - COSIP 616.\n090,14 4.4.90.52 Equipamen-tos e Material Perma-nente (317) Contribuição para o Custeio dos Serviços de Iluminação Pública - COSIP 150.\n000,00 Órgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LO-GISTICA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LO-GISTICA Função:\n15 - Urbanismo Subfunção:\n452 - Serviços Urbanos Programa:\n1005 - MOBILIDADE URBANA E RURAL Proj/Atividade:\n1.094 - AMPLIACAO DA REDE DE ILUMINACAO PUBLICA Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (317) Contribuição para o Custeio dos Servi-ços de Iluminação Pública - COSIP 500.\n000,00 Órgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTICA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTICA Função:\n15 - Urbanismo Subfunção:\n452 - Serviços Urbanos Programa:\n1005 - MOBILIDADE URBANA E RURAL Proj/Atividade:\n2.206 - MANUT E MELHORAMENTO DE INFRAES-TRUTURAS RODOVIARIAS Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (330) Recursos do Fundo de Transpor-te e Habitação - FETHAB - rendimento de aplicação 1.\n663,32 3.3.90.39 Outros Servi-ços de Terceiros - Pes-soa Jurídica (330) Recursos do Fundo de Transpor-te e Habitação - FETHAB 833.\n003,40 Órgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTICA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTICA Função:\n26 - Transporte Subfunção:\n782 - Transporte Rodoviário Programa:\n1005 - MOBILIDADE URBANA E RURAL Proj/Atividade:\n1.196 - AQUIS. DE VEICULOS MAQ E EQUIP P INFRA-ESTRUTURA RODOVIARIA Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.52 Equipamen-tos e Material Perma-nente (330) Recursos do Fundo de Transporte e Habitação - FETHAB - rendimento de apli-cação 250.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres-MT, 23 de abril de 2021.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.945, DE 12 DE ABRIL DE 2021 \"Dispõe sobre a denominação da Praça da Feira, localizada na Rua Padre Cassimiro com a travessa da Rua Costa Marques, Centro, em Cáceres-MT, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inci-so VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\nArt. 1º Passa a denominar-se PRAÇA SEBASTIÃO NATALINO DE LARA (PRAÇA DA FEIRA) a referida praça, localizada na Rua Padre Cassimiro esquina com a Rua Costa Marques, no Centro, nesta cidade de Cáceres-MT.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nArt. 3º Revogam-se as disposições em contrário.\nCáceres-MT, 12 de abril de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.946, de 23 de abril de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02945",
+   "short": "Lei 2945/2021",
+   "title": "Lei nº 2.945, de 12 de abril de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/218",
+   "first_law": "lei-2021-02945",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-04-29",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/218/lei_no_2.945_de_12_de_abril_de_2021.pdf",
+     "sha256": "843ed1d42fefeef159c441e0cf074a82f4bc72acb28260a977a4a09c4dbeaab0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.945, DE 12 DE ABRIL DE 2021 \"Dispõe sobre a denominação da Praça da Feira, localizada na Rua Padre Cassimiro com a travessa da Rua Costa Marques, Centro, em Cáceres-MT, e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo art. 74, inci-so VII, faço saber que a Câmara Municipal de Cáceres aprovou, nos termos dos artigos 22 e 25, ambos da Lei Orgânica do Município, e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Passa a denominar-se PRAÇA SEBASTIÃO NATALINO DE LARA (PRAÇA DA FEIRA) a referida praça, localizada na Rua Padre Cassimiro esquina com a Rua Costa Marques, no Centro, nesta cidade de Cáceres-MT.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Revogam-se as disposições em contrário.\nCáceres-MT, 12 de abril de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.945, de 12 de abril de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02943",
+   "short": "Lei 2943/2021",
+   "title": "Lei nº 2.943, de 29 de março de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/205",
+   "first_law": "lei-2021-02943",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-30",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/205/lei_no_2.943_de_29_de_marco_de_2021.pdf",
+     "sha256": "d9db9f4bcaf856199ea6c792053ea85f30814908f0522992beae488bfea6cc45",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.943, DE 29 DE MARÇO DE 2021 \"Dispõe sobre a criação do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - CACS/ FUNDEB, do Município de Cáceres-MT. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## Capítulo I Das Disposições Preliminares\nArt. 1º Fica criado o Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - CACS/FUNDEB, no âm-bito do Município de Cáceres-MT.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## Capítulo II Da composição do CACS/FUNDEB\nArt. 2º O Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Va-lorização dos Profissionais da Educação - CACS/FUNDEB é constituído por 14 (quatorze) membros titulares, acompanhados de seus respectivos suplentes, conforme representação e indicação a seguir discriminadas:\nI - membros titulares, na seguinte conformidade:\na) 2 (dois) representantes do Poder Executivo municipal, dos quais pelo menos 1 (um) da Secretaria Municipal de Educação;\nb) 1 (um) representante dos professores da educação básica pública;\nc) 1 (um) representante dos diretores das escolas básicas públicas;\nd) 1 (um) representante dos servidores técnico-administrativos das esco-las básicas públicas;\ne) 2 (dois) representantes dos pais de alunos da educação básica pública;\nf) 2 (dois) representantes dos estudantes da educação básica pública, dos quais 1 (um) indicado pela entidade de estudantes secundaristas.\ng) 1 (um) representante do respectivo Conselho Municipal de Educação (CME);\nh) 1 (um) representante do Conselho Tutelar a que se refere a Lei nº 8.\n069, de 13 de julho de 1990, indicado por seus pares;\ni) 2 (dois) representantes de organizações da sociedade civil;\nj) 1 (um) representante das escolas do campo.\nII - membros suplentes: para cada membro titular, será nomeado um su-plente, representante da mesma categoria ou segmento social com assen-to no Conselho, que substituirá o titular em seus impedimentos temporári-os, provisórios e em seus afastamentos definitivos, ocorridos antes do fim do mandato.\n§ 1º As organizações da sociedade civil a que se refere este artigo:\na) são pessoas jurídicas de direito privado sem fins lucrativos, nos termos da Lei nº 13.019, de 31 de julho de 2014;\nb) desenvolvem atividades direcionadas à localidade do respectivo conse-lho;\nc) devem atestar o seu funcionamento há pelo menos 1 (um) ano contado da data de publicação do edital;\nd) desenvolvem atividades relacionadas à educação ou ao controle social dos gastos públicos;\ne) não figuram como beneficiárias de recursos fiscalizados pelo conselho ou como contratadas da Administração municipal a título oneroso.\n§ 2º Os conselheiros de que trata o caput deste artigo deverão guardar vínculo formal com os segmentos que representam, devendo esta condi-ção constituir-se como pré-requisito à participação no processo eletivo.\n§ 3° Na hipótese de inexistência de estudantes emancipados, representa-ção estudantil poderá acompanhar as reuniões do conselho com direito a voz.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os membros do CACS-FUNDEB, observados os impedimentos dis-postos no art. 4º desta Lei, serão indicados da seguinte forma:\nI - pelo Prefeito, quando se tratar de representantes do Poder Executivo;\nII - nos casos dos representantes dos diretores, pais de alunos e estudan-tes, pelo conjunto dos estabelecimentos ou entidades de âmbito municipal, em processo eletivo organizado para esse fim, pelos respectivos pares;\nIII - nos casos de representantes de professores e servidores, pelas enti-dades sindicais da respectiva categoria.\nParágrafo único. A indicação referida no caput deste artigo, para os man-datos posteriores ao primeiro, deverá ocorrer em até vinte dias antes do término do mandato vigente, para a nomeação dos conselheiros que atua-rão no mandato seguinte.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Compete ao Poder Executivo designar, por meio de portaria espe-cífica, os integrantes dos CACS/FUNDEB, em conformidade com as indi-cações referidas no art. 3º desta lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º São impedidos de integrar o CACS-FUNDEB:\nI - cônjuge e parentes consanguíneos ou afins, até terceiro grau, do Pre-feito e do Vice-Prefeito, e dos Secretários Municipais;\nII - tesoureiro, contador ou funcionário de empresa de assessoria ou con-sultoria que prestem serviços relacionados à administração ou controle in-terno dos recursos do Fundo, bem como cônjuges, parentes consanguíne-os ou afins, até terceiro grau, desses profissionais;\nIII - estudantes que não sejam emancipados; e\nIV - pais de alunos que:\na) exerçam cargos ou funções públicas de livre nomeação e exoneração no âmbito do Poder Executivo Municipal; ou\nb) prestem serviços terceirizados ao Poder Executivo Municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O suplente substituirá o titular do CACS-FUNDEB nos casos de afastamentos temporários ou eventuais deste, e assumirá sua vaga tem-porariamente (até que seja nomeado outro titular) nas hipóteses de afas-tamento definitivo decorrente de:\nI - desligamento por motivos particulares;\nII - rompimento do vínculo de que trata o § 4º, do art. 2º; e\nIII - situação de impedimento previsto no art. 5° incorrida pelo titular no decorrer de seu mandato.\nParágrafo único. Na hipótese em que o conselheiro titular e/ou suplente incorrerem na situação de afastamento definitivo descrito no presente ar-tigo, a instituição ou segmento responsável pela indicação deverá indicar novos representantes para o CACS-FUNDEB.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O mandato dos membros do CACS-FUNDEB será de 4 (quatro) anos, vedada a recondução para o próximo mandato.\n§1° O primeiro mandato dos membros do CACS-FUNDEB terá validade até a data de 31/12/2022, sendo um mandato para regularização da nova lei.\n§2° A partir do dia 01/01/2023, o mandato será de 4 (quatro) anos, sendo vedada a reeleição.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Presidente e o Vice-Presidente do CACS-FUNDEB serão eleitos por seus pares em reunião do colegiado, nos termos previstos no seu re-gimento interno.\nParágrafo único. Ficam impedidos de ocupar as funções de Presidente e de Vice-Presidente qualquer representante do Poder Executivo no colegi-ado.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## Capítulo III Das Competências do CACS-FUNDEB\nArt. 9º Compete ao Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - CACS/FUNDEB:\nI - acompanhar e controlar a repartição, transferência e aplicação dos re-cursos do Fundo;\nII - supervisionar a realização do Censo Escolar e a elaboração da pro-posta orçamentária anual do Poder Executivo Municipal, com o objetivo de concorrer para o regular e tempestivo tratamento e encaminhamento dos dados estatísticos e financeiros que alicerçam a operacionalização do Fundeb;\nIII - examinar os registros contábeis e demonstrativos gerenciais mensais e atualizados relativos aos recursos repassados ou retidos à conta do Fun-do;\nIV - emitir parecer sobre as prestações de contas dos recursos do Fundo, que deverão ser disponibilizadas mensalmente pelo Poder Executivo Mu-nicipal; e\nV - aos conselhos incumbe, também, acompanhar a aplicação dos re-cursos federais transferidos à conta do Programa Nacional de Apoio ao Transporte do Escolar - PNATE e do Programa de Apoio aos Sistemas de Ensino para Atendimento à Educação de Jovens e Adultos - PEJA e, ain-da, receber e analisar as prestações de contas referentes a esses Progra-mas, formulando pareceres conclusivos acerca da aplicação desses recur-sos e encaminhando-os ao Fundo Nacional de Desenvolvimento da Edu-cação - FNDE.\nVI - outras atribuições que a legislação específica eventualmente estabe-leça;\nParágrafo único. O parecer de que trata o inciso IV deste artigo deverá ser apresentado ao Poder Executivo Municipal em até trinta dias antes do vencimento do prazo para a apresentação da prestação de contas junto ao Tribunal de Contas do Estado/Municípios.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## Capítulo IV Das Disposições Finais\nArt. 10. Na hipótese em que o membro que ocupa a função de Presidente do CACS-FUNDEB incorrer na situação de afastamento definitivo previsto no art. 6º, a Presidência será ocupada pelo Vice-Presidente.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. No prazo máximo de 30 (trinta) dias após a instalação do CACS-FUNDEB, deverá ser aprovado o Regimento Interno que viabilize seu fun-cionamento.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As reuniões ordinárias do CACS-FUNDEB serão realizadas men-salmente, com a presença da maioria de seus membros, e, extraordinari-amente, quando convocados pelo Presidente ou mediante solicitação por escrito de pelo menos um terço dos membros efetivos.\nParágrafo único. As deliberações serão tomadas pela maioria dos mem-bros presentes, cabendo ao Presidente o voto de qualidade, nos casos em que o julgamento depender de desempate.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O CACS-FUNDEB atuará com autonomia em suas decisões, sem vinculação ou subordinação institucional ao Poder Executivo Municipal.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A atuação dos membros do CACS-FUNDEB:\nI - não será remunerada;\nII - é considerada atividade de relevante interesse social;\nIII - assegura isenção da obrigatoriedade de testemunhar sobre informa-ções recebidas ou prestadas em razão do exercício de suas atividades de conselheiro, e sobre as pessoas que lhes confiarem ou deles receberem informações; e\nIV - veda, quando os conselheiros forem representantes de professores e diretores ou de servidores das escolas públicas, no curso do mandato:\na) exoneração de ofício ou demissão do cargo ou emprego sem justa cau-sa, ou transferência involuntária do estabelecimento de ensino em que atu-am;\nb) atribuição de falta injustificada ao serviço, em função das atividades do conselho; e\nc) afastamento involuntário e injustificado da condição de conselheiro an-tes do término do mandato para o qual tenha sido designado.\nV - veda, quando os conselheiros forem representantes de estudantes em atividades do Conselho, no curso do mandato, atribuição de falta injustifi-cada nas atividades escolares.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. O CACS-FUNDEB não contará com estrutura administrativa pró-pria, devendo o Município garantir infraestrutura e condições materiais adequadas à execução plena das competências do Conselho e oferecer ao Ministério da Educação os dados cadastrais relativos à sua criação e composição.\nParágrafo único. A Prefeitura Municipal deverá ceder ao CACS-FUNDEB um servidor do quadro efetivo municipal para atuar como Secretário Exe-cutivo do Conselho.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. O CACS-FUNDEB poderá, sempre que julgar conveniente:\nI - apresentar, ao Poder Legislativo local e aos órgãos de controle interno e externo manifestação formal acerca dos registros contábeis e dos de-monstrativos gerenciais do Fundo; e\nII - por decisão da maioria de seus membros, convocar o Secretário Muni-cipal de Educação, ou servidor equivalente, para prestar esclarecimentos acerca do fluxo de recursos e a execução das despesas do Fundo, deven-do a autoridade convocada apresentar-se em prazo não superior a trinta dias.\nIII - requisitar ao Poder Executivo cópia de documentos referentes a:\na) licitação, empenho, liquidação e pagamento de obras e serviços custe-ados com recursos do Fundo;\nb) folhas de pagamento dos profissionais da educação, as quais deverão discriminar aqueles em efetivo exercício na educação básica e indicar o respectivo nível, modalidade ou tipo de estabelecimento a que estejam vin-culados;\nc) documentos referentes a convênios do Poder Executivo com as institui-ções comunitárias, confessionais ou filantrópicas sem fins lucrativos que são contempladas com recursos do Fundeb;\nd) outros documentos necessários ao desempenho de suas funções;\nIV - realizar visitas e inspetorias in loco para verificar:\na) o desenvolvimento regular de obras e serviços efetuados nas institui-ções escolares com recursos do Fundo;\nb) a adequação do serviço de transporte escolar;\nc) a utilização em benefício do sistema de ensino de bens adquiridos com recursos do Fundo.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Durante o prazo previsto no art. 3º, os representantes dos seg-mentos indicados para o mandato subsequente do Conselho deverão se reunir com os membros do CACS-FUNDEB, cujo mandato está se encer-rando, para transferência de documentos e informações de interesse do Conselho.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Esta Lei entra em vigor na data de sua publicação, revogam-se as disposições em contrário.\nCáceres-MT, 29 de março de 2021.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres COORDENAÇÃO DE CONTABILIDADE RELATÓRIO RESUMIDO DE EXECUÇÃO ORÇAMENTARIA 1º BIMESTRE 2021 EDITAL DE PUBLICAÇÃO RREO 1º BIMESTRE 2020 - N° 00/2021 A Senhora Antonia Eliene Liberato Dias, Prefeita Municipal de Cáceres do Estado de Mato Grosso, no uso de suas atribuições e em cumprimento ao\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48 da Lei 101/2000 - Lei de Responsabilidade Fiscal, comunicamos que o Relatório Resumido de Execução Orçamentária - RREO do 1º Bimestre do Exercício de 2021 da Prefeitura Municipal de Cáceres - MT, encontra-se a disposição no site www.caceres.mt.gov.br, no link http://www.caceres.mt.\ngov.br/transparencia para apreciação dos cidadãos e instituições da sociedade, os quais poderão questionar-lhes a legitimidade, conforme anexos.\nCáceres - MT, 29 de março de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.943, de 29 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02935",
+   "short": "Lei 2935/2021",
+   "title": "Lei nº 2.935, de 24 de março de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/210",
+   "first_law": "lei-2021-02935",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-25",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/210/lei_no_2.935_de_24_de_marco_de_2021.pdf",
+     "sha256": "86b15618bb4cbfd6dcdabb23ede8ae5e461744e335d261c3ab4c2076442014df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.935, DE 24 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no orçamento vigente, Crédito Adicional Especial no valor de R$ 305.629,31 (trezentos e cinco mil seiscentos e vinte nove reais e trinta e um centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n365 - Educação Infantil Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Ativida-de:\n2.075 - MANUT C AS ATIV PROG NAC ALIMENTACAO ESCO-LAR - EDUCA- ÇÃO INFANTIL Natureza da Despesa Fonte de Recursos Valor R$ 3.3.90.30 Material de Consumo (315) Transferência de Recursos do Fundo Nacio-nal do Desenvolvimento da Educação - FNDE 148.\n070,77 3.3.90.30 Material de Consumo (315) Transferência de Recursos do Fundo Nacio-nal do Desenvolvimento da Educação - FNDE - Remuneração de De-pósitos 1.\n929,23 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.076 - MANUT C AS ATIV PROG NAC ALIMENTACAO ES-COLAR - ENSINO FUNDAMENTAL Natureza da Des-pesa Fonte de Recursos Valor R$ 3.3.90.30 Mate-rial de Con- su-mo (315) Transferência de Recursos do Fundo Na-cional do Desenvolvimento da Educação - FN-DE 155.\n629,31\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 24 de março de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.935, de 24 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02933",
+   "short": "Lei 2933/2021",
+   "title": "Lei nº 2.933, de 16 de março de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/198",
+   "first_law": "lei-2021-02933",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-17",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/198/lei_no_2.933_de_16_de_marco_de_2021.pdf",
+     "sha256": "1293f76668efa93e1f4ed5e8c7b9ad7afd557279f270a73a2d30f4769683860f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.933, DE 16 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Saúde e dá outras providên-cias. \" A PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 6.403,94 (seis mil quatrocentos e três reais e noventa e quatro centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especi-ficamente a possibilitar cobrir despesas da Secretaria Municipal de Saú-de, pela inclusão de Programa, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n06 - SEC. MUNICIPAL DE SAÚDE Unidade:\n02 - FUNDO MUNICIPAL DE SAÚDE Função:\n10 - Saúde Subfunção:\n304 - Vigilância Sanitária Programa:\n1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Atividade:\n1.227 - AMPLIAÇÃO, REFORMA E ADEQUAÇÃO CTA Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.93 Indeni-zações e Restitui-ções (323) Transferências de Convênios ou Contra-tos de Repasse - Saúde 6.\n394,46 4.4.90.93 Indeni-zações e Restitui-ções (323) Transferências de Convênios ou Contra-tos de Repasse - Saúde - rendimento de apli-cação 9,48\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 16 de março de 2021.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO PORTARIA Nº 226 DE 12 DE MARÇO DE 2021.\nA SECRETÁRIA MUNICIPAL DE EDUCAÇÃO, no uso das atribuições que lhe confere a Lei nº 2.218, de 22 de dezembro de 2009, alterada pela Lei nº 2.258, de 16 de dezembro de 2010 e o Decreto nº 098, de 24 de fevereiro de 2011, alterado pelo Decreto nº 153 de 01 de abril de 2013, e:\nCONSIDERANDO o artigo 105, da Lei Complementar nº 25, de 27 de no-vembro de 1997;\nCONSIDERANDO o que consta no Processo submetido ao Memorando sob nº 8.175, de 09 de março de 2021;\nRESOLVE:\nArt. 1º Afastar, a pedido, o servidor WESLEY ALENCAR DE FREITAS, - Motorista de Ônibus,lotado na Secretaria de Educação, sem ônus para esta administração Pública Municipal, para tratar de assuntos de interesse particular por 02 (dois) anos, pelo período de 22 de março de 2021 a 21 de março de 2023.\nArt. 2º Durante o período de afastamento não se contará o tempo de ser-viço para nenhum efeito.\nArt. 3º Esta Portaria entrará em vigor na data da sua publicação.\nPrefeitura Municipal de Cáceres, 12 de março de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.933, de 16 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02929",
+   "short": "Lei 2929/2021",
+   "title": "Lei nº 2.929, de 12 de março de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/297",
+   "first_law": "lei-2021-02929",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-15",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/297/lei_no_2.929_de_12_de_marco_de_2021.pdf",
+     "sha256": "c7b858a96da9ad888279ced1009b5f40aaadd7c8cb8bae0cfad9ef6ea90c0e25",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.929, DE 12 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 1.992,78 (mil novecentos e noventa e dois reais e setenta e oito centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.078 - CONSTRUCAO E/OU AMPLIACAO DE QUADRAS ESCOLARES Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.93 Indeni-zações e Resti-tuições (322) Transferências de Convênios ou Contra-tos de Repasse - Educação 1.\n921,89 4.4.90.93 Indeni-zações e Resti-tuições (322) Transferências de Convênios ou Contra-tos de Repasse - Educação (rendimento de aplicação) 70,89\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 12 de março de 2021.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.927, DE 11 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Especi-al em favor da Secretaria Municipal de Turismo e Cultura e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 210.000,00 (duzentos e dez mil reais).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Turismo e Cultura, pela inclusão do projeto, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características funcionais-programáticas fi-nanceiras:\nÓrgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECECRETARIA MUNICIPAL DE TURISMO E CULTURA Função:\n23 - Comércio e Serviços Subfunção:\n695 - Turismo Programa:\n1006 - Desenvolvimento Econômico Proj/Atividade:\n1.214 - AQ MOBILIARIOS. EQ MAT. PERMANENTE P CEN-TRO DE EVENTOS Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.52 Equi-pamentos e Ma-terial Permanen-te (1.24) Outras Transferências de Convênios ou Contratos de Repasse da União (não relaciona-dos à educação/saúde/assistência social) 210.\n000,00\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 2º decorrem da anulação parcial de dotação orçamentária, consoante o que dispõe os incisos III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, conforme discriminação:\nÓrgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECECRETARIA MUNICIPAL DE TURISMO E CULTU-RA Função:\n13 - Cultura Subfunção: 391 - Patrimônio Histórico, Artístico e Arqueológico Programa: 1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Ativi-dade:\n1.138 - REQUALIFICACAO DE AREAS URBANAS TOMBADAS Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (1.24) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) 210.\n000,00\nArt. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 11 de março de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.929, de 12 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02928",
+   "short": "Lei 2928/2021",
+   "title": "Lei nº 2.928, de 11 de março de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/294",
+   "first_law": "lei-2021-02928",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-15",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/294/lei_no_2.928_de_11_de_marco_de_2021.pdf",
+     "sha256": "a8736a2f28abb324ad3ca61eadfec7fbf3406f7283ff4a06f797d011f00ca2fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.928, DE 11 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 1.650.000,00 (um milhão e seiscentos e cinquenta mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e te-rão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n03 - FUNDEB Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.068 - MANUT E ENC C/AS ATIVIDADES DO ENSINO FUNDAMENTAL (60%) Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.04 Contratação por Tem-po Determinado (318) Transferências do FUN-DEB 60% 192.\n000,00 3.1.90.11 Vencimentos e Vanta-gens Fixas - Pessoal Civil (318) Transferências do FUN-DEB 60% 768.\n000,00 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n03 - FUNDEB Função:\n12 - Educação Subfunção:\n365 - Educação Infantil Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.069 - MANUT E ENC C/AS ATIVIDADES DA EDUCACAO INFANTIL (60%) Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.04 Contratação por Tem-po Determinado (318) Transferências do FUN-DEB 60% 64.\n000,00 3.1.90.11 Vencimentos e Vanta-gens Fixas - Pessoal Civil (318) Transferências do FUN-DEB 60% 576.\n000,00 Órgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n03 - FUNDEB Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n2.070 - MANUT E ENC C/AS ATIVIDADES DO ENSINO FUNDAMENTAL (40%) Natureza da Despesa Fonte de Recursos Valor R$ 3.1.90.11 Vencimentos e Vanta-gens Fixas - Pessoal Civil (319) Transferências do FUN-DEB 40% 50.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 11 de março de 2021.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres SECRETARIA MUNICIPAL DE FAZENDA PAUTA DE JULGAMENTO - CONSELHO DE CONTRIBUINTES DE CÁCERES A presidente do Conselho de Contribuintes de Cáceres, no uso de suas atribuições, conferidas pelo Decreto nº. 144 de 30 de março de 2020, e pelo Decreto nº. 253 de 07 de maio de 2020;\nConsiderando o estabelecido pelo Artigo 41, Seção V do Decreto nº. 144 de 30 de março de 2020;\nTorna pública a pauta de julgamento de processos para a sessão do Con-selho de Contribuintes de Cáceres, que ocorrerá por vídeo conferência, conforme calendário abaixo:\n15 DE MARÇO, ÀS 08 HORAS DA MANHÃ, LINK DE ACESSO:\nhttps://meet.google.com/jmi-ohjz-noj PROCESSO REQUERENTE CONSELHEIRO RELATOR 7479/2020 Joana Conceição de Figuei-redo Ledson Glauco Monteiro Cate-lan 8790/2020 Miguel Juliano Marques Ri-beiro Eliana da Silva Carvalho Duar-te 22 DE MARÇO, ÀS 08 HORAS DA MANHÃ, LINK DE ACESSO:\nhttps://meet.google.com/uss-ppsv-yxf PROCESSO REQUERENTE CONSELHEIRO RE-LATOR 16061/ 2019 LAUF - Participações e Administração de Bens LTDA Tiago Ruas Ferrei-ra 228/2020 Colégio Salesiano Santa Maria Antonio Carlos Leite Conforme parágrafo 2º do Artigo 42 do Decreto nº. 144 de 30 de março de 2020, que institui o Conselho de Contribuintes de Cáceres, poderá a par-te interessada requerer o tempo de 15 (quinze) minutos para sustentação oral de seus argumentos, desde que solicitado com o prazo de 48 (qua-renta e oito) horas a contar da presente publicação.\nCáceres, 08 de março de 2021 ELIANA DA SILVA CARVALHO DUARTE Presidente PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.924, DE 11 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 4.415,94 (quatro mil quatrocentos e quinze reais e noventa e quatro centavos).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.075 - REFORMA, AMPLIACAO OU ADEQUACAO DE UNIDADES ESCOLARES - EF Natureza da Despe-sa Fonte de Recursos Valor R$ 4.4.90.93 Indeniza-ções e Restituições (325) Demais Recursos Vinculados Destina-dos à Educação 2.\n605,13 4.4.90.93 Indeniza-ções e Restituições (325) Demais Recursos Vinculados Destina-dos à Educação (rendimento de aplicação) 31,06 4.4.90.93 Indeniza-ções e Restituições (301) Receita de Impostos e de Transferênci-as de Impostos - Educação 1.\n779,75\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\nArt. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 11 de março de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.928, de 11 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02927",
+   "short": "Lei 2927/2021",
+   "title": "Lei nº 2.927, de 11 de março de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/213",
+   "first_law": "lei-2021-02927",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-15",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/213/lei_no_2.927_de_11_de_marco_de_2021.pdf",
+     "sha256": "ee780f625f781a26458267e041e8bbc43eb119656600bbb15e48f0f064137f1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.927, DE 11 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Especi-al em favor da Secretaria Municipal de Turismo e Cultura e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 210.000,00 (duzentos e dez mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Turismo e Cultura, pela inclusão do projeto, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características funcionais-programáticas fi-nanceiras:\nÓrgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECECRETARIA MUNICIPAL DE TURISMO E CULTURA Função:\n23 - Comércio e Serviços Subfunção:\n695 - Turismo Programa:\n1006 - Desenvolvimento Econômico Proj/Atividade:\n1.214 - AQ MOBILIARIOS. EQ MAT. PERMANENTE P CEN-TRO DE EVENTOS Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.52 Equi-pamentos e Ma-terial Permanen-te (1.24) Outras Transferências de Convênios ou Contratos de Repasse da União (não relaciona-dos à educação/saúde/assistência social) 210.\n000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 2º decorrem da anulação parcial de dotação orçamentária, consoante o que dispõe os incisos III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, conforme discriminação:\nÓrgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECECRETARIA MUNICIPAL DE TURISMO E CULTU-RA Função:\n13 - Cultura Subfunção: 391 - Patrimônio Histórico, Artístico e Arqueológico Programa: 1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Ativi-dade:\n1.138 - REQUALIFICACAO DE AREAS URBANAS TOMBADAS Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (1.24) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) 210.\n000,00\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 11 de março de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.927, de 11 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02926",
+   "short": "Lei 2926/2021",
+   "title": "Lei nº 2.926, de 11 de março de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/197",
+   "first_law": "lei-2021-02926",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-15",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/197/lei_no_2.926_de_11_de_marco_de_2021.pdf",
+     "sha256": "6dcc45a320784eab03e2bb3baa07c0e62ac145394e3716332b476eb952b91a20",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.926, DE 11 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Infraestrutura e Logística e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 154.466,45 (cento e cinquenta e quatro mil quatrocentos e ses-senta e seis reais e quarenta e cinco centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifi-camente a possibilitar cobrir despesas da Secretaria Municipal de Infraes-trutura e Logística, pela inclusão de categoria econômica, grupo de natu-reza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LO-GISTICA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LO-GISTICA Função:\n15 - Urbanismo Subfunção:\n452 - Serviços Urbanos Programa:\n1005 - MOBILIDADE URBANA E RURAL Proj/Atividade:\n2.206 - MANUT E MELHORAMENTO DE INFRAESTRUTU-RAS RODOVIARIAS Natureza da Des-pesa Fonte de Recursos Valor R$ 3.3.90.39 Outros Serviços Terceiro - Pessoa Jurídica (133) Outras Transferências de Convênios ou Contratos de Repasse do Estado (não Relaci-onados à educação/saúde/assistência social) 154.\n466,45\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art.\n2o decorrem das anulações parciais de dotação orçamentária, consoante o que dispõe o inciso III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, conforme discriminação:\nÓrgão:\n08 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTI-CA Unidade:\n01 - SEC. MUNICIPAL DE INFRAESTRUTURA E LOGISTI-CA Função:\n15 - Urbanismo Subfunção: 451 - Infraestrutura Urbana Programa: 1005 - MOBILIDADE URBANA E RURAL Proj/Ativi-dade:\n1.090 - DRENAGEM E PAVIMENTACAO ASFALTICA Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (133) Outras Transferências de Convênios ou Con-tratos de Repasse do Estado (não Relacionados à educação/saúde/assistência social) 154.\n466,45\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 11 de março de 2021.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.929, DE 12 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 1.992,78 (mil novecentos e noventa e dois reais e setenta e oito centavos).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.078 - CONSTRUCAO E/OU AMPLIACAO DE QUADRAS ESCOLARES Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.93 Indeni-zações e Resti-tuições (322) Transferências de Convênios ou Contra-tos de Repasse - Educação 1.\n921,89 4.4.90.93 Indeni-zações e Resti-tuições (322) Transferências de Convênios ou Contra-tos de Repasse - Educação (rendimento de aplicação) 70,89\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\nArt. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 12 de março de 2021.\nANTÔNIA ELIENE LIBERATO DIAS Prefeita Municipal de Cáceres PROCURADORIA GERAL DO MUNICIPIO LEI Nº 2.927, DE 11 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Especi-al em favor da Secretaria Municipal de Turismo e Cultura e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\nArt. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 210.000,00 (duzentos e dez mil reais).\nArt. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Turismo e Cultura, pela inclusão do projeto, categoria econômica, grupo de natureza de despesa, modalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características funcionais-programáticas fi-nanceiras:\nÓrgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECECRETARIA MUNICIPAL DE TURISMO E CULTURA Função:\n23 - Comércio e Serviços Subfunção:\n695 - Turismo Programa:\n1006 - Desenvolvimento Econômico Proj/Atividade:\n1.214 - AQ MOBILIARIOS. EQ MAT. PERMANENTE P CEN-TRO DE EVENTOS Natureza da Des-pesa Fonte de Recursos Valor R$ 4.4.90.52 Equi-pamentos e Ma-terial Permanen-te (1.24) Outras Transferências de Convênios ou Contratos de Repasse da União (não relaciona-dos à educação/saúde/assistência social) 210.\n000,00\nArt. 3° Os recursos necessários à abertura do crédito de que trata o art. 2º decorrem da anulação parcial de dotação orçamentária, consoante o que dispõe os incisos III, § 1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964, conforme discriminação:\nÓrgão:\n09 - SEC. MUNICIPAL DE TURISMO E CULTURA Unidade:\n01 - SECECRETARIA MUNICIPAL DE TURISMO E CULTU-RA Função:\n13 - Cultura Subfunção: 391 - Patrimônio Histórico, Artístico e Arqueológico Programa: 1002 - QUALIDADE DE VIDA DA POPULAÇÃO Proj/Ativi-dade:\n1.138 - REQUALIFICACAO DE AREAS URBANAS TOMBADAS Natureza da Despesa Fonte de Recursos Valor R$ 4.4.90.51 Obras e Instalações (1.24) Outras Transferências de Convênios ou Con-tratos de Repasse da União (não relacionados à educação/saúde/assistência social) 210.\n000,00\nArt. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\nArt. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 11 de março de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.926, de 11 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-02924",
+   "short": "Lei 2924/2021",
+   "title": "Lei nº 2.924, de 11 de março de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/191",
+   "first_law": "lei-2021-02924",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-15",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/191/lei_no_2.924_de_11_de_marco_de_2021.pdf",
+     "sha256": "5c7ee1a828f2acaeec1a41ba433926bf34cd3bc36adf789dcd22d02cdcd5125e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.924, DE 11 DE MARÇO DE 2021 \"Dispõe sobre autorização para abertura de Crédito Adicional Espe-cial em favor da Secretaria Municipal de Educação e dá outras provi-dências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 4.415,94 (quatro mil quatrocentos e quinze reais e noventa e quatro centavos).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Crédito preconizado no art. 1º desta Lei destinar-se-á especifica-mente a possibilitar cobrir despesas da Secretaria Municipal de Educação, pela inclusão de categoria econômica, grupo de natureza de despesa, mo-dalidade de aplicação, elementos de despesas, fonte de recursos e terão as seguintes características financeiras e funcional-programáticas:\nÓrgão:\n07 - SEC. MUNICIPAL DE EDUCAÇÃO Unidade:\n02 - COORDENAÇÃO MUNICIPAL DE EDUCAÇÃO Função:\n12 - Educação Subfunção:\n361 - Ensino Fundamental Programa:\n1004 - EDUCAÇÃO MUNICIPAL Proj/Atividade:\n1.075 - REFORMA, AMPLIACAO OU ADEQUACAO DE UNIDADES ESCOLARES - EF Natureza da Despe-sa Fonte de Recursos Valor R$ 4.4.90.93 Indeniza-ções e Restituições (325) Demais Recursos Vinculados Destina-dos à Educação 2.\n605,13 4.4.90.93 Indeniza-ções e Restituições (325) Demais Recursos Vinculados Destina-dos à Educação (rendimento de aplicação) 31,06 4.4.90.93 Indeniza-ções e Restituições (301) Receita de Impostos e de Transferênci-as de Impostos - Educação 1.\n779,75\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os recursos necessários à abertura do crédito de que trata o art. 1o serão cobertos com o superávit financeiro apurado em balanço patrimonial do exercício anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Crédito Adicional Especial passa a integrar a Lei nº 2.916, de 23 de dezembro de 2020-LOA/2021, Lei nº 2.915, de 23 de dezembro de 2020-LDO/2021 e Lei nº 2.618, de 19 de dezembro de 2017-PPA/ 2018-2021 e suas alterações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 11 de março de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.924, de 11 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2021-00158",
+   "short": "LC 158/2021",
+   "title": "Lei Complementar nº 158, de 11 de março de 2021",
+   "url": "https://sapl.caceres.mt.leg.br/norma/190",
+   "first_law": "lc-2021-00158",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-15",
+     "source_url": "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2021/190/lei_complementar_no_158_de_11_de_marco_de_2021.pdf",
+     "sha256": "55d6be35adcf2d95abb5c913f531687ec6a2ef775838d391a05e32662067935a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 158, DE 11 DE MARÇO DE 2021 LEI COMPLEMENTAR Nº 158, DE 11 DE MARÇO DE 2021 \"Altera o art. 28, da Lei Complementar nº 47, de 29 de setembro de 2003, que dispõe sobre o plano de carreira dos profissionais da edu-cação municipal de Cáceres, seus respectivos cargos, salários e dá outras providências.\"\nA PREFEITA MUNICIPAL DE CÁCERES, ESTADO DE MATO GROSSO:\nno uso das prerrogativas que lhe são estabelecidas pelo Artigo 74, Inciso IV, da Lei Orgânica Municipal, faz saber que a Câmara Municipal de Cáceres-MT, aprovou e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 28, da Lei Complementar nº 47, de 29 de setembro de 2003, passa a vigorar acrescido dos § § 6º, 7º e 8º, com a seguinte redação:\n\"Art.28..........................................................................................................\n......................................................................................................................\n.....................\n(...)\n§ 6º A jornada de trabalho dos servidores ocupantes do cargo de que trata o caput deste artigo poderá ser ampliada pela Administração Pública, me-diante decreto, para atender, única e exclusivamente, às situações excep-cionais, temporárias e de interesse público, observado o limite máximo de 44 (quarenta e quatro) horas semanais.\n§ 7º Será assegurada a proporcionalidade da remuneração aos professo-res que tiverem a jornada de trabalho ampliada na forma do § 6º.\n§ 8º A ampliação da jornada de trabalho de que trata o § 6º será opcional, cabendo a opção ao profissional da educação, na forma a ser estabelecida pelo decreto regulamentar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entrará em vigor na data de sua publicação.\nCáceres/MT, 11 de março de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 158, de 11 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
